@@ -1,0 +1,123 @@
+# Career Navigator AI — microservices.
+#   docker compose up --build                       (offline rules, or Claude if ANTHROPIC_API_KEY is set)
+#   docker compose --profile local-llm up --build   (also runs a local open model through Ollama)
+# Only the gateway is published; every other service is reachable only on the private network.
+x-service: &service
+  restart: unless-stopped
+  networks: [internal]
+  environment: &env
+    INTERNAL_TOKEN: ${INTERNAL_TOKEN:?set INTERNAL_TOKEN in .env}
+  read_only: true
+  tmpfs: [/tmp]
+  cap_drop: [ALL]
+  security_opt: ["no-new-privileges:true"]
+
+services:
+  trip:
+    <<: *service
+    build: {context: ., args: {SERVICE: trip}}
+    image: cn-ai/trip
+    environment:
+      <<: *env
+      TRIPS_DB: /data/trips.db          # itineraries (SQLite); the volume keeps them across restarts and rebuilds
+    volumes: [trip-data:/data]
+
+  career:
+    <<: *service
+    build: {context: ., args: {SERVICE: career}}
+    image: cn-ai/career
+    environment:
+      <<: *env
+      # optional, both need a writable/mounted path (the container filesystem is read-only):
+      #   RANKER_WEIGHTS = a ranker_custom.json trained with scripts/train_ranker.py
+      #   AUDIT_LOG      = a file where the CV access log is appended (one JSON object per line)
+      RANKER_WEIGHTS: ${RANKER_WEIGHTS:-}
+      AUDIT_LOG: ${AUDIT_LOG:-}
+
+  health:
+    <<: *service
+    build: {context: ., args: {SERVICE: health}}
+    image: cn-ai/health
+
+  queue:
+    <<: *service
+    build: {context: ., args: {SERVICE: queue}}
+    image: cn-ai/queue
+
+  redis:
+    image: redis:7-alpine
+    restart: unless-stopped
+    networks: [internal]
+    command: ["redis-server", "--save", "", "--appendonly", "no", "--maxmemory", "128mb", "--maxmemory-policy", "allkeys-lru"]
+    healthcheck: {test: ["CMD", "redis-cli", "ping"], interval: 5s, timeout: 3s, retries: 10}
+
+  brain:
+    <<: *service
+    build: {context: ., args: {SERVICE: brain}}
+    image: cn-ai/brain
+    environment:
+      <<: *env
+      TRIP_URL: http://trip:8000
+      CAREER_URL: http://career:8000
+      HEALTH_URL: http://health:8000
+      QUEUE_URL: http://queue:8000
+      REDIS_URL: redis://redis:6379/0
+      LLM_PROVIDER: ${LLM_PROVIDER:-auto}
+      ANTHROPIC_API_KEY: ${ANTHROPIC_API_KEY:-}
+      ANTHROPIC_MODEL: ${ANTHROPIC_MODEL:-claude-sonnet-5-5}
+      OLLAMA_URL: http://ollama:11434
+      OLLAMA_MODEL: ${OLLAMA_MODEL:-qwen2.5:7b-instruct}
+    networks: [internal, egress]        # egress: reach api.anthropic.com when a key is set
+    tmpfs: [/tmp, /app/models]          # offline fallback model is trained on first use
+    depends_on:
+      trip: {condition: service_healthy}
+      career: {condition: service_healthy}
+      health: {condition: service_healthy}
+      queue: {condition: service_healthy}
+      redis: {condition: service_healthy}
+
+  gateway:
+    <<: *service
+    build: {context: ., args: {SERVICE: gateway}}
+    image: cn-ai/gateway
+    environment:
+      <<: *env
+      TRIP_URL: http://trip:8000
+      CAREER_URL: http://career:8000
+      HEALTH_URL: http://health:8000
+      QUEUE_URL: http://queue:8000
+      BRAIN_URL: http://brain:8000
+      API_KEYS: ${API_KEYS:-}
+      CORS_ORIGINS: ${CORS_ORIGINS:-}
+      RATE_LIMIT_PER_MIN: ${RATE_LIMIT_PER_MIN:-120}
+      ENABLE_UI: ${ENABLE_UI:-1}
+    ports: ["${GATEWAY_PORT:-8080}:8000"]
+    networks: [internal, public]
+    depends_on:
+      brain: {condition: service_healthy}
+
+  ollama:
+    profiles: [local-llm]
+    image: ollama/ollama:latest
+    restart: unless-stopped
+    networks: [internal, egress]
+    volumes: [ollama:/root/.ollama]
+    healthcheck: {test: ["CMD", "ollama", "list"], interval: 10s, timeout: 5s, retries: 10}
+
+  ollama-pull:                           # downloads the model once (needs internet), then exits
+    profiles: [local-llm]
+    image: ollama/ollama:latest
+    networks: [internal, egress]
+    depends_on: {ollama: {condition: service_healthy}}
+    environment: {OLLAMA_HOST: "http://ollama:11434"}
+    entrypoint: ["ollama", "pull", "${OLLAMA_MODEL:-qwen2.5:7b-instruct}"]
+    restart: "no"
+
+networks:
+  internal: {internal: true}             # no outbound internet
+  egress: {}
+  public: {}
+
+volumes:
+  ollama: {}
+  trip-data: {}

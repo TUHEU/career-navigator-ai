@@ -1,0 +1,2491 @@
+{
+ "_note": "Curated skill graph and SYNTHETIC sample postings (hand-written, not scraped). Replace/extend with real data via scripts/ingest_esco.py and scripts/ingest_postings_csv.py.",
+ "skills": {
+  "python": {
+   "name": "Python",
+   "weeks": 4,
+   "prereqs": [],
+   "related": [
+    "sql",
+    "flask",
+    "numpy_pandas",
+    "rest_api",
+    "testing"
+   ],
+   "aliases": [
+    "python",
+    "python3",
+    "python 3"
+   ]
+  },
+  "dart": {
+   "name": "Dart",
+   "weeks": 3,
+   "prereqs": [],
+   "related": [
+    "java",
+    "flutter"
+   ],
+   "aliases": [
+    "dart"
+   ]
+  },
+  "flutter": {
+   "name": "Flutter",
+   "weeks": 6,
+   "prereqs": [
+    "dart"
+   ],
+   "related": [
+    "rest_api",
+    "testing",
+    "git",
+    "dart"
+   ],
+   "aliases": [
+    "flutter"
+   ]
+  },
+  "sql": {
+   "name": "SQL",
+   "weeks": 2,
+   "prereqs": [],
+   "related": [
+    "mysql",
+    "python"
+   ],
+   "aliases": [
+    "sql",
+    "sql server",
+    "mssql",
+    "t sql",
+    "requetes sql",
+    "sqlite",
+    "relational database",
+    "bases de donnees relationnelles"
+   ]
+  },
+  "mysql": {
+   "name": "MySQL",
+   "weeks": 2,
+   "prereqs": [
+    "sql"
+   ],
+   "related": [
+    "flask",
+    "sql"
+   ],
+   "aliases": [
+    "mysql"
+   ]
+  },
+  "git": {
+   "name": "Git",
+   "weeks": 1,
+   "prereqs": [],
+   "related": [
+    "ci_cd",
+    "docker",
+    "testing"
+   ],
+   "aliases": [
+    "git",
+    "github",
+    "gitlab",
+    "bitbucket",
+    "version control",
+    "gestion de versions"
+   ]
+  },
+  "html_css": {
+   "name": "HTML & CSS",
+   "weeks": 2,
+   "prereqs": [],
+   "related": [
+    "javascript"
+   ],
+   "aliases": [
+    "html",
+    "css",
+    "html css",
+    "html5",
+    "css3",
+    "sass",
+    "tailwind",
+    "bootstrap"
+   ]
+  },
+  "javascript": {
+   "name": "JavaScript",
+   "weeks": 4,
+   "prereqs": [
+    "html_css"
+   ],
+   "related": [
+    "react",
+    "nodejs",
+    "rest_api"
+   ],
+   "aliases": [
+    "javascript",
+    "js",
+    "ecmascript",
+    "es6",
+    "vanilla js",
+    "java script"
+   ]
+  },
+  "react": {
+   "name": "React",
+   "weeks": 4,
+   "prereqs": [
+    "javascript"
+   ],
+   "related": [
+    "nodejs",
+    "html_css"
+   ],
+   "aliases": [
+    "react",
+    "reactjs",
+    "react js"
+   ]
+  },
+  "nodejs": {
+   "name": "Node.js",
+   "weeks": 3,
+   "prereqs": [
+    "javascript"
+   ],
+   "related": [
+    "rest_api",
+    "sql",
+    "react"
+   ],
+   "aliases": [
+    "node",
+    "nodejs",
+    "node js",
+    "expressjs",
+    "express js"
+   ]
+  },
+  "flask": {
+   "name": "Flask",
+   "weeks": 3,
+   "prereqs": [
+    "python"
+   ],
+   "related": [
+    "rest_api",
+    "mysql",
+    "python"
+   ],
+   "aliases": [
+    "flask"
+   ]
+  },
+  "rest_api": {
+   "name": "REST APIs",
+   "weeks": 2,
+   "prereqs": [],
+   "related": [
+    "python",
+    "javascript",
+    "flask",
+    "nodejs",
+    "flutter"
+   ],
+   "aliases": [
+    "api",
+    "apis",
+    "rest api",
+    "rest apis",
+    "restful",
+    "restful api",
+    "restful apis",
+    "rest services",
+    "rest endpoints",
+    "web services",
+    "api rest"
+   ]
+  },
+  "linux": {
+   "name": "Linux",
+   "weeks": 3,
+   "prereqs": [],
+   "related": [
+    "networking",
+    "docker",
+    "cybersecurity_basics"
+   ],
+   "aliases": [
+    "linux",
+    "ubuntu",
+    "debian",
+    "centos",
+    "unix",
+    "red hat"
+   ]
+  },
+  "networking": {
+   "name": "Networking",
+   "weeks": 4,
+   "prereqs": [],
+   "related": [
+    "linux",
+    "cybersecurity_basics",
+    "cloud"
+   ],
+   "aliases": [
+    "networking",
+    "network",
+    "networks",
+    "cisco",
+    "packet tracer",
+    "reseau",
+    "reseaux",
+    "tcp ip",
+    "routing",
+    "ccna",
+    "vlan"
+   ]
+  },
+  "docker": {
+   "name": "Docker",
+   "weeks": 2,
+   "prereqs": [
+    "linux"
+   ],
+   "related": [
+    "ci_cd",
+    "cloud",
+    "git"
+   ],
+   "aliases": [
+    "docker",
+    "containers",
+    "docker compose",
+    "containerization",
+    "conteneurs",
+    "dockerfile"
+   ]
+  },
+  "ci_cd": {
+   "name": "CI/CD",
+   "weeks": 2,
+   "prereqs": [
+    "git",
+    "docker"
+   ],
+   "related": [
+    "cloud",
+    "git",
+    "docker"
+   ],
+   "aliases": [
+    "ci cd",
+    "cicd",
+    "github actions",
+    "gitlab ci",
+    "jenkins",
+    "continuous integration",
+    "continuous delivery",
+    "circleci",
+    "integration continue"
+   ]
+  },
+  "cloud": {
+   "name": "Cloud (AWS/Azure)",
+   "weeks": 4,
+   "prereqs": [
+    "linux",
+    "networking"
+   ],
+   "related": [
+    "docker",
+    "networking",
+    "ci_cd"
+   ],
+   "aliases": [
+    "cloud",
+    "cloud computing",
+    "cloud services",
+    "gcp",
+    "google cloud"
+   ]
+  },
+  "statistics": {
+   "name": "Statistics",
+   "weeks": 3,
+   "prereqs": [],
+   "related": [
+    "machine_learning",
+    "numpy_pandas"
+   ],
+   "aliases": [
+    "statistics",
+    "stats",
+    "statistical analysis",
+    "statistiques",
+    "hypothesis testing"
+   ]
+  },
+  "numpy_pandas": {
+   "name": "NumPy & Pandas",
+   "weeks": 2,
+   "prereqs": [
+    "python"
+   ],
+   "related": [
+    "statistics",
+    "machine_learning"
+   ],
+   "aliases": [
+    "numpy",
+    "pandas",
+    "numpy pandas",
+    "scipy",
+    "dataframes"
+   ]
+  },
+  "machine_learning": {
+   "name": "Machine Learning",
+   "weeks": 6,
+   "prereqs": [
+    "python",
+    "statistics",
+    "numpy_pandas"
+   ],
+   "related": [
+    "deep_learning",
+    "statistics"
+   ],
+   "aliases": [
+    "machine learning",
+    "ml",
+    "scikit learn",
+    "sklearn",
+    "apprentissage automatique",
+    "xgboost",
+    "random forest"
+   ]
+  },
+  "deep_learning": {
+   "name": "Deep Learning",
+   "weeks": 6,
+   "prereqs": [
+    "machine_learning"
+   ],
+   "related": [
+    "machine_learning"
+   ],
+   "aliases": [
+    "deep learning",
+    "neural networks",
+    "tensorflow",
+    "pytorch",
+    "keras",
+    "apprentissage profond",
+    "cnn",
+    "lstm"
+   ]
+  },
+  "cybersecurity_basics": {
+   "name": "Cybersecurity basics",
+   "weeks": 4,
+   "prereqs": [
+    "networking",
+    "linux"
+   ],
+   "related": [
+    "pentesting",
+    "networking",
+    "linux"
+   ],
+   "aliases": [
+    "cybersecurity",
+    "cyber security",
+    "security basics",
+    "infosec",
+    "securite informatique",
+    "cybersecurite",
+    "owasp",
+    "information security",
+    "network security"
+   ]
+  },
+  "pentesting": {
+   "name": "Penetration testing",
+   "weeks": 5,
+   "prereqs": [
+    "cybersecurity_basics"
+   ],
+   "related": [
+    "cybersecurity_basics",
+    "python"
+   ],
+   "aliases": [
+    "pentesting",
+    "pen testing",
+    "penetration testing",
+    "ethical hacking",
+    "pentest",
+    "kali linux",
+    "metasploit",
+    "burp suite",
+    "test d intrusion"
+   ]
+  },
+  "testing": {
+   "name": "Software testing",
+   "weeks": 2,
+   "prereqs": [],
+   "related": [
+    "git",
+    "flutter",
+    "python"
+   ],
+   "aliases": [
+    "testing",
+    "unit tests",
+    "unit testing",
+    "pytest",
+    "jest",
+    "junit",
+    "selenium",
+    "cypress",
+    "test automation",
+    "tests unitaires",
+    "tdd"
+   ]
+  },
+  "java": {
+   "name": "Java",
+   "weeks": 4,
+   "prereqs": [],
+   "related": [
+    "dart"
+   ],
+   "aliases": [
+    "java",
+    "j2ee",
+    "jakarta ee"
+   ]
+  },
+  "typescript": {
+   "name": "TypeScript",
+   "weeks": 3,
+   "prereqs": [
+    "javascript"
+   ],
+   "related": [
+    "nodejs",
+    "react",
+    "nestjs",
+    "nextjs"
+   ],
+   "aliases": [
+    "typescript",
+    "ts"
+   ]
+  },
+  "nestjs": {
+   "name": "NestJS",
+   "weeks": 3,
+   "prereqs": [
+    "typescript",
+    "nodejs"
+   ],
+   "related": [
+    "rest_api",
+    "postgresql",
+    "typescript"
+   ],
+   "aliases": [
+    "nestjs",
+    "nest js"
+   ]
+  },
+  "nextjs": {
+   "name": "Next.js",
+   "weeks": 3,
+   "prereqs": [
+    "react"
+   ],
+   "related": [
+    "typescript",
+    "react",
+    "rest_api"
+   ],
+   "aliases": [
+    "nextjs",
+    "next js",
+    "next.js"
+   ]
+  },
+  "postgresql": {
+   "name": "PostgreSQL",
+   "weeks": 2,
+   "prereqs": [
+    "sql"
+   ],
+   "related": [
+    "sql",
+    "mysql",
+    "django"
+   ],
+   "aliases": [
+    "postgresql",
+    "postgres",
+    "psql"
+   ]
+  },
+  "mongodb": {
+   "name": "MongoDB",
+   "weeks": 2,
+   "prereqs": [],
+   "related": [
+    "nodejs",
+    "nestjs",
+    "sql"
+   ],
+   "aliases": [
+    "mongodb",
+    "mongo",
+    "nosql"
+   ]
+  },
+  "redis": {
+   "name": "Redis",
+   "weeks": 1,
+   "prereqs": [],
+   "related": [
+    "nodejs",
+    "python",
+    "microservices"
+   ],
+   "aliases": [
+    "redis"
+   ]
+  },
+  "graphql": {
+   "name": "GraphQL",
+   "weeks": 2,
+   "prereqs": [
+    "rest_api"
+   ],
+   "related": [
+    "nodejs",
+    "typescript",
+    "react"
+   ],
+   "aliases": [
+    "graphql"
+   ]
+  },
+  "fastapi": {
+   "name": "FastAPI",
+   "weeks": 2,
+   "prereqs": [
+    "python",
+    "rest_api"
+   ],
+   "related": [
+    "flask",
+    "python",
+    "docker"
+   ],
+   "aliases": [
+    "fastapi",
+    "fast api"
+   ]
+  },
+  "django": {
+   "name": "Django",
+   "weeks": 4,
+   "prereqs": [
+    "python"
+   ],
+   "related": [
+    "postgresql",
+    "rest_api",
+    "flask"
+   ],
+   "aliases": [
+    "django"
+   ]
+  },
+  "php": {
+   "name": "PHP",
+   "weeks": 4,
+   "prereqs": [],
+   "related": [
+    "mysql",
+    "html_css",
+    "laravel"
+   ],
+   "aliases": [
+    "php"
+   ]
+  },
+  "laravel": {
+   "name": "Laravel",
+   "weeks": 3,
+   "prereqs": [
+    "php"
+   ],
+   "related": [
+    "mysql",
+    "rest_api",
+    "php"
+   ],
+   "aliases": [
+    "laravel"
+   ]
+  },
+  "spring_boot": {
+   "name": "Spring Boot",
+   "weeks": 5,
+   "prereqs": [
+    "java",
+    "rest_api"
+   ],
+   "related": [
+    "java",
+    "postgresql",
+    "microservices"
+   ],
+   "aliases": [
+    "spring boot",
+    "spring",
+    "springboot"
+   ]
+  },
+  "kotlin": {
+   "name": "Kotlin",
+   "weeks": 4,
+   "prereqs": [
+    "java"
+   ],
+   "related": [
+    "java",
+    "android"
+   ],
+   "aliases": [
+    "kotlin"
+   ]
+  },
+  "android": {
+   "name": "Android development",
+   "weeks": 5,
+   "prereqs": [
+    "java"
+   ],
+   "related": [
+    "kotlin",
+    "rest_api",
+    "flutter"
+   ],
+   "aliases": [
+    "android",
+    "android studio",
+    "android sdk"
+   ]
+  },
+  "react_native": {
+   "name": "React Native",
+   "weeks": 4,
+   "prereqs": [
+    "react"
+   ],
+   "related": [
+    "javascript",
+    "typescript",
+    "flutter",
+    "rest_api"
+   ],
+   "aliases": [
+    "react native",
+    "reactnative"
+   ]
+  },
+  "csharp": {
+   "name": "C#",
+   "weeks": 5,
+   "prereqs": [],
+   "related": [
+    "dotnet",
+    "sql"
+   ],
+   "aliases": [
+    "c#",
+    "csharp",
+    "c sharp"
+   ]
+  },
+  "dotnet": {
+   "name": "ASP.NET Core",
+   "weeks": 4,
+   "prereqs": [
+    "csharp"
+   ],
+   "related": [
+    "sql",
+    "rest_api",
+    "csharp"
+   ],
+   "aliases": [
+    "asp.net",
+    "dotnet",
+    ".net",
+    "aspnet"
+   ]
+  },
+  "golang": {
+   "name": "Go (Golang)",
+   "weeks": 4,
+   "prereqs": [],
+   "related": [
+    "docker",
+    "microservices",
+    "rest_api"
+   ],
+   "aliases": [
+    "golang",
+    "go lang",
+    "go programming",
+    "go language"
+   ]
+  },
+  "bash_scripting": {
+   "name": "Bash scripting",
+   "weeks": 2,
+   "prereqs": [
+    "linux"
+   ],
+   "related": [
+    "linux",
+    "ci_cd",
+    "ansible"
+   ],
+   "aliases": [
+    "bash",
+    "shell scripting",
+    "shell",
+    "shell script",
+    "shell scripts"
+   ]
+  },
+  "kubernetes": {
+   "name": "Kubernetes",
+   "weeks": 5,
+   "prereqs": [
+    "docker",
+    "linux"
+   ],
+   "related": [
+    "docker",
+    "cloud",
+    "ci_cd",
+    "terraform",
+    "monitoring"
+   ],
+   "aliases": [
+    "kubernetes",
+    "k8s",
+    "helm",
+    "kubectl",
+    "openshift"
+   ]
+  },
+  "terraform": {
+   "name": "Terraform",
+   "weeks": 3,
+   "prereqs": [
+    "cloud"
+   ],
+   "related": [
+    "cloud",
+    "ansible",
+    "kubernetes"
+   ],
+   "aliases": [
+    "terraform",
+    "infrastructure as code",
+    "iac"
+   ]
+  },
+  "ansible": {
+   "name": "Ansible",
+   "weeks": 2,
+   "prereqs": [
+    "linux"
+   ],
+   "related": [
+    "bash_scripting",
+    "terraform",
+    "linux"
+   ],
+   "aliases": [
+    "ansible"
+   ]
+  },
+  "monitoring": {
+   "name": "Monitoring & logging",
+   "weeks": 2,
+   "prereqs": [
+    "linux"
+   ],
+   "related": [
+    "kubernetes",
+    "docker",
+    "cloud",
+    "incident_response"
+   ],
+   "aliases": [
+    "monitoring",
+    "prometheus",
+    "grafana",
+    "logging",
+    "elk",
+    "datadog",
+    "observability",
+    "supervision"
+   ]
+  },
+  "aws": {
+   "name": "AWS",
+   "weeks": 5,
+   "prereqs": [
+    "cloud"
+   ],
+   "related": [
+    "cloud",
+    "terraform",
+    "docker",
+    "kubernetes"
+   ],
+   "aliases": [
+    "aws",
+    "amazon web services",
+    "ec2",
+    "amazon s3"
+   ]
+  },
+  "azure": {
+   "name": "Microsoft Azure",
+   "weeks": 5,
+   "prereqs": [
+    "cloud"
+   ],
+   "related": [
+    "cloud",
+    "dotnet",
+    "terraform"
+   ],
+   "aliases": [
+    "azure"
+   ]
+  },
+  "microservices": {
+   "name": "Microservices",
+   "weeks": 3,
+   "prereqs": [
+    "rest_api",
+    "docker"
+   ],
+   "related": [
+    "docker",
+    "kubernetes",
+    "redis",
+    "system_design"
+   ],
+   "aliases": [
+    "microservices",
+    "microservice",
+    "microservices architecture",
+    "micro services"
+   ]
+  },
+  "system_design": {
+   "name": "System design",
+   "weeks": 4,
+   "prereqs": [
+    "rest_api",
+    "sql"
+   ],
+   "related": [
+    "microservices",
+    "cloud",
+    "redis"
+   ],
+   "aliases": [
+    "system design",
+    "software architecture",
+    "design patterns",
+    "architecture logicielle",
+    "scalability"
+   ]
+  },
+  "agile_scrum": {
+   "name": "Agile & Scrum",
+   "weeks": 1,
+   "prereqs": [],
+   "related": [
+    "git",
+    "project_management",
+    "testing"
+   ],
+   "aliases": [
+    "agile",
+    "scrum",
+    "kanban",
+    "jira",
+    "methodes agiles",
+    "agile methodologies",
+    "agile methodology"
+   ]
+  },
+  "project_management": {
+   "name": "Project management",
+   "weeks": 3,
+   "prereqs": [],
+   "related": [
+    "agile_scrum",
+    "communication"
+   ],
+   "aliases": [
+    "project management",
+    "gestion de projet",
+    "gestion de projets",
+    "pmp",
+    "prince2",
+    "project planning"
+   ]
+  },
+  "communication": {
+   "name": "Professional communication",
+   "weeks": 2,
+   "prereqs": [],
+   "related": [
+    "project_management",
+    "agile_scrum"
+   ],
+   "aliases": [
+    "communication",
+    "teamwork",
+    "presentation",
+    "communication skills",
+    "soft skills",
+    "travail en equipe",
+    "public speaking"
+   ]
+  },
+  "excel": {
+   "name": "Excel",
+   "weeks": 2,
+   "prereqs": [],
+   "related": [
+    "power_bi",
+    "statistics",
+    "sql"
+   ],
+   "aliases": [
+    "excel",
+    "spreadsheets",
+    "microsoft excel",
+    "ms excel",
+    "pivot tables",
+    "tableaux croises dynamiques",
+    "vba"
+   ]
+  },
+  "power_bi": {
+   "name": "Power BI",
+   "weeks": 3,
+   "prereqs": [
+    "excel"
+   ],
+   "related": [
+    "sql",
+    "data_visualization",
+    "excel"
+   ],
+   "aliases": [
+    "power bi",
+    "powerbi",
+    "dax"
+   ]
+  },
+  "data_visualization": {
+   "name": "Data visualisation",
+   "weeks": 2,
+   "prereqs": [
+    "numpy_pandas"
+   ],
+   "related": [
+    "power_bi",
+    "statistics",
+    "python"
+   ],
+   "aliases": [
+    "data visualization",
+    "data visualisation",
+    "matplotlib",
+    "dashboards",
+    "tableau",
+    "seaborn",
+    "plotly",
+    "looker",
+    "visualisation de donnees",
+    "data viz"
+   ]
+  },
+  "data_engineering": {
+   "name": "Data pipelines (ETL)",
+   "weeks": 5,
+   "prereqs": [
+    "sql",
+    "python"
+   ],
+   "related": [
+    "postgresql",
+    "docker",
+    "cloud",
+    "numpy_pandas"
+   ],
+   "aliases": [
+    "etl",
+    "data pipelines",
+    "data engineering",
+    "airflow",
+    "spark",
+    "pyspark",
+    "kafka",
+    "data warehouse",
+    "hadoop",
+    "dbt",
+    "pipelines de donnees"
+   ]
+  },
+  "nlp": {
+   "name": "Natural language processing",
+   "weeks": 5,
+   "prereqs": [
+    "machine_learning"
+   ],
+   "related": [
+    "deep_learning",
+    "python",
+    "llm_apps"
+   ],
+   "aliases": [
+    "nlp",
+    "natural language processing",
+    "text mining",
+    "traitement du langage naturel",
+    "spacy",
+    "nltk",
+    "hugging face"
+   ]
+  },
+  "computer_vision": {
+   "name": "Computer vision",
+   "weeks": 5,
+   "prereqs": [
+    "deep_learning"
+   ],
+   "related": [
+    "python",
+    "machine_learning"
+   ],
+   "aliases": [
+    "computer vision",
+    "opencv",
+    "image processing",
+    "vision par ordinateur",
+    "yolo"
+   ]
+  },
+  "llm_apps": {
+   "name": "LLM applications",
+   "weeks": 4,
+   "prereqs": [
+    "python",
+    "rest_api"
+   ],
+   "related": [
+    "nlp",
+    "fastapi",
+    "docker",
+    "redis"
+   ],
+   "aliases": [
+    "llm",
+    "llms",
+    "prompt engineering",
+    "rag",
+    "langchain",
+    "generative ai",
+    "large language model",
+    "large language models",
+    "openai api",
+    "chatbot",
+    "chatbots"
+   ]
+  },
+  "mlops": {
+   "name": "MLOps",
+   "weeks": 4,
+   "prereqs": [
+    "machine_learning",
+    "docker"
+   ],
+   "related": [
+    "ci_cd",
+    "cloud",
+    "monitoring"
+   ],
+   "aliases": [
+    "mlops",
+    "model deployment",
+    "mlflow",
+    "kubeflow",
+    "model serving"
+   ]
+  },
+  "ui_ux": {
+   "name": "UI/UX design",
+   "weeks": 4,
+   "prereqs": [],
+   "related": [
+    "figma",
+    "html_css",
+    "flutter"
+   ],
+   "aliases": [
+    "ui",
+    "ux",
+    "ui/ux",
+    "user experience",
+    "design thinking",
+    "wireframes",
+    "wireframing",
+    "prototyping",
+    "user interface design",
+    "maquettage"
+   ]
+  },
+  "figma": {
+   "name": "Figma",
+   "weeks": 1,
+   "prereqs": [],
+   "related": [
+    "ui_ux",
+    "html_css"
+   ],
+   "aliases": [
+    "figma",
+    "adobe xd"
+   ]
+  },
+  "odoo": {
+   "name": "Odoo development",
+   "weeks": 6,
+   "prereqs": [
+    "python",
+    "postgresql"
+   ],
+   "related": [
+    "python",
+    "erp_concepts",
+    "rest_api"
+   ],
+   "aliases": [
+    "odoo"
+   ]
+  },
+  "erp_concepts": {
+   "name": "ERP concepts",
+   "weeks": 2,
+   "prereqs": [],
+   "related": [
+    "odoo",
+    "sql",
+    "project_management"
+   ],
+   "aliases": [
+    "erp",
+    "enterprise resource planning",
+    "sap",
+    "dolibarr"
+   ]
+  },
+  "siem_soc": {
+   "name": "SOC & SIEM",
+   "weeks": 4,
+   "prereqs": [
+    "networking",
+    "cybersecurity_basics"
+   ],
+   "related": [
+    "incident_response",
+    "linux",
+    "monitoring"
+   ],
+   "aliases": [
+    "soc",
+    "siem",
+    "splunk",
+    "security monitoring",
+    "qradar",
+    "wazuh",
+    "security operations center"
+   ]
+  },
+  "incident_response": {
+   "name": "Incident response",
+   "weeks": 3,
+   "prereqs": [
+    "cybersecurity_basics"
+   ],
+   "related": [
+    "siem_soc",
+    "linux",
+    "monitoring"
+   ],
+   "aliases": [
+    "incident response",
+    "forensics",
+    "incident handling",
+    "digital forensics",
+    "reponse aux incidents"
+   ]
+  },
+  "cryptography": {
+   "name": "Applied cryptography",
+   "weeks": 3,
+   "prereqs": [
+    "cybersecurity_basics"
+   ],
+   "related": [
+    "networking",
+    "python"
+   ],
+   "aliases": [
+    "cryptography",
+    "encryption",
+    "tls",
+    "pki",
+    "ssl",
+    "cryptographie",
+    "chiffrement"
+   ]
+  }
+ },
+ "roles": {
+  "mobile_developer": {
+   "name": "Mobile developer",
+   "required": [
+    "flutter",
+    "dart",
+    "rest_api",
+    "git",
+    "testing"
+   ],
+   "aliases": [
+    "mobile developer",
+    "mobile dev",
+    "flutter developer",
+    "mobile app developer"
+   ]
+  },
+  "backend_developer": {
+   "name": "Backend developer",
+   "required": [
+    "python",
+    "flask",
+    "mysql",
+    "rest_api",
+    "git",
+    "docker"
+   ],
+   "aliases": [
+    "backend developer",
+    "back end developer",
+    "backend dev",
+    "backend engineer",
+    "backend"
+   ]
+  },
+  "ml_engineer": {
+   "name": "Machine learning engineer",
+   "required": [
+    "python",
+    "numpy_pandas",
+    "statistics",
+    "machine_learning",
+    "sql",
+    "git"
+   ],
+   "aliases": [
+    "ml engineer",
+    "machine learning engineer"
+   ]
+  },
+  "security_analyst": {
+   "name": "Security analyst",
+   "required": [
+    "networking",
+    "linux",
+    "cybersecurity_basics",
+    "pentesting",
+    "python"
+   ],
+   "aliases": [
+    "security analyst",
+    "cybersecurity analyst",
+    "security engineer",
+    "pentester",
+    "penetration tester",
+    "ethical hacker"
+   ]
+  },
+  "fullstack_web_developer": {
+   "name": "Full-stack web developer",
+   "required": [
+    "html_css",
+    "javascript",
+    "react",
+    "nodejs",
+    "sql",
+    "git",
+    "rest_api"
+   ],
+   "aliases": [
+    "full stack developer",
+    "fullstack developer",
+    "full stack",
+    "fullstack",
+    "web developer"
+   ]
+  },
+  "devops_engineer": {
+   "name": "DevOps engineer",
+   "required": [
+    "linux",
+    "docker",
+    "ci_cd",
+    "cloud",
+    "networking",
+    "git"
+   ],
+   "aliases": [
+    "devops engineer",
+    "devops"
+   ]
+  },
+  "data_analyst": {
+   "name": "Data analyst",
+   "required": [
+    "sql",
+    "excel",
+    "python",
+    "numpy_pandas",
+    "data_visualization",
+    "statistics"
+   ],
+   "aliases": [
+    "data analyst",
+    "analyste de donnees",
+    "bi analyst"
+   ]
+  },
+  "data_engineer": {
+   "name": "Data engineer",
+   "required": [
+    "python",
+    "sql",
+    "data_engineering",
+    "postgresql",
+    "docker",
+    "git"
+   ],
+   "aliases": [
+    "data engineer",
+    "ingenieur donnees"
+   ]
+  },
+  "qa_engineer": {
+   "name": "QA engineer",
+   "required": [
+    "testing",
+    "git",
+    "python",
+    "agile_scrum",
+    "rest_api"
+   ],
+   "aliases": [
+    "qa engineer",
+    "test engineer",
+    "tester"
+   ]
+  },
+  "cloud_engineer": {
+   "name": "Cloud engineer",
+   "required": [
+    "cloud",
+    "aws",
+    "linux",
+    "terraform",
+    "docker",
+    "networking"
+   ],
+   "aliases": [
+    "cloud engineer",
+    "ingenieur cloud"
+   ]
+  },
+  "sre_engineer": {
+   "name": "Site reliability engineer",
+   "required": [
+    "linux",
+    "kubernetes",
+    "monitoring",
+    "bash_scripting",
+    "ci_cd",
+    "cloud"
+   ],
+   "aliases": [
+    "sre",
+    "site reliability engineer"
+   ]
+  },
+  "erp_developer": {
+   "name": "ERP / Odoo developer",
+   "required": [
+    "python",
+    "postgresql",
+    "odoo",
+    "erp_concepts",
+    "git",
+    "rest_api"
+   ],
+   "aliases": [
+    "odoo developer",
+    "erp developer",
+    "developpeur odoo"
+   ]
+  },
+  "ui_ux_designer": {
+   "name": "UI/UX designer",
+   "required": [
+    "ui_ux",
+    "figma",
+    "html_css",
+    "communication"
+   ],
+   "aliases": [
+    "ui designer",
+    "ux designer",
+    "product designer"
+   ]
+  },
+  "soc_analyst": {
+   "name": "SOC analyst",
+   "required": [
+    "siem_soc",
+    "networking",
+    "linux",
+    "incident_response",
+    "cybersecurity_basics"
+   ],
+   "aliases": [
+    "soc analyst",
+    "security operations",
+    "analyste soc"
+   ]
+  },
+  "llm_engineer": {
+   "name": "AI / LLM engineer",
+   "required": [
+    "python",
+    "llm_apps",
+    "nlp",
+    "fastapi",
+    "docker",
+    "git"
+   ],
+   "aliases": [
+    "llm engineer",
+    "ai engineer",
+    "ingenieur ia",
+    "genai engineer"
+   ]
+  },
+  "java_backend_developer": {
+   "name": "Java backend developer",
+   "required": [
+    "java",
+    "spring_boot",
+    "sql",
+    "rest_api",
+    "git",
+    "microservices"
+   ],
+   "aliases": [
+    "java developer",
+    "spring developer",
+    "java backend"
+   ]
+  },
+  "nodejs_backend_developer": {
+   "name": "Node.js / NestJS backend developer",
+   "required": [
+    "nodejs",
+    "typescript",
+    "nestjs",
+    "postgresql",
+    "rest_api",
+    "git"
+   ],
+   "aliases": [
+    "nestjs developer",
+    "node backend",
+    "node.js developer"
+   ]
+  },
+  "android_developer": {
+   "name": "Android developer",
+   "required": [
+    "android",
+    "kotlin",
+    "java",
+    "rest_api",
+    "git"
+   ],
+   "aliases": [
+    "android developer",
+    "developpeur android"
+   ]
+  },
+  "project_manager": {
+   "name": "IT project manager",
+   "required": [
+    "project_management",
+    "agile_scrum",
+    "communication",
+    "excel"
+   ],
+   "aliases": [
+    "project manager",
+    "chef de projet",
+    "scrum master"
+   ]
+  },
+  "data_scientist": {
+   "name": "Data scientist",
+   "required": [
+    "python",
+    "statistics",
+    "numpy_pandas",
+    "machine_learning",
+    "data_visualization",
+    "sql"
+   ],
+   "aliases": [
+    "data scientist",
+    "data science",
+    "scientifique des donnees"
+   ]
+  },
+  "frontend_developer": {
+   "name": "Frontend developer",
+   "required": [
+    "html_css",
+    "javascript",
+    "react",
+    "git",
+    "testing"
+   ],
+   "aliases": [
+    "frontend developer",
+    "front end developer",
+    "react developer",
+    "developpeur front end"
+   ]
+  }
+ },
+ "jobs": [
+  {
+   "id": "j1",
+   "title": "Junior Flutter Developer",
+   "city": "Yaounde",
+   "required": [
+    "flutter",
+    "dart",
+    "git"
+   ],
+   "nice": [
+    "rest_api",
+    "testing"
+   ],
+   "min_years": 0,
+   "education": "any"
+  },
+  {
+   "id": "j2",
+   "title": "Mobile App Developer",
+   "city": "Douala",
+   "required": [
+    "flutter",
+    "dart",
+    "rest_api",
+    "git"
+   ],
+   "nice": [
+    "testing",
+    "mysql"
+   ],
+   "min_years": 1,
+   "education": "any"
+  },
+  {
+   "id": "j3",
+   "title": "Backend Python Developer",
+   "city": "Yaounde",
+   "required": [
+    "python",
+    "flask",
+    "sql",
+    "rest_api"
+   ],
+   "nice": [
+    "docker",
+    "mysql",
+    "git"
+   ],
+   "min_years": 1,
+   "education": "bachelor"
+  },
+  {
+   "id": "j4",
+   "title": "Junior API Developer",
+   "city": "Remote",
+   "required": [
+    "python",
+    "rest_api",
+    "git"
+   ],
+   "nice": [
+    "flask",
+    "docker"
+   ],
+   "min_years": 0,
+   "education": "any"
+  },
+  {
+   "id": "j5",
+   "title": "Data Analyst",
+   "city": "Douala",
+   "required": [
+    "python",
+    "sql",
+    "statistics",
+    "numpy_pandas"
+   ],
+   "nice": [
+    "machine_learning"
+   ],
+   "min_years": 0,
+   "education": "bachelor"
+  },
+  {
+   "id": "j6",
+   "title": "Machine Learning Engineer",
+   "city": "Remote",
+   "required": [
+    "python",
+    "machine_learning",
+    "numpy_pandas",
+    "statistics"
+   ],
+   "nice": [
+    "deep_learning",
+    "docker",
+    "cloud"
+   ],
+   "min_years": 2,
+   "education": "bachelor"
+  },
+  {
+   "id": "j7",
+   "title": "Junior Web Developer",
+   "city": "Yaounde",
+   "required": [
+    "html_css",
+    "javascript",
+    "git"
+   ],
+   "nice": [
+    "react",
+    "nodejs"
+   ],
+   "min_years": 0,
+   "education": "any"
+  },
+  {
+   "id": "j8",
+   "title": "Full-Stack Developer",
+   "city": "Remote",
+   "required": [
+    "javascript",
+    "react",
+    "nodejs",
+    "sql",
+    "rest_api"
+   ],
+   "nice": [
+    "docker",
+    "git"
+   ],
+   "min_years": 2,
+   "education": "bachelor"
+  },
+  {
+   "id": "j9",
+   "title": "Network Technician",
+   "city": "Yaounde",
+   "required": [
+    "networking",
+    "linux"
+   ],
+   "nice": [
+    "cybersecurity_basics"
+   ],
+   "min_years": 0,
+   "education": "any"
+  },
+  {
+   "id": "j10",
+   "title": "Security Analyst",
+   "city": "Douala",
+   "required": [
+    "cybersecurity_basics",
+    "networking",
+    "linux"
+   ],
+   "nice": [
+    "pentesting",
+    "python"
+   ],
+   "min_years": 1,
+   "education": "bachelor"
+  },
+  {
+   "id": "j11",
+   "title": "Penetration Tester",
+   "city": "Remote",
+   "required": [
+    "pentesting",
+    "cybersecurity_basics",
+    "linux",
+    "python"
+   ],
+   "nice": [
+    "networking"
+   ],
+   "min_years": 2,
+   "education": "bachelor"
+  },
+  {
+   "id": "j12",
+   "title": "DevOps Engineer",
+   "city": "Remote",
+   "required": [
+    "linux",
+    "docker",
+    "ci_cd",
+    "git"
+   ],
+   "nice": [
+    "cloud",
+    "networking"
+   ],
+   "min_years": 2,
+   "education": "bachelor"
+  },
+  {
+   "id": "j13",
+   "title": "Cloud Support Engineer",
+   "city": "Douala",
+   "required": [
+    "cloud",
+    "linux",
+    "networking"
+   ],
+   "nice": [
+    "docker"
+   ],
+   "min_years": 1,
+   "education": "any"
+  },
+  {
+   "id": "j14",
+   "title": "QA / Test Engineer",
+   "city": "Yaounde",
+   "required": [
+    "testing",
+    "git",
+    "python"
+   ],
+   "nice": [
+    "ci_cd"
+   ],
+   "min_years": 0,
+   "education": "any"
+  },
+  {
+   "id": "x1",
+   "title": "Data Analyst",
+   "city": "Yaounde",
+   "required": [
+    "sql",
+    "excel",
+    "data_visualization"
+   ],
+   "nice": [
+    "python",
+    "power_bi"
+   ],
+   "min_years": 0,
+   "education": "bachelor"
+  },
+  {
+   "id": "x2",
+   "title": "BI Developer",
+   "city": "Douala",
+   "required": [
+    "sql",
+    "power_bi",
+    "excel"
+   ],
+   "nice": [
+    "python",
+    "data_visualization"
+   ],
+   "min_years": 1,
+   "education": "bachelor"
+  },
+  {
+   "id": "x3",
+   "title": "Data Engineer",
+   "city": "Remote",
+   "required": [
+    "python",
+    "sql",
+    "data_engineering",
+    "docker"
+   ],
+   "nice": [
+    "postgresql",
+    "cloud",
+    "git"
+   ],
+   "min_years": 2,
+   "education": "bachelor"
+  },
+  {
+   "id": "x4",
+   "title": "Junior QA Engineer",
+   "city": "Yaounde",
+   "required": [
+    "testing",
+    "agile_scrum"
+   ],
+   "nice": [
+    "python",
+    "git",
+    "rest_api"
+   ],
+   "min_years": 0,
+   "education": "any"
+  },
+  {
+   "id": "x5",
+   "title": "Automation Test Engineer",
+   "city": "Remote",
+   "required": [
+    "testing",
+    "python",
+    "ci_cd",
+    "rest_api"
+   ],
+   "nice": [
+    "docker",
+    "git"
+   ],
+   "min_years": 2,
+   "education": "bachelor"
+  },
+  {
+   "id": "x6",
+   "title": "Cloud Engineer",
+   "city": "Remote",
+   "required": [
+    "cloud",
+    "aws",
+    "linux",
+    "terraform"
+   ],
+   "nice": [
+    "docker",
+    "kubernetes",
+    "networking"
+   ],
+   "min_years": 2,
+   "education": "bachelor"
+  },
+  {
+   "id": "x7",
+   "title": "Site Reliability Engineer",
+   "city": "Remote",
+   "required": [
+    "linux",
+    "kubernetes",
+    "monitoring",
+    "ci_cd"
+   ],
+   "nice": [
+    "terraform",
+    "bash_scripting",
+    "cloud"
+   ],
+   "min_years": 3,
+   "education": "bachelor"
+  },
+  {
+   "id": "x8",
+   "title": "Odoo Developer",
+   "city": "Yaounde",
+   "required": [
+    "python",
+    "odoo",
+    "postgresql",
+    "erp_concepts"
+   ],
+   "nice": [
+    "git",
+    "rest_api"
+   ],
+   "min_years": 1,
+   "education": "bachelor"
+  },
+  {
+   "id": "x9",
+   "title": "Junior Odoo Developer",
+   "city": "Douala",
+   "required": [
+    "python",
+    "odoo"
+   ],
+   "nice": [
+    "postgresql",
+    "erp_concepts",
+    "git"
+   ],
+   "min_years": 0,
+   "education": "any"
+  },
+  {
+   "id": "x10",
+   "title": "ERP Functional Consultant",
+   "city": "Douala",
+   "required": [
+    "erp_concepts",
+    "project_management",
+    "communication"
+   ],
+   "nice": [
+    "odoo",
+    "sql",
+    "excel"
+   ],
+   "min_years": 1,
+   "education": "bachelor"
+  },
+  {
+   "id": "x11",
+   "title": "UI/UX Designer",
+   "city": "Yaounde",
+   "required": [
+    "ui_ux",
+    "figma",
+    "communication"
+   ],
+   "nice": [
+    "html_css"
+   ],
+   "min_years": 0,
+   "education": "any"
+  },
+  {
+   "id": "x12",
+   "title": "Product Designer",
+   "city": "Remote",
+   "required": [
+    "ui_ux",
+    "figma",
+    "html_css",
+    "communication"
+   ],
+   "nice": [
+    "agile_scrum"
+   ],
+   "min_years": 2,
+   "education": "bachelor"
+  },
+  {
+   "id": "x13",
+   "title": "SOC Analyst (Tier 1)",
+   "city": "Douala",
+   "required": [
+    "siem_soc",
+    "networking",
+    "cybersecurity_basics"
+   ],
+   "nice": [
+    "linux",
+    "incident_response"
+   ],
+   "min_years": 0,
+   "education": "bachelor"
+  },
+  {
+   "id": "x14",
+   "title": "Incident Responder",
+   "city": "Remote",
+   "required": [
+    "incident_response",
+    "linux",
+    "siem_soc",
+    "networking"
+   ],
+   "nice": [
+    "python",
+    "cryptography"
+   ],
+   "min_years": 3,
+   "education": "bachelor"
+  },
+  {
+   "id": "x15",
+   "title": "AI / LLM Engineer",
+   "city": "Remote",
+   "required": [
+    "python",
+    "llm_apps",
+    "fastapi",
+    "rest_api"
+   ],
+   "nice": [
+    "nlp",
+    "docker",
+    "redis",
+    "mlops"
+   ],
+   "min_years": 1,
+   "education": "bachelor"
+  },
+  {
+   "id": "x16",
+   "title": "NLP Engineer",
+   "city": "Remote",
+   "required": [
+    "python",
+    "nlp",
+    "machine_learning",
+    "deep_learning"
+   ],
+   "nice": [
+    "llm_apps",
+    "docker"
+   ],
+   "min_years": 2,
+   "education": "master"
+  },
+  {
+   "id": "x17",
+   "title": "Computer Vision Engineer",
+   "city": "Remote",
+   "required": [
+    "python",
+    "computer_vision",
+    "deep_learning"
+   ],
+   "nice": [
+    "docker",
+    "mlops"
+   ],
+   "min_years": 2,
+   "education": "master"
+  },
+  {
+   "id": "x18",
+   "title": "MLOps Engineer",
+   "city": "Remote",
+   "required": [
+    "mlops",
+    "docker",
+    "python",
+    "ci_cd"
+   ],
+   "nice": [
+    "kubernetes",
+    "cloud",
+    "monitoring"
+   ],
+   "min_years": 2,
+   "education": "bachelor"
+  },
+  {
+   "id": "x19",
+   "title": "Java Backend Developer",
+   "city": "Douala",
+   "required": [
+    "java",
+    "spring_boot",
+    "sql",
+    "rest_api"
+   ],
+   "nice": [
+    "microservices",
+    "docker",
+    "git"
+   ],
+   "min_years": 1,
+   "education": "bachelor"
+  },
+  {
+   "id": "x20",
+   "title": "Android Developer",
+   "city": "Yaounde",
+   "required": [
+    "android",
+    "kotlin",
+    "rest_api"
+   ],
+   "nice": [
+    "java",
+    "git",
+    "testing"
+   ],
+   "min_years": 1,
+   "education": "any"
+  },
+  {
+   "id": "x21",
+   "title": "React Native Developer",
+   "city": "Remote",
+   "required": [
+    "react_native",
+    "javascript",
+    "rest_api"
+   ],
+   "nice": [
+    "typescript",
+    "git",
+    "testing"
+   ],
+   "min_years": 1,
+   "education": "any"
+  },
+  {
+   "id": "x22",
+   "title": "NestJS Backend Developer",
+   "city": "Remote",
+   "required": [
+    "nodejs",
+    "typescript",
+    "nestjs",
+    "rest_api"
+   ],
+   "nice": [
+    "postgresql",
+    "docker",
+    "git"
+   ],
+   "min_years": 1,
+   "education": "bachelor"
+  },
+  {
+   "id": "x23",
+   "title": "Next.js Frontend Developer",
+   "city": "Remote",
+   "required": [
+    "react",
+    "nextjs",
+    "typescript",
+    "html_css"
+   ],
+   "nice": [
+    "rest_api",
+    "testing",
+    "git"
+   ],
+   "min_years": 1,
+   "education": "any"
+  },
+  {
+   "id": "x24",
+   "title": "PHP / Laravel Developer",
+   "city": "Yaounde",
+   "required": [
+    "php",
+    "laravel",
+    "mysql"
+   ],
+   "nice": [
+    "html_css",
+    "git",
+    "rest_api"
+   ],
+   "min_years": 0,
+   "education": "any"
+  },
+  {
+   "id": "x25",
+   "title": "Django Developer",
+   "city": "Remote",
+   "required": [
+    "python",
+    "django",
+    "postgresql",
+    "rest_api"
+   ],
+   "nice": [
+    "docker",
+    "git",
+    "testing"
+   ],
+   "min_years": 1,
+   "education": "bachelor"
+  },
+  {
+   "id": "x26",
+   "title": ".NET Developer",
+   "city": "Douala",
+   "required": [
+    "csharp",
+    "dotnet",
+    "sql"
+   ],
+   "nice": [
+    "azure",
+    "rest_api",
+    "git"
+   ],
+   "min_years": 1,
+   "education": "bachelor"
+  },
+  {
+   "id": "x27",
+   "title": "Go Backend Developer",
+   "city": "Remote",
+   "required": [
+    "golang",
+    "rest_api",
+    "microservices"
+   ],
+   "nice": [
+    "docker",
+    "kubernetes",
+    "postgresql"
+   ],
+   "min_years": 2,
+   "education": "bachelor"
+  },
+  {
+   "id": "x28",
+   "title": "Solutions Architect",
+   "city": "Remote",
+   "required": [
+    "system_design",
+    "microservices",
+    "cloud",
+    "communication"
+   ],
+   "nice": [
+    "kubernetes",
+    "aws",
+    "sql"
+   ],
+   "min_years": 5,
+   "education": "bachelor"
+  },
+  {
+   "id": "x29",
+   "title": "IT Project Manager",
+   "city": "Yaounde",
+   "required": [
+    "project_management",
+    "agile_scrum",
+    "communication"
+   ],
+   "nice": [
+    "excel",
+    "erp_concepts"
+   ],
+   "min_years": 2,
+   "education": "bachelor"
+  },
+  {
+   "id": "x30",
+   "title": "Scrum Master",
+   "city": "Remote",
+   "required": [
+    "agile_scrum",
+    "communication",
+    "project_management"
+   ],
+   "nice": [
+    "git"
+   ],
+   "min_years": 2,
+   "education": "any"
+  },
+  {
+   "id": "x31",
+   "title": "Data Scientist",
+   "city": "Remote",
+   "required": [
+    "python",
+    "statistics",
+    "numpy_pandas",
+    "machine_learning"
+   ],
+   "nice": [
+    "sql",
+    "data_visualization",
+    "deep_learning"
+   ],
+   "min_years": 2,
+   "education": "bachelor"
+  },
+  {
+   "id": "x32",
+   "title": "Junior Data Scientist",
+   "city": "Douala",
+   "required": [
+    "python",
+    "statistics",
+    "numpy_pandas"
+   ],
+   "nice": [
+    "machine_learning",
+    "sql"
+   ],
+   "min_years": 0,
+   "education": "bachelor"
+  },
+  {
+   "id": "x33",
+   "title": "Frontend Developer",
+   "city": "Douala",
+   "required": [
+    "html_css",
+    "javascript",
+    "react"
+   ],
+   "nice": [
+    "typescript",
+    "git",
+    "testing"
+   ],
+   "min_years": 1,
+   "education": "any"
+  },
+  {
+   "id": "x34",
+   "title": "Junior Web Developer",
+   "city": "Yaounde",
+   "required": [
+    "html_css",
+    "javascript",
+    "git"
+   ],
+   "nice": [
+    "react",
+    "rest_api"
+   ],
+   "min_years": 0,
+   "education": "any"
+  },
+  {
+   "id": "x35",
+   "title": "Network Administrator",
+   "city": "Douala",
+   "required": [
+    "networking",
+    "linux",
+    "cybersecurity_basics"
+   ],
+   "nice": [
+    "bash_scripting",
+    "monitoring"
+   ],
+   "min_years": 1,
+   "education": "any"
+  },
+  {
+   "id": "x36",
+   "title": "Technical Support Engineer",
+   "city": "Yaounde",
+   "required": [
+    "linux",
+    "networking",
+    "communication"
+   ],
+   "nice": [
+    "sql",
+    "bash_scripting"
+   ],
+   "min_years": 0,
+   "education": "any"
+  },
+  {
+   "id": "x37",
+   "title": "Data Visualization Analyst",
+   "city": "Remote",
+   "required": [
+    "data_visualization",
+    "excel",
+    "sql"
+   ],
+   "nice": [
+    "power_bi",
+    "python"
+   ],
+   "min_years": 1,
+   "education": "bachelor"
+  },
+  {
+   "id": "x38",
+   "title": "Cybersecurity Consultant",
+   "city": "Remote",
+   "required": [
+    "cybersecurity_basics",
+    "pentesting",
+    "networking",
+    "communication"
+   ],
+   "nice": [
+    "cryptography",
+    "python"
+   ],
+   "min_years": 2,
+   "education": "bachelor"
+  }
+ ]
+}

@@ -1,0 +1,348 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Career Navigator AI</title>
+  <link rel="icon" type="image/png" href="/static/logo-128.png">
+  <link rel="stylesheet" href="/static/vendor/maplibre-gl.css">
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <div class="shell">
+    <aside class="rail">
+      <div class="brand">
+        <span class="mark"><img src="/static/logo-128.png" alt="" width="40" height="40"></span>
+        <span><b>Career Navigator</b><small>AI, with direction.</small></span>
+      </div>
+      <nav aria-label="Workspace">
+        <p class="eyebrow">WORKSPACE</p>
+        <button class="tab" data-panel="chat" aria-current="page"><img src="/static/icons/assistant.svg" alt="" width="20" height="20">Assistant</button>
+        <button class="tab" data-panel="career"><img src="/static/icons/career.svg" alt="" width="20" height="20">Career</button>
+        <button class="tab" data-panel="recruiter"><img src="/static/icons/recruiter.svg" alt="" width="20" height="20">Recruiter</button>
+        <button class="tab" data-panel="trip"><img src="/static/icons/trips.svg" alt="" width="20" height="20">Trips</button>
+        <button class="tab" data-panel="health"><img src="/static/icons/health.svg" alt="" width="20" height="20">Health</button>
+        <button class="tab" data-panel="queue"><img src="/static/icons/queue.svg" alt="" width="20" height="20">Queue</button>
+        <button class="tab" data-panel="models"><img src="/static/icons/models.svg" alt="" width="20" height="20">Models</button>
+      </nav>
+      <div class="rail-foot">
+        <div class="data-card">
+          <img src="/static/icons/key.svg" alt="" width="20" height="20">
+          <b>Your data, your choice</b>
+          <small>Manage your connection and conversation history.</small>
+          <button type="button" id="open-settings" class="link">Connection settings</button>
+        </div>
+        <button type="button" class="plain" id="open-help"><img src="/static/icons/help.svg" alt="" width="20" height="20">Help &amp; support</button>
+        <button type="button" class="plain" id="open-settings-2"><img src="/static/icons/settings.svg" alt="" width="20" height="20">Settings</button>
+        <p class="country">CAMEROON · EN / FR</p>
+      </div>
+    </aside>
+
+    <div class="content">
+      <header class="topbar">
+        <p class="crumb">Workspace / <span id="crumb">Assistant</span></p>
+        <div class="topbar-right">
+          <span class="status" id="status-chip"><i></i><span>Checking…</span></span>
+          <div class="seg" role="group" aria-label="Language">
+            <button type="button" data-lang="en" aria-pressed="true">EN</button><span>/</span><button type="button" data-lang="fr" aria-pressed="false">FR</button>
+          </div>
+        </div>
+      </header>
+      <div class="conn" id="conn-banner" role="status" hidden></div>
+
+      <main>
+        <!-- Assistant -->
+        <section class="panel" id="panel-chat">
+          <header class="panel-head"><h1>Assistant</h1><p>A little clarity. A better next step.</p></header>
+          <div class="grid chat-grid">
+            <div class="stack">
+              <div class="card dark hero">
+                <p class="eyebrow cyan">YOUR EVERYDAY CO-PILOT</p>
+                <h2>A clearer path starts here.</h2>
+                <p>Careers, journeys and everyday questions. One place to begin.</p>
+              </div>
+              <div class="card">
+                <h3>What I know about you</h3>
+                <p class="small">Used only in this conversation</p>
+                <div class="chips" id="chat-ctx"><span class="small">Nothing yet. Tell me what you know.</span></div>
+                <div class="card-actions"><button type="button" class="link" id="chat-forget-ctx">Forget</button></div>
+              </div>
+              <div class="card">
+                <h3>Not sure where to start?</h3>
+                <div class="starters" id="chat-examples"></div>
+              </div>
+            </div>
+            <div class="card chat">
+              <div class="chat-head">
+                <div><h3>Your next career move</h3><p class="small" id="chat-sub">Today · A fresh start</p></div>
+                <button type="button" class="ghost" id="chat-new">+ New conversation</button>
+              </div>
+              <div class="log" id="chat-log" aria-live="polite"></div>
+              <form id="chat-form" class="composer">
+                <input id="chat-input" type="text" autocomplete="off" placeholder="Ask about a career, a journey, or what comes next…" aria-label="Message">
+                <button class="send" type="submit" aria-label="Send">↑</button>
+              </form>
+              <div class="chat-foot"><span>Enter to send</span><button type="button" class="link" id="chat-forget">Forget this conversation</button></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Career -->
+        <section class="panel" id="panel-career" hidden>
+          <header class="panel-head"><h1>Career</h1><p>Turn what you know into what comes next.</p></header>
+          <div class="card tabsbar" role="tablist" id="career-tabs">
+            <button role="tab" data-tab="cv" aria-selected="true">CV analysis</button>
+            <button role="tab" data-tab="skills" aria-selected="false">Skills</button>
+            <button role="tab" data-tab="path" aria-selected="false">Learning path</button>
+            <button role="tab" data-tab="plan" aria-selected="false">Study plan</button>
+            <button role="tab" data-tab="match" aria-selected="false">Job matches</button>
+          </div>
+          <div class="grid two-col">
+            <form class="card form" id="career-form">
+              <h3>Your starting point</h3>
+              <p class="small">Upload a CV or tell us what you know.</p>
+              <label class="drop" id="career-drop">
+                <span class="arrow">↑</span>
+                <b>Drop your CV here</b>
+                <span><u>Choose a file</u> · or paste text below</span>
+                <small>PDF, Word, ODT, HTML, TXT or scan</small>
+                <input type="file" id="career-file" accept=".pdf,.doc,.docx,.odt,.html,.htm,.txt,.png,.jpg,.jpeg,.tif,.tiff,.bmp,.webp" hidden>
+              </label>
+              <div class="filelist" id="career-fileline"></div>
+              <label>Or paste your CV text <textarea id="career-paste" rows="3" placeholder="Paste the text of your CV"></textarea></label>
+              <div class="row">
+                <label>Experience (years) <input id="career-years" type="number" min="0" max="40" value="0"></label>
+                <label>Education <select id="career-edu"><option value="secondary">Secondary</option><option value="bachelor" selected>Bachelor</option><option value="master">Master</option></select></label>
+              </div>
+              <label>Target role <select id="career-role"></select></label>
+              <label>Weeks available <input id="career-weeks" type="number" min="1" max="104" value="8"></label>
+              <button class="primary" type="submit" id="career-go">Analyse my CV →</button>
+              <p class="small">You can edit every AI assumption. Your CV is not a hiring decision.</p>
+            </form>
+            <div class="stack" id="career-result"><div class="card result"><p class="empty">Add a CV, or choose your skills in the Skills tab.</p></div></div>
+          </div>
+        </section>
+
+        <!-- Recruiter -->
+        <section class="panel" id="panel-recruiter" hidden>
+          <header class="panel-head"><h1>Recruiter</h1><p>Find the right fit. Keep people in the decision.</p></header>
+          <div class="banner blue" id="rec-notice" role="note">
+            <b>You make the decision. Always.</b>
+            <span>The recruiter always decides: nothing is rejected automatically. Sex, age, address and photo are never read. Name, e-mail and phone never count in the score.</span>
+          </div>
+          <div class="grid rec-grid">
+            <form class="card form" id="rec-form">
+              <h3>Define the role</h3>
+              <label>Existing posting or custom criteria <select id="rec-job"></select></label>
+              <fieldset id="rec-custom">
+                <p class="field-title">Must-have skills · filters</p>
+                <div class="chips toggle" id="rec-must"></div>
+                <p class="field-title">Nice-to-have skills · raise the score</p>
+                <div class="chips toggle" id="rec-nice"></div>
+                <div class="row">
+                  <label>Min. experience <input id="rec-years" type="number" min="0" max="40" value="0"></label>
+                  <label>Min. education <select id="rec-degree">
+                    <option value="0">None</option><option value="1">Baccalauréat</option><option value="2">Bac+2 (BTS/DUT/HND)</option>
+                    <option value="3">Licence / Bachelor</option><option value="4">Master / Ingénieur</option><option value="5">Doctorat</option></select></label>
+                </div>
+              </fieldset>
+              <p class="field-title">Required languages</p>
+              <div class="chips">
+                <label class="chipcheck"><input type="checkbox" id="rec-lang-en"><span>English</span></label>
+                <label class="chipcheck"><input type="checkbox" id="rec-lang-fr"><span>French</span></label>
+              </div>
+              <hr>
+              <h3>Add candidate CVs</h3>
+              <label class="drop" id="rec-drop">
+                <span class="arrow">↑</span><b>Drop files or browse</b>
+                <small>Up to 50 CVs · paste text instead</small>
+                <small id="rec-ocr-note">Scan reading depends on server support.</small>
+                <input id="rec-files" type="file" multiple accept=".pdf,.doc,.docx,.odt,.html,.htm,.txt,.png,.jpg,.jpeg,.tif,.tiff,.bmp,.webp" hidden>
+              </label>
+              <label>Or paste one CV <textarea id="rec-paste" rows="3" placeholder="Paste the text of a CV, then choose Add pasted CV"></textarea></label>
+              <button type="button" class="ghost" id="rec-add">Add pasted CV</button>
+              <div id="rec-list" class="filelist"></div>
+              <label>Report language <select id="rec-lang"><option value="fr">Français</option><option value="en">English</option></select></label>
+              <button class="primary" type="submit">Rank candidates →</button>
+              <p class="small">Ranking supports review, not rejection.</p>
+            </form>
+            <div class="stack" id="rec-result"><div class="card result"><p class="empty">Add CVs and choose Rank candidates.</p></div></div>
+          </div>
+        </section>
+
+        <!-- Trips -->
+        <section class="panel" id="panel-trip" hidden>
+          <header class="panel-head"><h1>Trips</h1><p>Plan a clearer journey across Cameroon.</p></header>
+          <div class="tabsbar" id="trips-tabs" role="tablist" aria-label="Trips sections">
+            <button type="button" role="tab" data-tt="plan" aria-selected="true">Plan a route</button>
+            <button type="button" role="tab" data-tt="itins" aria-selected="false">My itineraries</button>
+            <button type="button" role="tab" data-tt="foryou" aria-selected="false">For you</button>
+          </div>
+          <div id="trips-plan" class="grid two-col">
+            <form class="card form" id="trip-form">
+              <h3>Where are you heading?</h3>
+              <p class="small">Search any city, neighbourhood, hotel, market or hospital in Cameroon.</p>
+              <div class="field"><span class="lbl">From</span><div class="combo" id="trip-from"></div></div>
+              <div class="field"><span class="lbl">To</span><div class="combo" id="trip-to"></div></div>
+              <div class="inline">
+                <button type="button" class="link" id="trip-addstop">+ Add a stop</button>
+                <label class="check"><input id="trip-round" type="checkbox"> Return to start</label>
+              </div>
+              <div id="trip-stops-wrap" hidden>
+                <p class="field-title">Stops (anywhere in Cameroon)</p>
+                <div class="combo" id="trip-stop-pick"></div>
+                <div class="chips" id="trip-stops"></div>
+                <button type="button" class="ghost" id="trip-plan-btn">Order my stops</button>
+              </div>
+              <hr>
+              <label>Departure time <b class="val" id="trip-hour-val"></b>
+                <input id="trip-hour" type="range" min="0" max="23.75" step="0.25" value="8"></label>
+              <div class="row">
+                <label class="check pill"><input id="trip-rain" type="checkbox"> Raining</label>
+                <label class="check pill"><input id="trip-weekend" type="checkbox"> Weekend</label>
+              </div>              <div class="seg wide" role="group" aria-label="Route mode">
+                <button type="button" data-mode="time" aria-pressed="true">Fastest</button>
+                <button type="button" data-mode="distance" aria-pressed="false">Shortest</button>
+              </div>
+              <input type="hidden" id="trip-mode" value="time">
+              <button class="primary" type="submit">Find the route →</button>
+              <button type="button" class="ghost" id="trip-departure-btn">Best time to leave</button>
+              <p class="small">All 10 regions, 49 towns and about 1000 places. Roads between towns are real (OpenStreetMap); inside Yaoundé the traffic model applies, elsewhere local legs are estimates.</p>
+              <button type="button" class="link" id="trip-hospital">Find the nearest hospital ↗</button>
+            </form>
+            <div class="stack">
+              <div class="card mapcard">
+                <div class="mapbar">
+                  <div class="seg" role="group" aria-label="Map extent">
+                    <button type="button" data-view="country" aria-pressed="true">Country overview</button>
+                    <button type="button" data-view="city" aria-pressed="false">City detail</button>
+                  </div>
+                  <div class="mapctl">
+                    <label class="check relief" id="map-relief-wrap" hidden><input id="map-relief" type="checkbox"> Relief</label>
+                    <div class="seg" role="group" aria-label="Map style">
+                      <button type="button" data-style="map" aria-pressed="true">Map</button>
+                      <button type="button" data-style="3d" aria-pressed="false">3D</button>
+                      <button type="button" data-style="satellite" aria-pressed="false">Satellite</button>
+                    </div>
+                  </div>
+                </div>
+                <p class="small" id="map-note">Cameroon road network · pick two places</p>
+                <div id="trip-map"></div>
+                <div class="legend"><span><i class="dot blue"></i> Capital / start</span><span><i class="dot"></i> Town</span><span class="small">Click a town to set the destination · Shift-click for the start</span></div>
+              </div>
+              <div id="trip-result"></div>
+              <div class="card" id="explore">
+                <h3>Explore places</h3>
+                <p class="small">Browse by town and category. Yaoundé has a curated guide; other towns come from OpenStreetMap.</p>
+                <div class="row"><div class="combo" id="explore-city"></div><input type="search" id="explore-q" placeholder="Search a place…" aria-label="Search places"></div>
+                <div class="filters" id="explore-cats"></div>
+                <div class="place-grid" id="explore-list"></div>
+              </div>            </div>
+          </div>
+          <div id="trips-itins" hidden>
+            <div class="itin-bar">
+              <div><h3>My itineraries</h3><p class="small">Trips with days, stops and notes. The route between stops is calculated for you.</p></div>
+              <button type="button" class="primary" id="itin-new">+ New itinerary</button>
+            </div>
+            <div id="itin-editor" hidden></div>
+            <div id="itin-list" class="stack"></div>
+          </div>
+          <div id="trips-foryou" hidden>
+            <div class="card">
+              <h3>Made for you</h3>
+              <p class="small">Choose what you enjoy. Suggestions also learn from the places in your own itineraries and from what locals like.</p>
+              <div class="chips toggle" id="fy-interests" style="margin-top:12px"></div>
+              <div class="row" style="margin-top:14px"><div class="combo" id="fy-city"></div></div>
+            </div>
+            <div class="place-grid fy-grid" id="fy-list"></div>
+          </div>
+        </section>
+
+        <!-- Health -->
+        <section class="panel" id="panel-health" hidden>
+          <header class="panel-head"><h1>Health</h1><p>Understand symptoms. Know when to seek care.</p></header>
+          <div class="banner blue" role="note">
+            <b>Educational guidance. Not medical advice.</b>
+            <span id="health-notice">This tool cannot diagnose or replace a qualified clinician. If you have severe symptoms or feel in immediate danger, seek emergency care now.</span>
+          </div>
+          <div id="health-live"></div>
+          <div class="grid two-col">
+            <form class="card form" id="health-form">
+              <h3>How are you feeling?</h3>
+              <p class="small">Select symptoms to explore guidance.</p>
+              <div class="chips toggle" id="health-symptoms"></div>
+              <div class="row">
+                <label>Age group <select id="health-age"></select></label>
+                <label>Days ill <input id="health-days" type="number" min="0" max="60" value="1"></label>
+              </div>
+              <label>Location <select id="health-loc"></select></label>
+              <div class="redbox">
+                <p><b>! Check for red flags</b></p>
+                <p class="small">Select any to show urgent guidance.</p>
+                <div class="chips toggle red" id="health-red"></div>
+              </div>
+              <button class="primary" type="submit">Show educational guidance →</button>
+              <p class="small">Only share what you are comfortable with.</p>
+            </form>
+            <div class="stack">
+              <div id="health-result"><div class="card result"><p class="empty">Choose symptoms and select Show educational guidance.</p></div></div>
+              <div class="card" id="health-questions"><h3>Which questions matter most?</h3><p class="small">Loading…</p></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Queue -->
+        <section class="panel" id="panel-queue" hidden>
+          <header class="panel-head"><h1>Queue</h1><p>Less time waiting. A clearer way forward.</p></header>
+          <div class="grid two-col">
+            <form class="card form" id="queue-form">
+              <h3>Plan your visit</h3>
+              <p class="small">Sample campus · illustrative queues</p>
+              <label>Service <select id="queue-service"></select></label>
+              <label>Priority <select id="queue-priority"><option value="1">Standard</option><option value="2">Staff or elderly</option><option value="3">Urgent</option></select></label>
+              <p class="small">Choose your start on the map.</p>
+              <hr>
+              <p class="field-title">People waiting</p>
+              <div class="queue-lens" id="queue-lens"></div>
+              <button class="primary" type="submit">Find the best counter →</button>
+              <button type="button" class="ghost" id="queue-schedule-btn">Optimise waiting tickets</button>
+              <button type="button" class="link" id="queue-tune-btn">Tune dispatch weights ↗</button>
+            </form>
+            <div class="stack" id="queue-result"></div>
+          </div>
+        </section>
+
+        <!-- Models -->
+        <section class="panel" id="panel-models" hidden>
+          <header class="panel-head"><h1>Models</h1><p>Know what is behind every recommendation.</p></header>
+          <div class="grid models-grid">
+            <div class="stack">
+              <div class="card dark hero">
+                <p class="eyebrow cyan">TRANSPARENCY FIRST</p>
+                <h2>A score is not a certainty.</h2>
+                <p>Models can be useful without being right every time. Look at the data, the context and the limits.</p>
+              </div>
+              <div class="card">
+                <h3>Explore models</h3>
+                <input type="search" id="models-search" placeholder="Search by task…" aria-label="Search models">
+                <div class="filters" id="models-filters"></div>
+                <button type="button" class="primary" id="models-key">Connect API key</button>
+              </div>
+              <div class="banner blue"><b>Synthetic ≠ real-world proof</b><span>Scores on synthetic data do not establish safety or fairness in real-world use. Review each model before relying on it.</span></div>
+            </div>
+            <div class="cards" id="models-list"></div>
+          </div>
+        </section>
+      </main>
+      <footer class="foot"><span>Designed for clarity. You stay in control.</span><span>Career Navigator AI</span></footer>
+    </div>
+  </div>
+
+  <dialog id="dlg" aria-labelledby="dlg-body"><form method="dialog"><div id="dlg-body"></div><div class="dlg-foot" id="dlg-foot"><button class="ghost" id="dlg-close">Close</button></div></form></dialog>
+  <script src="/static/vendor/maplibre-gl.js"></script>
+  <script src="/static/map.js"></script>
+  <script src="/static/app.js"></script>
+  <script src="/static/trips.js"></script>
+  <script src="/static/itineraries.js"></script>
+</body>
+</html>

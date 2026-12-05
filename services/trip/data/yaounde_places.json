@@ -1,0 +1,2971 @@
+[
+ {
+  "id": "y001",
+  "name": "Monument de la Réunification",
+  "quartier": "Ngoa-Ekelle",
+  "category": "attraction",
+  "description": "Emblème de Yaoundé : la tour spiralée célébrant la réunification du Cameroun francophone et anglophone. Incontournable pour les photos.",
+  "tags": [
+   "history",
+   "culture",
+   "photo"
+  ],
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Monument_de_la_r%C3%A9unification_Yaound%C3%A9_01.JPG?width=800",
+  "avg_price_fcfa": 1000,
+  "best_time": "Journée",
+  "popularity": 90,
+  "lat": 3.8525,
+  "lng": 11.5134,
+  "maps_url": "https://share.google/6Iibyuzc9FUYI1VD6",
+  "images": []
+ },
+ {
+  "id": "y002",
+  "name": "Musée National du Cameroun",
+  "quartier": "Centre-ville",
+  "category": "museum",
+  "description": "Ancien palais présidentiel devenu musée : art, traditions et histoire des différentes régions du Cameroun.",
+  "tags": [
+   "history",
+   "culture",
+   "art"
+  ],
+  "image": null,
+  "avg_price_fcfa": 1500,
+  "best_time": "Mar - Dim, journée",
+  "popularity": 75,
+  "lat": 3.8667,
+  "lng": 11.5167,
+  "maps_url": "https://share.google/COZUXlFo4dMkLCe5O",
+  "images": []
+ },
+ {
+  "id": "y003",
+  "name": "Basilique Marie-Reine-des-Apôtres (Mvolyé)",
+  "quartier": "Mvolyé",
+  "category": "attraction",
+  "description": "Impressionnante basilique sur la colline de Mvolyé, haut lieu spirituel avec une belle vue sur la ville.",
+  "tags": [
+   "culture",
+   "history",
+   "photo"
+  ],
+  "image": null,
+  "avg_price_fcfa": 0,
+  "best_time": "Matin",
+  "popularity": 70,
+  "lat": 3.8579,
+  "lng": 11.5074,
+  "maps_url": "https://share.google/NenhNiZahQ2ES0pgy",
+  "images": []
+ },
+ {
+  "id": "y004",
+  "name": "Cathédrale Notre-Dame-des-Victoires",
+  "quartier": "Centre-ville",
+  "category": "attraction",
+  "description": "La cathédrale du centre-ville, à l'architecture remarquable, cœur historique de la capitale.",
+  "tags": [
+   "culture",
+   "history"
+  ],
+  "image": null,
+  "avg_price_fcfa": 0,
+  "best_time": "Journée",
+  "popularity": 65,
+  "lat": 3.8682,
+  "lng": 11.5157,
+  "maps_url": "https://share.google/7bqWPgykit05g5NBF",
+  "images": []
+ },
+ {
+  "id": "y005",
+  "name": "Mont Fébé — Belvédère",
+  "quartier": "Fébé",
+  "category": "nature",
+  "description": "Le point de vue panoramique sur toute la ville des sept collines. Idéal au coucher du soleil, avec le monastère bénédictin et son musée d'art camerounais.",
+  "tags": [
+   "nature",
+   "photo",
+   "hiking",
+   "romance"
+  ],
+  "image": null,
+  "avg_price_fcfa": 1000,
+  "best_time": "16h - 18h30",
+  "popularity": 86,
+  "lat": 3.893,
+  "lng": 11.5237,
+  "maps_url": "https://share.google/C0GrdnAOJuavNqvt7",
+  "images": []
+ },
+ {
+  "id": "y006",
+  "name": "Zoo de Mvog-Betsi",
+  "quartier": "Mvog-Betsi",
+  "category": "nature",
+  "description": "Le jardin zoologique de Yaoundé : primates, félins et oiseaux. Parfait pour une sortie en famille.",
+  "tags": [
+   "nature",
+   "wildlife",
+   "family"
+  ],
+  "image": null,
+  "avg_price_fcfa": 2000,
+  "best_time": "Matin",
+  "popularity": 68,
+  "lat": 3.858,
+  "lng": 11.487,
+  "maps_url": "https://share.google/aoMuY2KuN2uo225KP",
+  "images": []
+ },
+ {
+  "id": "y007",
+  "name": "Parc National de la Méfou",
+  "quartier": "Périphérie (45 min)",
+  "category": "nature",
+  "description": "Sanctuaire de primates géré par Ape Action Africa : gorilles, chimpanzés et mandrills sauvés du braconnage. Excursion d'une demi-journée depuis Yaoundé.",
+  "tags": [
+   "nature",
+   "wildlife",
+   "adventure",
+   "family"
+  ],
+  "image": null,
+  "avg_price_fcfa": 7500,
+  "best_time": "Matin, sur réservation",
+  "popularity": 72,
+  "lat": 3.6333,
+  "lng": 11.6167,
+  "maps_url": "https://share.google/SRUrZi8dBEtCWS9da",
+  "images": []
+ },
+ {
+  "id": "y008",
+  "name": "Bois Sainte-Anastasie",
+  "quartier": "Centre-ville",
+  "category": "nature",
+  "description": "Parc urbain ombragé au cœur de la ville : détente, snacks et espace enfants.",
+  "tags": [
+   "nature",
+   "family",
+   "relax"
+  ],
+  "image": null,
+  "avg_price_fcfa": 1000,
+  "best_time": "Après-midi",
+  "popularity": 60,
+  "lat": 3.8655,
+  "lng": 11.5183,
+  "maps_url": "https://share.google/79i6dKJAx8MfoMzF3",
+  "images": []
+ },
+ {
+  "id": "y009",
+  "name": "Lac Municipal (Lac Central)",
+  "quartier": "Centre-ville",
+  "category": "nature",
+  "description": "Le lac du centre-ville, agréable pour une promenade et des photos en fin de journée.",
+  "tags": [
+   "nature",
+   "photo",
+   "relax",
+   "romance"
+  ],
+  "image": null,
+  "avg_price_fcfa": 0,
+  "best_time": "Fin d'après-midi",
+  "popularity": 55,
+  "lat": 3.8687,
+  "lng": 11.5187,
+  "maps_url": "https://share.google/UYkKWDh1e3PVhjt5d",
+  "images": []
+ },
+ {
+  "id": "y010",
+  "name": "Marché Central",
+  "quartier": "Centre-ville",
+  "category": "market",
+  "description": "Le grand marché de Yaoundé : tissus, pagnes, épices, artisanat. Ambiance garantie — venez négocier !",
+  "tags": [
+   "shopping",
+   "culture",
+   "food"
+  ],
+  "image": null,
+  "avg_price_fcfa": 5000,
+  "best_time": "Matin en semaine",
+  "popularity": 78,
+  "lat": 3.8647,
+  "lng": 11.5152,
+  "maps_url": "https://share.google/uiLXiKFHsiAZOl8Aa",
+  "images": []
+ },
+ {
+  "id": "y011",
+  "name": "Marché Mokolo",
+  "quartier": "Mokolo",
+  "category": "market",
+  "description": "L'un des plus grands marchés d'Afrique centrale : friperie, tissus, tout se trouve à Mokolo.",
+  "tags": [
+   "shopping",
+   "culture"
+  ],
+  "image": null,
+  "avg_price_fcfa": 5000,
+  "best_time": "Matin",
+  "popularity": 70,
+  "lat": 3.873,
+  "lng": 11.505,
+  "maps_url": "https://share.google/oCCXAaDUzT1GgUi3G",
+  "images": []
+ },
+ {
+  "id": "y012",
+  "name": "Marché artisanal (Centre Artisanal)",
+  "quartier": "Tsinga",
+  "category": "market",
+  "description": "Sculptures, masques, bijoux et souvenirs made in Cameroon. L'endroit idéal pour les cadeaux.",
+  "tags": [
+   "shopping",
+   "art",
+   "culture"
+  ],
+  "image": null,
+  "avg_price_fcfa": 10000,
+  "best_time": "Journée",
+  "popularity": 62,
+  "lat": 3.88,
+  "lng": 11.495,
+  "maps_url": "https://share.google/fpX1l3ijBZvtmmTWD",
+  "images": []
+ },
+ {
+  "id": "y013",
+  "name": "Musée La Blackitude",
+  "quartier": "Nlongkak",
+  "category": "museum",
+  "description": "Collection privée d'art traditionnel africain : trônes, masques et objets royaux.",
+  "tags": [
+   "art",
+   "culture",
+   "history"
+  ],
+  "image": null,
+  "avg_price_fcfa": 2000,
+  "best_time": "Sur rendez-vous",
+  "popularity": 50,
+  "lat": 3.875,
+  "lng": 11.52,
+  "maps_url": "https://share.google/1YAUvO7hUz3k2lZTS",
+  "images": []
+ },
+ {
+  "id": "y014",
+  "name": "Musée d'Art Camerounais (Monastère du Mont Fébé)",
+  "quartier": "Fébé",
+  "category": "museum",
+  "description": "Au monastère bénédictin : une des plus belles collections d'art traditionnel camerounais (bronzes, bois, perles).",
+  "tags": [
+   "art",
+   "culture",
+   "history"
+  ],
+  "image": null,
+  "avg_price_fcfa": 1000,
+  "best_time": "Week-end après-midi",
+  "popularity": 48,
+  "lat": 3.8945,
+  "lng": 11.5227,
+  "maps_url": "https://share.google/5PiARq6IQ0A0erYU5",
+  "images": []
+ },
+ {
+  "id": "y015",
+  "name": "Palais des Congrès",
+  "quartier": "Tsinga",
+  "category": "attraction",
+  "description": "Le grand centre de conférences sur la colline, siège des grands événements culturels et concerts.",
+  "tags": [
+   "culture",
+   "events"
+  ],
+  "image": null,
+  "avg_price_fcfa": 0,
+  "best_time": "Selon événements",
+  "popularity": 45,
+  "lat": 3.8815,
+  "lng": 11.494,
+  "founded_year": 1982,
+  "history": "Première pierre posée en 1975, inauguré le 12 mai 1982 - fruit d'une coopération sino-camerounaise. Le bâtiment s'étend sur 180 000 m² répartis en plusieurs salles pouvant accueillir de 25 à 2 000 personnes.",
+  "maps_url": "https://share.google/3zwEQjvJ0ZsV2fr3L",
+  "images": []
+ },
+ {
+  "id": "y016",
+  "name": "Stade Ahmadou Ahidjo",
+  "quartier": "Mfandena",
+  "category": "entertainment",
+  "description": "Le stade mythique de Yaoundé : matchs des Lions Indomptables et grandes rencontres du championnat.",
+  "tags": [
+   "sport",
+   "events"
+  ],
+  "image": null,
+  "avg_price_fcfa": 3000,
+  "best_time": "Jours de match",
+  "popularity": 66,
+  "lat": 3.873,
+  "lng": 11.519,
+  "maps_url": "https://share.google/h5iHW8OqaIL0IVhLC",
+  "images": []
+ },
+ {
+  "id": "y017",
+  "name": "Canal Olympia Yaoundé",
+  "quartier": "Warda",
+  "category": "entertainment",
+  "description": "Salle de cinéma et de spectacles moderne : films récents, concerts et événements.",
+  "tags": [
+   "events",
+   "family",
+   "relax"
+  ],
+  "image": null,
+  "avg_price_fcfa": 3500,
+  "best_time": "Soirée",
+  "popularity": 64,
+  "lat": 3.85,
+  "lng": 11.51,
+  "maps_url": "https://share.google/QKSYyphUtgDJUrgqg",
+  "images": []
+ },
+ {
+  "id": "y018",
+  "name": "Hilton Yaoundé",
+  "quartier": "Centre-ville",
+  "category": "hotel",
+  "description": "L'hôtel 5 étoiles de référence au centre-ville : piscine, restaurants et vue panoramique.",
+  "tags": [
+   "luxury",
+   "food",
+   "relax"
+  ],
+  "image": null,
+  "avg_price_fcfa": 120000,
+  "best_time": "Toute l'année",
+  "popularity": 80,
+  "lat": 3.8667,
+  "lng": 11.5167,
+  "founded_year": 1974,
+  "history": "Ouvert en 1974, ce fut l'un des premiers hôtels internationaux 5 étoiles du Cameroun et reste une référence pour les conférences et évènements diplomatiques à Yaoundé.",
+  "maps_url": "https://share.google/nkldIZRPDMotRaaSQ",
+  "images": []
+ },
+ {
+  "id": "y019",
+  "name": "Hôtel Mont Fébé",
+  "quartier": "Fébé",
+  "category": "hotel",
+  "description": "Hôtel historique sur les hauteurs avec golf 9 trous, piscine et la plus belle vue de Yaoundé.",
+  "tags": [
+   "luxury",
+   "nature",
+   "relax",
+   "romance"
+  ],
+  "image": null,
+  "avg_price_fcfa": 90000,
+  "best_time": "Toute l'année",
+  "popularity": 74,
+  "lat": 3.8918,
+  "lng": 11.5253,
+  "maps_url": "https://share.google/RcN7puTjCxdYXL8gG",
+  "images": []
+ },
+ {
+  "id": "y020",
+  "name": "Djeuga Palace Hotel",
+  "quartier": "Centre-ville",
+  "category": "hotel",
+  "description": "Hôtel 4 étoiles apprécié des voyageurs d'affaires : restaurant, piscine et salles de réunion.",
+  "tags": [
+   "luxury",
+   "relax"
+  ],
+  "image": null,
+  "avg_price_fcfa": 75000,
+  "best_time": "Toute l'année",
+  "popularity": 60,
+  "lat": 3.8682,
+  "lng": 11.5157,
+  "maps_url": "https://share.google/GGydilVfQsrVb8xig",
+  "images": []
+ },
+ {
+  "id": "y021",
+  "name": "Boulangerie Calafatas",
+  "quartier": "Centre-ville",
+  "category": "cafe",
+  "description": "Institution de Yaoundé depuis des générations : pains, viennoiseries et pâtisseries au cœur de la ville.",
+  "tags": [
+   "food",
+   "relax"
+  ],
+  "image": null,
+  "avg_price_fcfa": 2500,
+  "best_time": "Matin",
+  "popularity": 67,
+  "lat": 3.8655,
+  "lng": 11.5183,
+  "maps_url": "https://share.google/TL5Pl9s4oP1OtBrL8",
+  "images": []
+ },
+ {
+  "id": "y022",
+  "name": "Chez Wou",
+  "quartier": "Centre-ville",
+  "category": "restaurant",
+  "description": "Le restaurant chinois historique de Yaoundé, une valeur sûre appréciée depuis des décennies.",
+  "tags": [
+   "food"
+  ],
+  "image": null,
+  "avg_price_fcfa": 12000,
+  "best_time": "Déjeuner & dîner",
+  "popularity": 58,
+  "lat": 3.8687,
+  "lng": 11.5187,
+  "maps_url": "https://share.google/xeeSFKH2C8uGuWn3V",
+  "images": []
+ },
+ {
+  "id": "y023",
+  "name": "La Fourchette",
+  "quartier": "Centre-ville",
+  "category": "restaurant",
+  "description": "Table gastronomique réputée mêlant cuisine française et saveurs camerounaises.",
+  "tags": [
+   "food",
+   "luxury",
+   "romance"
+  ],
+  "image": null,
+  "avg_price_fcfa": 20000,
+  "best_time": "Dîner, réserver",
+  "popularity": 63,
+  "lat": 3.8647,
+  "lng": 11.5152,
+  "maps_url": "https://share.google/FSfbvOki7SwmUf6yT",
+  "images": []
+ },
+ {
+  "id": "y024",
+  "name": "Quartier Bastos — Restaurants & Lounges",
+  "quartier": "Bastos",
+  "category": "entertainment",
+  "description": "Le quartier diplomatique et ses nombreux restaurants, cafés et lounges : l'épicentre des sorties à Yaoundé.",
+  "tags": [
+   "food",
+   "nightlife",
+   "relax"
+  ],
+  "image": null,
+  "avg_price_fcfa": 15000,
+  "best_time": "Soirée",
+  "popularity": 76,
+  "lat": 3.888,
+  "lng": 11.518,
+  "maps_url": "https://share.google/VRAgupI6BcpC2EUPo",
+  "images": []
+ },
+ {
+  "id": "y025",
+  "name": "Rôtisseries de la Briqueterie",
+  "quartier": "Briqueterie",
+  "category": "restaurant",
+  "description": "Le temple du soya (brochettes) et du poisson braisé : street food authentique dans une ambiance 100% yaoundéenne.",
+  "tags": [
+   "food",
+   "culture",
+   "nightlife"
+  ],
+  "image": null,
+  "avg_price_fcfa": 3000,
+  "best_time": "Soirée",
+  "popularity": 71,
+  "lat": 3.885,
+  "lng": 11.51,
+  "maps_url": "https://share.google/tMvv3Io5tK1Kbyr68",
+  "images": []
+ },
+ {
+  "id": "y026",
+  "name": "Mokolo Elobi — Poisson braisé",
+  "quartier": "Mokolo",
+  "category": "restaurant",
+  "description": "Poisson braisé, bâton de manioc et ambiance populaire : l'expérience culinaire locale par excellence.",
+  "tags": [
+   "food",
+   "culture",
+   "nightlife"
+  ],
+  "image": null,
+  "avg_price_fcfa": 4000,
+  "best_time": "Soirée",
+  "popularity": 59,
+  "lat": 3.8745,
+  "lng": 11.504,
+  "maps_url": "https://share.google/NugwmEoRIYEGTPJ4O",
+  "images": []
+ },
+ {
+  "id": "y027",
+  "name": "Université de Yaoundé I",
+  "quartier": "Ngoa-Ekelle",
+  "category": "education",
+  "description": "La plus ancienne et plus grande université du Cameroun, sur les hauteurs de Ngoa-Ekelle. Campus historique avec vue sur la ville.",
+  "tags": [
+   "education",
+   "history",
+   "landmark"
+  ],
+  "image": null,
+  "avg_price_fcfa": 0,
+  "best_time": "Journée (jours ouvrés)",
+  "popularity": 55,
+  "lat": 3.8628,
+  "lng": 11.5083,
+  "founded_year": 1962,
+  "history": "Fondée en 1962 sous le nom d'Université Fédérale du Cameroun, c'est la plus ancienne université du pays et l'héritière directe de l'ancien Institut des Hautes Études.",
+  "maps_url": "https://share.google/ykK9lLBzJD2Mhetqm",
+  "images": []
+ },
+ {
+  "id": "y028",
+  "name": "ICT University",
+  "quartier": "Zoatoupsi (Messassi)",
+  "category": "education",
+  "description": "Université privée accréditée, spécialisée en TIC et management. Adresse : 1 Avenue Dispensaire Messassi, Zoatoupsi.",
+  "tags": [
+   "education"
+  ],
+  "image": null,
+  "avg_price_fcfa": 0,
+  "best_time": "Journée (jours ouvrés)",
+  "popularity": 40,
+  "lat": 3.9527,
+  "lng": 11.5166,
+  "founded_year": 2010,
+  "history": "Fondée en 2010 par le Pr Victor Mbarika, accréditée par le Ministère camerounais de l'Enseignement Supérieur en 2012. Le campus se trouve précisément aux coordonnées ci-contre, à Zoatoupsi/Messassi.",
+  "maps_url": "https://share.google/vbRjNMISY3B7IcKL3",
+  "images": []
+ },
+ {
+  "id": "y029",
+  "name": "Stade Omnisports Ahmadou Ahidjo",
+  "quartier": "Mfandena",
+  "category": "sports",
+  "description": "Principal stade de Yaoundé, haut lieu du football camerounais et des grands événements sportifs et culturels.",
+  "tags": [
+   "sport",
+   "events",
+   "landmark"
+  ],
+  "image": null,
+  "avg_price_fcfa": 2000,
+  "best_time": "Jour de match",
+  "popularity": 65,
+  "lat": 3.88556,
+  "lng": 11.54056,
+  "founded_year": 1972,
+  "history": "Inauguré en 1972, agrandi et rénové en 2005 puis en 2015-2016 pour la CAN féminine. Sa capacité actuelle est d'environ 42 500 places ; il a accueilli un record d'affluence estimé à 120 000 spectateurs dans les années 1980.",
+  "maps_url": "https://share.google/1QXEhR9h0SlkIUagj",
+  "images": []
+ },
+ {
+  "id": "y030",
+  "name": "Grillades de la Briqueterie",
+  "quartier": "Briqueterie",
+  "category": "restaurant",
+  "description": "Le haut lieu du poisson braisé et des grillades de rue à Yaoundé, animé jusque tard le soir. Ambiance conviviale et prix très abordables.",
+  "tags": [
+   "food",
+   "nightlife",
+   "affordable"
+  ],
+  "image": null,
+  "avg_price_fcfa": 3000,
+  "best_time": "Soirée",
+  "popularity": 70,
+  "lat": 3.885,
+  "lng": 11.5085,
+  "maps_url": "https://share.google/3NqdWeCklaIXmBy2b",
+  "images": []
+ },
+ {
+  "id": "y031",
+  "name": "Supermarché Santa Lucia",
+  "quartier": "Bastos",
+  "category": "supermarket",
+  "description": "Chaîne de supermarchés camerounaise bien fournie, produits locaux et importés. L'un des repères pratiques du quartier Bastos.",
+  "tags": [
+   "shopping",
+   "family"
+  ],
+  "image": null,
+  "avg_price_fcfa": 0,
+  "best_time": "Journée",
+  "popularity": 45,
+  "lat": 3.888,
+  "lng": 11.5195,
+  "maps_url": "https://share.google/R6s9WorP5jxjWEKTi",
+  "images": []
+ },
+ {
+  "id": "y032",
+  "name": "Supermarché Dovv",
+  "quartier": "Centre-ville",
+  "category": "supermarket",
+  "description": "Chaîne de supermarchés camerounaise parmi les plus connues du pays, plusieurs rayons et produits du quotidien.",
+  "tags": [
+   "shopping",
+   "family"
+  ],
+  "image": null,
+  "avg_price_fcfa": 0,
+  "best_time": "Journée",
+  "popularity": 42,
+  "lat": 3.867,
+  "lng": 11.5175,
+  "maps_url": "https://share.google/9OaQ9U4p249Vl1u6n",
+  "images": []
+ },
+ {
+  "id": "y033",
+  "name": "Bibliothèque Nationale du Cameroun",
+  "quartier": "Ngoa-Ekelle",
+  "category": "education",
+  "description": "Principale bibliothèque publique de Yaoundé, collections nationales et espace de lecture calme.",
+  "tags": [
+   "education",
+   "culture"
+  ],
+  "image": null,
+  "avg_price_fcfa": 0,
+  "best_time": "Journée (jours ouvrés)",
+  "popularity": 35,
+  "lat": 3.864,
+  "lng": 11.51,
+  "maps_url": "https://share.google/ZABJAxJamEWczSpb7",
+  "images": []
+ },
+ {
+  "id": "y034",
+  "name": "Librairie des Éditions CLE",
+  "quartier": "Centre-ville",
+  "category": "education",
+  "description": "Librairie historique de Yaoundé, ouvrages camerounais et africains, manuels scolaires et universitaires.",
+  "tags": [
+   "education",
+   "shopping"
+  ],
+  "image": null,
+  "avg_price_fcfa": 0,
+  "best_time": "Journée",
+  "popularity": 30,
+  "lat": 3.8668,
+  "lng": 11.5178,
+  "maps_url": "https://share.google/OVbVgv1gfkFyLjuky",
+  "images": []
+ },
+ {
+  "id": "y035",
+  "name": "Préfecture du Mfoundi",
+  "quartier": "Centre-ville",
+  "category": "administrative",
+  "description": "Siège administratif du département du Mfoundi — démarches officielles, actes administratifs, autorisations.",
+  "tags": [
+   "administrative"
+  ],
+  "image": null,
+  "avg_price_fcfa": 0,
+  "best_time": "Matinée (jours ouvrés)",
+  "popularity": 25,
+  "lat": 3.869,
+  "lng": 11.5165,
+  "maps_url": "https://share.google/IwQstKnLZdPWHCIhh",
+  "images": []
+ },
+ {
+  "id": "y036",
+  "name": "Centre des Impôts de Yaoundé",
+  "quartier": "Centre-ville",
+  "category": "administrative",
+  "description": "Services fiscaux pour les démarches d'immatriculation et de déclaration.",
+  "tags": [
+   "administrative"
+  ],
+  "image": null,
+  "avg_price_fcfa": 0,
+  "best_time": "Matinée (jours ouvrés)",
+  "popularity": 22,
+  "lat": 3.8675,
+  "lng": 11.5145,
+  "maps_url": "https://share.google/5JfbXOLF0oRk4XQW4",
+  "images": []
+ },
+ {
+  "id": "y037",
+  "name": "Lycée Général-Leclerc",
+  "quartier": "Ngoa-Ekélé",
+  "category": "education",
+  "description": "Le plus grand lycée public du Cameroun, fondé en 1952, environ 7000 élèves.",
+  "tags": [
+   "education",
+   "history"
+  ],
+  "image": null,
+  "avg_price_fcfa": 0,
+  "best_time": "Journée (jours ouvrés)",
+  "popularity": 35,
+  "lat": 3.858,
+  "lng": 11.501,
+  "founded_year": 1952,
+  "maps_url": "https://share.google/uRPFkLwZsYvAm8gYm",
+  "images": []
+ },
+ {
+  "id": "y038",
+  "name": "Collège Jean-Tabi",
+  "quartier": "Etoudi",
+  "category": "education",
+  "description": "Collège catholique privé fondé en 1956, l'un des établissements secondaires réputés de Yaoundé.",
+  "tags": [
+   "education"
+  ],
+  "image": null,
+  "avg_price_fcfa": 0,
+  "best_time": "Journée (jours ouvrés)",
+  "popularity": 28,
+  "lat": 3.902,
+  "lng": 11.512,
+  "founded_year": 1956,
+  "maps_url": "https://share.google/TOLOHeUHrR8Y0mNAZ",
+  "images": []
+ },
+ {
+  "id": "y039",
+  "name": "Collège François-Xavier-Vogt",
+  "quartier": "Mvolyé",
+  "category": "education",
+  "description": "Collège catholique historique de Yaoundé, situé dans le quartier de Mvolyé.",
+  "tags": [
+   "education"
+  ],
+  "image": null,
+  "avg_price_fcfa": 0,
+  "best_time": "Journée (jours ouvrés)",
+  "popularity": 26,
+  "lat": 3.869,
+  "lng": 11.515,
+  "maps_url": "https://share.google/IoVU2wE0PmzGs9dxV",
+  "images": []
+ },
+ {
+  "id": "y040",
+  "name": "Bitame Lucia International School",
+  "quartier": "Nkolfoulou",
+  "category": "education",
+  "description": "École primaire et maternelle bilingue (anglais/français) fondée en 2009 à Nkolfoulou, à environ 12 km de Yaoundé.",
+  "tags": [
+   "education"
+  ],
+  "image": null,
+  "avg_price_fcfa": 0,
+  "best_time": "Journée (jours ouvrés)",
+  "popularity": 18,
+  "lat": 3.97,
+  "lng": 11.61,
+  "founded_year": 2009,
+  "maps_url": "https://share.google/JOo7WvITU5AKyou3C",
+  "images": []
+ },
+ {
+  "id": "y041",
+  "name": "Hôpital Central de Yaoundé",
+  "quartier": "Centre-ville",
+  "category": "health",
+  "description": "Le plus grand hôpital du Cameroun, fondé en 1933, ouvert 24h/24 et 7j/7.",
+  "tags": [
+   "health"
+  ],
+  "image": "https://images.unsplash.com/photo-1587351021355-a479a299d2f9?w=800",
+  "avg_price_fcfa": 0,
+  "best_time": "24h/24",
+  "popularity": 30,
+  "lat": 3.8714,
+  "lng": 11.5104,
+  "founded_year": 1933,
+  "history": "L'un des plus anciens hôpitaux du Cameroun, fondé en 1933 durant la période coloniale française ; il reste aujourd'hui le principal centre hospitalier de référence du pays.",
+  "maps_url": "https://share.google/u2rPfC23bxfaoWsns",
+  "images": []
+ },
+ {
+  "id": "y042",
+  "name": "Hôpital Général de Yaoundé",
+  "quartier": "Ngousso",
+  "category": "health",
+  "description": "Hôpital de référence (médecine, chirurgie, obstétrique, pédiatrie), ouvert en 1985.",
+  "tags": [
+   "health"
+  ],
+  "image": null,
+  "avg_price_fcfa": 0,
+  "best_time": "24h/24",
+  "popularity": 27,
+  "lat": 3.9066,
+  "lng": 11.5414,
+  "founded_year": 1985,
+  "maps_url": "https://share.google/L5PIWQ9kxTtHL52DJ",
+  "images": []
+ },
+ {
+  "id": "y043",
+  "name": "Hôpital Gynéco-Obstétrique et Pédiatrique de Yaoundé",
+  "quartier": "Ngousso",
+  "category": "health",
+  "description": "Hôpital spécialisé dans la santé de la femme et de l'enfant, ouvert en 2002.",
+  "tags": [
+   "health"
+  ],
+  "image": null,
+  "avg_price_fcfa": 0,
+  "best_time": "24h/24",
+  "popularity": 22,
+  "lat": 3.8752,
+  "lng": 11.5299,
+  "founded_year": 2002,
+  "maps_url": "https://share.google/hK3iexdjowmgbhGwM",
+  "images": []
+ },
+ {
+  "id": "y044",
+  "name": "Aéroport International de Yaoundé-Nsimalen",
+  "quartier": "Nsimalen",
+  "category": "transport",
+  "description": "Principal aéroport international du Cameroun, à environ 27 km au sud du centre-ville.",
+  "tags": [
+   "transport"
+  ],
+  "image": null,
+  "avg_price_fcfa": 0,
+  "best_time": "24h/24",
+  "popularity": 32,
+  "lat": 3.7226,
+  "lng": 11.5533,
+  "maps_url": "https://share.google/yAU95qKnlkihaULF8",
+  "images": []
+ },
+ {
+  "id": "y045",
+  "name": "Palais Polyvalent des Sports de Yaoundé",
+  "quartier": "Centre-ville",
+  "category": "sports",
+  "description": "Salle omnisports couverte (5263 places), inaugurée en 2009, accueille basketball et autres sports en salle.",
+  "tags": [
+   "sports"
+  ],
+  "image": null,
+  "avg_price_fcfa": 1000,
+  "best_time": "Soirée (événements)",
+  "popularity": 24,
+  "lat": 3.874,
+  "lng": 11.512,
+  "founded_year": 2009,
+  "maps_url": "https://share.google/sxxApbOmjPMUrI4r0",
+  "images": []
+ },
+ {
+  "id": "y046",
+  "name": "Marché Mvog-Mbi",
+  "quartier": "Mvog-Mbi",
+  "category": "market",
+  "description": "Marché de quartier animé au sud de Yaoundé, connu pour ses produits vivriers et son ambiance.",
+  "tags": [
+   "shopping",
+   "food"
+  ],
+  "image": null,
+  "avg_price_fcfa": 0,
+  "best_time": "Matinée",
+  "popularity": 20,
+  "lat": 3.855,
+  "lng": 11.515,
+  "maps_url": "https://share.google/DhpMQFxnIKMNPRxZn",
+  "images": []
+ },
+ {
+  "id": "y047",
+  "name": "Mosquée Centrale de Yaoundé",
+  "quartier": "Briqueterie",
+  "category": "attraction",
+  "description": "Principale mosquée de Yaoundé, située dans le quartier de la Briqueterie.",
+  "tags": [
+   "culture",
+   "religion"
+  ],
+  "image": null,
+  "avg_price_fcfa": 0,
+  "best_time": "Journée",
+  "popularity": 19,
+  "lat": 3.876,
+  "lng": 11.509,
+  "maps_url": "https://share.google/S1PX1xtVBo98eCAbe",
+  "images": []
+ },
+ {
+  "id": "y048",
+  "name": "Institut Français du Cameroun — Yaoundé",
+  "quartier": "Bastos",
+  "category": "entertainment",
+  "description": "Centre culturel franco-camerounais : expositions, cinéma, médiathèque, concerts.",
+  "tags": [
+   "culture"
+  ],
+  "image": null,
+  "avg_price_fcfa": 1000,
+  "best_time": "Soirée",
+  "popularity": 23,
+  "lat": 3.883,
+  "lng": 11.519,
+  "maps_url": "https://share.google/6dIpE1zoaAncWB4gd",
+  "images": []
+ },
+ {
+  "id": "y049",
+  "name": "Immeuble CNPS (Caisse Nationale de Prévoyance Sociale)",
+  "quartier": "Centre-ville",
+  "category": "attraction",
+  "description": "Tour emblématique du centre-ville de Yaoundé, l'un des repères visuels de la skyline.",
+  "tags": [
+   "landmark"
+  ],
+  "image": null,
+  "avg_price_fcfa": 0,
+  "best_time": "Journée",
+  "popularity": 17,
+  "lat": 3.867,
+  "lng": 11.517,
+  "maps_url": "https://share.google/LbAnXBughlSnPDV6n",
+  "images": []
+ },
+ {
+  "id": "y050",
+  "name": "Place de l'Indépendance",
+  "quartier": "Centre-ville",
+  "category": "attraction",
+  "description": "Place publique du centre-ville de Yaoundé, un des lieux symboliques de la capitale.",
+  "tags": [
+   "landmark",
+   "history"
+  ],
+  "image": null,
+  "avg_price_fcfa": 0,
+  "best_time": "Journée",
+  "popularity": 16,
+  "lat": 3.866,
+  "lng": 11.5155,
+  "maps_url": "https://share.google/rOUwHc4SxN4jsJI0E",
+  "images": []
+ },
+ {
+  "id": "y051",
+  "name": "Stade d'Olembé (Stade Omnisports Paul Biya)",
+  "quartier": "Olembé",
+  "category": "sports",
+  "description": "Le plus grand stade du Cameroun (60 000 places), au nord de Yaoundé. Site principal de la CAN 2021 et des grands matchs des Lions Indomptables.",
+  "tags": [
+   "sport",
+   "football",
+   "stade",
+   "evenement"
+  ],
+  "image": null,
+  "avg_price_fcfa": 2000,
+  "best_time": "Jour de match",
+  "popularity": 70,
+  "lat": 3.95083,
+  "lng": 11.54056,
+  "maps_url": "https://maps.google.com/?q=3.95083,11.54056",
+  "images": []
+ },
+ {
+  "id": "y052",
+  "name": "Moabi Voyages",
+  "quartier": "Bastos",
+  "category": "travel_agency",
+  "description": "Agence de voyages de référence à Yaoundé : billetterie aérienne, circuits touristiques et voyages d'affaires.",
+  "tags": [
+   "voyage",
+   "billetterie"
+  ],
+  "image": "https://source.unsplash.com/800x600/?travel_agency,cameroon",
+  "avg_price_fcfa": 0,
+  "best_time": "Heures de bureau",
+  "popularity": 42,
+  "lat": 3.887,
+  "lng": 11.516,
+  "maps_url": "https://maps.google.com/?q=3.887,11.516",
+  "images": []
+ },
+ {
+  "id": "y053",
+  "name": "Sao Tours",
+  "quartier": "Centre-ville",
+  "category": "travel_agency",
+  "description": "Tour-opérateur connu pour organiser excursions et bons plans voyage à travers le Cameroun.",
+  "tags": [
+   "voyage",
+   "excursions"
+  ],
+  "image": "https://source.unsplash.com/800x600/?travel_agency,cameroon",
+  "avg_price_fcfa": 0,
+  "best_time": "Heures de bureau",
+  "popularity": 38,
+  "lat": 3.868,
+  "lng": 11.519,
+  "maps_url": "https://maps.google.com/?q=3.868,11.519",
+  "images": []
+ },
+ {
+  "id": "y054",
+  "name": "Safar Tours",
+  "quartier": "Centre-ville",
+  "category": "travel_agency",
+  "description": "Grand tour-opérateur camerounais affilié IATA, spécialisé billetterie internationale et circuits.",
+  "tags": [
+   "voyage",
+   "billetterie",
+   "international"
+  ],
+  "image": "https://source.unsplash.com/800x600/?travel_agency,cameroon",
+  "avg_price_fcfa": 0,
+  "best_time": "Heures de bureau",
+  "popularity": 40,
+  "lat": 3.8665,
+  "lng": 11.5175,
+  "maps_url": "https://maps.google.com/?q=3.8665,11.5175",
+  "images": []
+ },
+ {
+  "id": "y055",
+  "name": "Hôtel Azur",
+  "quartier": "Bastos",
+  "category": "hotel",
+  "description": "Hôtel 3 étoiles au style Beaux-Arts, proche du Palais des Congrès : restaurant, snack-bar et terrasse.",
+  "tags": [
+   "luxury",
+   "relax"
+  ],
+  "image": "https://source.unsplash.com/800x600/?hotel,cameroon",
+  "avg_price_fcfa": 55000,
+  "best_time": "Toute l'année",
+  "popularity": 48,
+  "lat": 3.889,
+  "lng": 11.515,
+  "maps_url": "https://maps.google.com/?q=3.889,11.515",
+  "images": []
+ },
+ {
+  "id": "y057",
+  "name": "Université de Yaoundé II (Soa)",
+  "quartier": "Soa",
+  "category": "education",
+  "description": "Université spécialisée en droit, sciences économiques et sciences politiques, à la périphérie de Yaoundé.",
+  "tags": [
+   "education",
+   "universite",
+   "droit"
+  ],
+  "image": "https://source.unsplash.com/800x600/?education,cameroon",
+  "avg_price_fcfa": 0,
+  "best_time": "Jours ouvrés",
+  "popularity": 40,
+  "lat": 3.945,
+  "lng": 11.551,
+  "maps_url": "https://maps.google.com/?q=3.945,11.551",
+  "images": []
+ },
+ {
+  "id": "y058",
+  "name": "École Normale Supérieure de Yaoundé",
+  "quartier": "Bambili/Nkoabang",
+  "category": "education",
+  "description": "Grande école de formation des enseignants du secondaire, l'une des plus prestigieuses du pays.",
+  "tags": [
+   "education"
+  ],
+  "image": "https://source.unsplash.com/800x600/?education,cameroon",
+  "avg_price_fcfa": 0,
+  "best_time": "Jours ouvrés",
+  "popularity": 32,
+  "lat": 3.879,
+  "lng": 11.504,
+  "maps_url": "https://maps.google.com/?q=3.879,11.504",
+  "images": []
+ },
+ {
+  "id": "y059",
+  "name": "Lycée Général Leclerc",
+  "quartier": "Tsinga",
+  "category": "education",
+  "description": "L'un des plus anciens et réputés lycées publics du Cameroun, formant des générations d'élites.",
+  "tags": [
+   "education",
+   "lycee"
+  ],
+  "image": "https://source.unsplash.com/800x600/?education,cameroon",
+  "avg_price_fcfa": 0,
+  "best_time": "Jours ouvrés",
+  "popularity": 45,
+  "lat": 3.874,
+  "lng": 11.507,
+  "maps_url": "https://maps.google.com/?q=3.874,11.507",
+  "images": []
+ },
+ {
+  "id": "y060",
+  "name": "Institut des Relations Internationales du Cameroun (IRIC)",
+  "quartier": "Nkolbisson",
+  "category": "education",
+  "description": "Grande école de formation diplomatique et de relations internationales, rattachée à l'Université de Yaoundé II.",
+  "tags": [
+   "education",
+   "diplomatie"
+  ],
+  "image": "https://source.unsplash.com/800x600/?education,cameroon",
+  "avg_price_fcfa": 0,
+  "best_time": "Jours ouvrés",
+  "popularity": 30,
+  "lat": 3.853,
+  "lng": 11.468,
+  "maps_url": "https://maps.google.com/?q=3.853,11.468",
+  "images": []
+ },
+ {
+  "id": "y061",
+  "name": "Bars & buvettes de Mvan",
+  "quartier": "Mvan",
+  "category": "bar",
+  "description": "Un des quartiers les plus animés le soir : buvettes populaires, musique et ambiance conviviale jusque tard.",
+  "tags": [
+   "nightlife",
+   "musique"
+  ],
+  "image": "https://source.unsplash.com/800x600/?bar,cameroon",
+  "avg_price_fcfa": 2000,
+  "best_time": "Soirée",
+  "popularity": 50,
+  "lat": 3.843,
+  "lng": 11.519,
+  "maps_url": "https://maps.google.com/?q=3.843,11.519",
+  "images": []
+ },
+ {
+  "id": "y062",
+  "name": "Bars de Nlongkak",
+  "quartier": "Nlongkak",
+  "category": "bar",
+  "description": "Quartier prisé pour ses bars et rooftops avec vue sur la ville, populaire auprès des jeunes actifs.",
+  "tags": [
+   "nightlife",
+   "vue"
+  ],
+  "image": "https://source.unsplash.com/800x600/?bar,cameroon",
+  "avg_price_fcfa": 3000,
+  "best_time": "Soirée",
+  "popularity": 44,
+  "lat": 3.883,
+  "lng": 11.519,
+  "maps_url": "https://maps.google.com/?q=3.883,11.519",
+  "images": []
+ },
+ {
+  "id": "y063",
+  "name": "Lounge & bars d'Odza",
+  "quartier": "Odza",
+  "category": "bar",
+  "description": "Zone en pleine expansion avec lounges modernes, terrasses et ambiance plus calme que le centre-ville.",
+  "tags": [
+   "nightlife",
+   "relax"
+  ],
+  "image": "https://source.unsplash.com/800x600/?bar,cameroon",
+  "avg_price_fcfa": 3500,
+  "best_time": "Soirée",
+  "popularity": 33,
+  "lat": 3.827,
+  "lng": 11.532,
+  "maps_url": "https://maps.google.com/?q=3.827,11.532",
+  "images": []
+ },
+ {
+  "id": "y064",
+  "name": "Snacks de Mvog-Ada",
+  "quartier": "Mvog-Ada",
+  "category": "snack",
+  "description": "Rangée de petits snacks populaires : sandwichs, jus locaux, beignets-haricots-bouillie le matin.",
+  "tags": [
+   "food",
+   "petit-budget"
+  ],
+  "image": "https://source.unsplash.com/800x600/?snack,cameroon",
+  "avg_price_fcfa": 1000,
+  "best_time": "Matin et soirée",
+  "popularity": 41,
+  "lat": 3.86,
+  "lng": 11.522,
+  "maps_url": "https://maps.google.com/?q=3.86,11.522",
+  "images": []
+ },
+ {
+  "id": "y065",
+  "name": "Grillades de Nsam",
+  "quartier": "Nsam",
+  "category": "snack",
+  "description": "Quartier réputé pour ses grillades de rue (soya, poisson braisé) en soirée, ambiance de quartier.",
+  "tags": [
+   "food",
+   "nightlife"
+  ],
+  "image": "https://source.unsplash.com/800x600/?snack,cameroon",
+  "avg_price_fcfa": 1500,
+  "best_time": "Soirée",
+  "popularity": 39,
+  "lat": 3.853,
+  "lng": 11.5,
+  "maps_url": "https://maps.google.com/?q=3.853,11.5",
+  "images": []
+ },
+ {
+  "id": "y066",
+  "name": "Snack-bars d'Essos",
+  "quartier": "Essos",
+  "category": "snack",
+  "description": "Petite restauration rapide et jus frais dans un quartier résidentiel très fréquenté.",
+  "tags": [
+   "food"
+  ],
+  "image": "https://source.unsplash.com/800x600/?snack,cameroon",
+  "avg_price_fcfa": 1200,
+  "best_time": "Journée",
+  "popularity": 30,
+  "lat": 3.875,
+  "lng": 11.532,
+  "maps_url": "https://maps.google.com/?q=3.875,11.532",
+  "images": []
+ },
+ {
+  "id": "y067",
+  "name": "Cybercafés & salles de jeux du Centre-ville",
+  "quartier": "Centre-ville",
+  "category": "gaming",
+  "description": "Concentration de cybercafés et salles de jeux vidéo (FIFA, jeux de combat) très fréquentées par les jeunes.",
+  "tags": [
+   "gaming",
+   "jeux-video"
+  ],
+  "image": "https://source.unsplash.com/800x600/?gaming,cameroon",
+  "avg_price_fcfa": 500,
+  "best_time": "Après-midi et soirée",
+  "popularity": 46,
+  "lat": 3.866,
+  "lng": 11.518,
+  "maps_url": "https://maps.google.com/?q=3.866,11.518",
+  "images": []
+ },
+ {
+  "id": "y068",
+  "name": "Salles de jeux de Mokolo",
+  "quartier": "Mokolo",
+  "category": "gaming",
+  "description": "Petites salles de jeux vidéo et baby-foot populaires auprès des élèves et étudiants du quartier.",
+  "tags": [
+   "gaming"
+  ],
+  "image": "https://source.unsplash.com/800x600/?gaming,cameroon",
+  "avg_price_fcfa": 300,
+  "best_time": "Après-midi",
+  "popularity": 28,
+  "lat": 3.872,
+  "lng": 11.506,
+  "maps_url": "https://maps.google.com/?q=3.872,11.506",
+  "images": []
+ },
+ {
+  "id": "y069",
+  "name": "Restaurants d'Etoa-Meki",
+  "quartier": "Etoa-Meki",
+  "category": "restaurant",
+  "description": "Quartier prisé pour ses restaurants de cuisine camerounaise traditionnelle à prix raisonnable.",
+  "tags": [
+   "food",
+   "culture"
+  ],
+  "image": "https://source.unsplash.com/800x600/?restaurant,cameroon",
+  "avg_price_fcfa": 3000,
+  "best_time": "Déjeuner et dîner",
+  "popularity": 35,
+  "lat": 3.859,
+  "lng": 11.515,
+  "maps_url": "https://maps.google.com/?q=3.859,11.515",
+  "images": []
+ },
+ {
+  "id": "y070",
+  "name": "Restaurants de Ngousso",
+  "quartier": "Ngousso",
+  "category": "restaurant",
+  "description": "Zone résidentielle en développement avec plusieurs restaurants familiaux et fast-foods.",
+  "tags": [
+   "food",
+   "family"
+  ],
+  "image": "https://source.unsplash.com/800x600/?restaurant,cameroon",
+  "avg_price_fcfa": 2500,
+  "best_time": "Journée",
+  "popularity": 27,
+  "lat": 3.892,
+  "lng": 11.535,
+  "maps_url": "https://maps.google.com/?q=3.892,11.535",
+  "images": []
+ },
+ {
+  "id": "y071",
+  "name": "Cafés d'Emana",
+  "quartier": "Emana",
+  "category": "cafe",
+  "description": "Petits cafés de quartier au nord de Yaoundé, calmes, prisés pour travailler ou étudier.",
+  "tags": [
+   "relax",
+   "wifi"
+  ],
+  "image": "https://source.unsplash.com/800x600/?cafe,cameroon",
+  "avg_price_fcfa": 1500,
+  "best_time": "Matin",
+  "popularity": 24,
+  "lat": 3.911,
+  "lng": 11.523,
+  "maps_url": "https://maps.google.com/?q=3.911,11.523",
+  "images": []
+ },
+ {
+  "id": "y072",
+  "name": "Marché d'Etoudi",
+  "quartier": "Etoudi",
+  "category": "market",
+  "description": "Marché de quartier proche du Palais présidentiel, produits frais et articles du quotidien.",
+  "tags": [
+   "shopping",
+   "food"
+  ],
+  "image": null,
+  "avg_price_fcfa": 2000,
+  "best_time": "Matin",
+  "popularity": 26,
+  "lat": 3.917,
+  "lng": 11.522,
+  "maps_url": "https://maps.google.com/?q=3.917,11.522",
+  "images": []
+ },
+ {
+  "id": "y073",
+  "name": "Marché d'Elig-Edzoa",
+  "quartier": "Elig-Edzoa",
+  "category": "market",
+  "description": "Marché populaire du centre, connu pour ses tissus et son ambiance commerçante animée.",
+  "tags": [
+   "shopping",
+   "culture"
+  ],
+  "image": "https://source.unsplash.com/800x600/?market,cameroon",
+  "avg_price_fcfa": 2500,
+  "best_time": "Matin",
+  "popularity": 29,
+  "lat": 3.863,
+  "lng": 11.524,
+  "maps_url": "https://maps.google.com/?q=3.863,11.524",
+  "images": []
+ },
+ {
+  "id": "y075",
+  "name": "Complexe Sportif de Mfandena",
+  "quartier": "Mfandena",
+  "category": "sports",
+  "description": "Terrains de sport de quartier : football, basketball, prisés par les jeunes le week-end.",
+  "tags": [
+   "sport",
+   "family"
+  ],
+  "image": "https://source.unsplash.com/800x600/?sports,cameroon",
+  "avg_price_fcfa": 500,
+  "best_time": "Week-end",
+  "popularity": 25,
+  "lat": 3.878,
+  "lng": 11.52,
+  "maps_url": "https://maps.google.com/?q=3.878,11.52",
+  "images": []
+ },
+ {
+  "id": "y076",
+  "name": "Cinéma Numérique Ambassades",
+  "quartier": "Bastos",
+  "category": "entertainment",
+  "description": "Salle de cinéma proposant films récents et festivals de cinéma africain.",
+  "tags": [
+   "events",
+   "family"
+  ],
+  "image": "https://source.unsplash.com/800x600/?entertainment,cameroon",
+  "avg_price_fcfa": 3000,
+  "best_time": "Soirée",
+  "popularity": 32,
+  "lat": 3.886,
+  "lng": 11.517,
+  "maps_url": "https://maps.google.com/?q=3.886,11.517",
+  "images": []
+ },
+ {
+  "id": "y077",
+  "name": "Ambassade de France à Yaoundé",
+  "quartier": "Bastos",
+  "category": "administrative",
+  "description": "Représentation diplomatique française, quartier des ambassades de Bastos.",
+  "tags": [
+   "administratif"
+  ],
+  "image": "https://source.unsplash.com/800x600/?administrative,cameroon",
+  "avg_price_fcfa": 0,
+  "best_time": "Heures de bureau",
+  "popularity": 20,
+  "lat": 3.891,
+  "lng": 11.519,
+  "maps_url": "https://maps.google.com/?q=3.891,11.519",
+  "images": []
+ },
+ {
+  "id": "y078",
+  "name": "Supermarché Casino Santa Lucia",
+  "quartier": "Bastos",
+  "category": "supermarket",
+  "description": "Grande surface bien fournie, prisée par les résidents et expatriés du quartier Bastos.",
+  "tags": [
+   "shopping"
+  ],
+  "image": "https://source.unsplash.com/800x600/?supermarket,cameroon",
+  "avg_price_fcfa": 0,
+  "best_time": "Journée",
+  "popularity": 36,
+  "lat": 3.89,
+  "lng": 11.514,
+  "maps_url": "https://maps.google.com/?q=3.89,11.514",
+  "images": []
+ },
+ {
+  "id": "y079",
+  "name": "Colline de Nkolondom",
+  "quartier": "Nkolondom",
+  "category": "nature",
+  "description": "Point de vue naturel au nord de la ville, apprécié pour la randonnée et le calme.",
+  "tags": [
+   "nature",
+   "hiking"
+  ],
+  "image": "https://source.unsplash.com/800x600/?nature,cameroon",
+  "avg_price_fcfa": 0,
+  "best_time": "Matin",
+  "popularity": 22,
+  "lat": 3.93,
+  "lng": 11.51,
+  "maps_url": "https://maps.google.com/?q=3.93,11.51",
+  "images": []
+ },
+ {
+  "id": "y080",
+  "name": "Marché des Fleurs de Yaoundé",
+  "quartier": "Mvog-Mbi",
+  "category": "market",
+  "description": "Petit marché coloré spécialisé dans les fleurs et plantes, agréable pour une balade photo.",
+  "tags": [
+   "photo",
+   "nature"
+  ],
+  "image": null,
+  "avg_price_fcfa": 1000,
+  "best_time": "Matin",
+  "popularity": 18,
+  "lat": 3.857,
+  "lng": 11.527,
+  "maps_url": "https://maps.google.com/?q=3.857,11.527",
+  "images": []
+ },
+ {
+  "id": "y081",
+  "name": "Gare Routière Voyageurs de Yaoundé",
+  "quartier": "Mvan",
+  "category": "transport",
+  "description": "Principale gare routière pour les liaisons interurbaines vers les autres villes du Cameroun.",
+  "tags": [
+   "transport"
+  ],
+  "image": "https://source.unsplash.com/800x600/?transport,cameroon",
+  "avg_price_fcfa": 0,
+  "best_time": "Matin",
+  "popularity": 30,
+  "lat": 3.841,
+  "lng": 11.516,
+  "maps_url": "https://maps.google.com/?q=3.841,11.516",
+  "images": []
+ },
+ {
+  "name": "Petit Café du Coin",
+  "quartier": "Nkolbisson",
+  "category": "cafe",
+  "description": "Un café sympa découvert récemment, très bon accueil et prix raisonnables.",
+  "tags": [],
+  "image": "https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?w=800&q=80",
+  "avg_price_fcfa": 0,
+  "best_time": "",
+  "popularity": 1,
+  "lat": 3.858,
+  "lng": 11.472,
+  "maps_url": "https://maps.google.com/?q=3.858,11.472",
+  "id": "u_8a9d3843ad",
+  "images": []
+ },
+ {
+  "name": "Test Lieu",
+  "quartier": "Test",
+  "category": "cafe",
+  "description": "Description suffisamment longue pour passer la validation.",
+  "tags": [],
+  "image": "https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?w=800&q=80",
+  "avg_price_fcfa": 0,
+  "best_time": "",
+  "popularity": 1,
+  "lat": 3.85,
+  "lng": 11.5,
+  "maps_url": "https://maps.google.com/?q=3.85,11.5",
+  "id": "u_b09f068bf3",
+  "images": []
+ },
+ {
+  "name": "Testé via Gateway",
+  "quartier": "Bastos",
+  "category": "bar",
+  "description": "Vérifie que le proxy multipart fonctionne de bout en bout, pas juste en direct.",
+  "tags": [],
+  "image": "https://images.unsplash.com/photo-1572116469696-31de0f17cc34?w=800&q=80",
+  "avg_price_fcfa": 0,
+  "best_time": "",
+  "popularity": 1,
+  "lat": 3.888,
+  "lng": 11.516,
+  "maps_url": "https://maps.google.com/?q=3.888,11.516",
+  "id": "u_9026155b13",
+  "images": []
+ },
+ {
+  "id": "y074",
+  "name": "1ère Mosquée de la Briqueterie (1936)",
+  "quartier": "Briqueterie",
+  "category": "attraction",
+  "description": "La toute première mosquée construite dans le quartier de la Briqueterie, un repère historique et spirituel du Yaoundé musulman.",
+  "tags": [
+   "history",
+   "culture"
+  ],
+  "image": null,
+  "images": [],
+  "avg_price_fcfa": 0,
+  "best_time": "Journée",
+  "popularity": 40,
+  "lat": 3.873,
+  "lng": 11.51,
+  "maps_url": "https://maps.google.com/?q=3.873,11.51"
+ },
+ {
+  "id": "y148",
+  "name": "Kaelo Café",
+  "quartier": "Bastos",
+  "category": "cafe",
+  "description": "Café cosy prisé pour le café local, les pâtisseries et une ambiance calme, idéal pour travailler ou se retrouver entre amis.",
+  "tags": [
+   "coffee",
+   "chill"
+  ],
+  "image": null,
+  "images": [],
+  "avg_price_fcfa": 3000,
+  "best_time": "Matin - Soir",
+  "popularity": 40,
+  "lat": 3.888,
+  "lng": 11.518,
+  "maps_url": "https://maps.google.com/?q=3.888,11.518"
+ },
+ {
+  "id": "y149",
+  "name": "NK Hôtel",
+  "quartier": "Bastos",
+  "category": "hotel",
+  "description": "Hôtel confortable au cœur de Bastos, apprécié pour son bon rapport qualité-prix et sa proximité avec les ambassades.",
+  "tags": [
+   "hotel",
+   "business"
+  ],
+  "image": null,
+  "images": [],
+  "avg_price_fcfa": 35000,
+  "best_time": "Toute l'année",
+  "popularity": 40,
+  "lat": 3.888,
+  "lng": 11.518,
+  "maps_url": "https://maps.google.com/?q=3.888,11.518"
+ },
+ {
+  "id": "y150",
+  "name": "Résidence La Perle",
+  "quartier": "Bastos",
+  "category": "hotel",
+  "description": "Résidence meublée haut de gamme pour séjours courts ou longs, avec services hôteliers.",
+  "tags": [
+   "hotel",
+   "business"
+  ],
+  "image": null,
+  "images": [],
+  "avg_price_fcfa": 40000,
+  "best_time": "Toute l'année",
+  "popularity": 40,
+  "lat": 3.888,
+  "lng": 11.518,
+  "maps_url": "https://maps.google.com/?q=3.888,11.518"
+ },
+ {
+  "id": "y151",
+  "name": "The Famous",
+  "quartier": "Bastos",
+  "category": "bar",
+  "description": "Bar-restaurant branché de Bastos, ambiance conviviale, souvent animé en soirée.",
+  "tags": [
+   "nightlife",
+   "food"
+  ],
+  "image": null,
+  "images": [],
+  "avg_price_fcfa": 5000,
+  "best_time": "Soir",
+  "popularity": 40,
+  "lat": 3.888,
+  "lng": 11.518,
+  "maps_url": "https://maps.google.com/?q=3.888,11.518"
+ },
+ {
+  "id": "y152",
+  "name": "Albatros Premium Hôtel",
+  "quartier": "Centre-ville",
+  "category": "hotel",
+  "description": "Hôtel premium au centre-ville offrant confort moderne et accès facile aux administrations et commerces.",
+  "tags": [
+   "hotel",
+   "business"
+  ],
+  "image": null,
+  "images": [],
+  "avg_price_fcfa": 45000,
+  "best_time": "Toute l'année",
+  "popularity": 40,
+  "lat": 3.8666,
+  "lng": 11.5165,
+  "maps_url": "https://maps.google.com/?q=3.8666,11.5165"
+ },
+ {
+  "id": "y153",
+  "name": "Bar Panoramique",
+  "quartier": "Mont Fébé",
+  "category": "bar",
+  "description": "Bar avec vue panoramique sur Yaoundé, parfait pour un verre au coucher du soleil.",
+  "tags": [
+   "nightlife",
+   "photo"
+  ],
+  "image": null,
+  "images": [],
+  "avg_price_fcfa": 4000,
+  "best_time": "Soir",
+  "popularity": 40,
+  "lat": 3.902,
+  "lng": 11.528,
+  "maps_url": "https://maps.google.com/?q=3.902,11.528"
+ },
+ {
+  "id": "y154",
+  "name": "Black & White Sportsbar",
+  "quartier": "Bastos",
+  "category": "bar",
+  "description": "Sportsbar populaire pour regarder les matchs en groupe, ambiance animée et grands écrans.",
+  "tags": [
+   "nightlife",
+   "sports"
+  ],
+  "image": null,
+  "images": [],
+  "avg_price_fcfa": 5000,
+  "best_time": "Soir",
+  "popularity": 40,
+  "lat": 3.888,
+  "lng": 11.518,
+  "maps_url": "https://maps.google.com/?q=3.888,11.518"
+ },
+ {
+  "id": "y082",
+  "name": "Bois d'Ébène",
+  "quartier": "Melen",
+  "category": "nature",
+  "description": "Petite forêt urbaine préservée offrant une pause verdoyante loin de l'agitation de la ville.",
+  "tags": [
+   "nature",
+   "walk"
+  ],
+  "image": null,
+  "images": [],
+  "avg_price_fcfa": 0,
+  "best_time": "Matin",
+  "popularity": 40,
+  "lat": 3.856,
+  "lng": 11.487,
+  "maps_url": "https://maps.google.com/?q=3.856,11.487"
+ },
+ {
+  "id": "y083",
+  "name": "Briqueterie Soya",
+  "quartier": "Briqueterie",
+  "category": "restaurant",
+  "description": "Étals de soya (brochettes grillées) réputés de la Briqueterie, une expérience street-food incontournable la nuit.",
+  "tags": [
+   "food",
+   "nightlife"
+  ],
+  "image": null,
+  "images": [],
+  "avg_price_fcfa": 1500,
+  "best_time": "Soir - Nuit",
+  "popularity": 40,
+  "lat": 3.873,
+  "lng": 11.51,
+  "maps_url": "https://maps.google.com/?q=3.873,11.51"
+ },
+ {
+  "id": "y084",
+  "name": "Carrino Pizzeria",
+  "quartier": "Bastos",
+  "category": "restaurant",
+  "description": "Pizzeria appréciée pour ses pizzas au feu de bois et son ambiance familiale.",
+  "tags": [
+   "food",
+   "family"
+  ],
+  "image": null,
+  "images": [],
+  "avg_price_fcfa": 6000,
+  "best_time": "Midi - Soir",
+  "popularity": 40,
+  "lat": 3.888,
+  "lng": 11.518,
+  "maps_url": "https://maps.google.com/?q=3.888,11.518"
+ },
+ {
+  "id": "y085",
+  "name": "Cez Fitness Club",
+  "quartier": "Bastos",
+  "category": "sports",
+  "description": "Salle de sport moderne équipée, cours collectifs et coachs personnels.",
+  "tags": [
+   "sports",
+   "fitness"
+  ],
+  "image": null,
+  "images": [],
+  "avg_price_fcfa": 10000,
+  "best_time": "Toute la journée",
+  "popularity": 40,
+  "lat": 3.888,
+  "lng": 11.518,
+  "maps_url": "https://maps.google.com/?q=3.888,11.518"
+ },
+ {
+  "id": "y086",
+  "name": "Chef Marcello Restaurant",
+  "quartier": "Bastos",
+  "category": "restaurant",
+  "description": "Restaurant gastronomique réputé pour sa cuisine raffinée et son service soigné.",
+  "tags": [
+   "food",
+   "romantic"
+  ],
+  "image": null,
+  "images": [],
+  "avg_price_fcfa": 12000,
+  "best_time": "Midi - Soir",
+  "popularity": 40,
+  "lat": 3.888,
+  "lng": 11.518,
+  "maps_url": "https://maps.google.com/?q=3.888,11.518"
+ },
+ {
+  "id": "y087",
+  "name": "Chez Kali",
+  "quartier": "Centre-ville",
+  "category": "restaurant",
+  "description": "Adresse populaire pour la cuisine camerounaise traditionnelle à prix accessible.",
+  "tags": [
+   "food",
+   "local"
+  ],
+  "image": null,
+  "images": [],
+  "avg_price_fcfa": 2500,
+  "best_time": "Midi - Soir",
+  "popularity": 40,
+  "lat": 3.8666,
+  "lng": 11.5165,
+  "maps_url": "https://maps.google.com/?q=3.8666,11.5165"
+ },
+ {
+  "id": "y088",
+  "name": "Club de Golf de Yaoundé",
+  "quartier": "Mont Fébé",
+  "category": "sports",
+  "description": "Parcours de golf 18 trous nichés dans la verdure du Mont Fébé, ouvert aux membres et visiteurs.",
+  "tags": [
+   "sports",
+   "nature"
+  ],
+  "image": null,
+  "images": [],
+  "avg_price_fcfa": 20000,
+  "best_time": "Matin",
+  "popularity": 40,
+  "lat": 3.902,
+  "lng": 11.528,
+  "maps_url": "https://maps.google.com/?q=3.902,11.528"
+ },
+ {
+  "id": "y089",
+  "name": "Cosy Pool",
+  "quartier": "Bastos",
+  "category": "entertainment",
+  "description": "Piscine et espace détente prisé le week-end pour se rafraîchir en famille ou entre amis.",
+  "tags": [
+   "family",
+   "chill"
+  ],
+  "image": null,
+  "images": [],
+  "avg_price_fcfa": 5000,
+  "best_time": "Journée",
+  "popularity": 40,
+  "lat": 3.888,
+  "lng": 11.518,
+  "maps_url": "https://maps.google.com/?q=3.888,11.518"
+ },
+ {
+  "id": "y090",
+  "name": "Eco Park",
+  "quartier": "Ngousso",
+  "category": "nature",
+  "description": "Espace vert aménagé pour la détente, le sport léger et les sorties en famille.",
+  "tags": [
+   "nature",
+   "family"
+  ],
+  "image": null,
+  "images": [],
+  "avg_price_fcfa": 500,
+  "best_time": "Journée",
+  "popularity": 40,
+  "lat": 3.885,
+  "lng": 11.535,
+  "maps_url": "https://maps.google.com/?q=3.885,11.535"
+ },
+ {
+  "id": "y091",
+  "name": "Espace Commercial du Mfoundi",
+  "quartier": "Centre-ville",
+  "category": "market",
+  "description": "Complexe commercial central regroupant boutiques et services variés.",
+  "tags": [
+   "shopping"
+  ],
+  "image": null,
+  "images": [],
+  "avg_price_fcfa": 0,
+  "best_time": "Journée",
+  "popularity": 40,
+  "lat": 3.8666,
+  "lng": 11.5165,
+  "maps_url": "https://maps.google.com/?q=3.8666,11.5165"
+ },
+ {
+  "id": "y092",
+  "name": "Forêt Urbaine N3",
+  "quartier": "Nkolbisson",
+  "category": "nature",
+  "description": "Zone boisée urbaine préservée, agréable pour une marche au calme.",
+  "tags": [
+   "nature",
+   "walk"
+  ],
+  "image": null,
+  "images": [],
+  "avg_price_fcfa": 0,
+  "best_time": "Matin",
+  "popularity": 40,
+  "lat": 3.85,
+  "lng": 11.44,
+  "maps_url": "https://maps.google.com/?q=3.85,11.44"
+ },
+ {
+  "id": "y093",
+  "name": "Grand Marché de Biyem-Assi",
+  "quartier": "Biyem-Assi",
+  "category": "market",
+  "description": "Marché de quartier animé, produits frais et articles du quotidien à prix locaux.",
+  "tags": [
+   "shopping",
+   "local"
+  ],
+  "image": null,
+  "images": [],
+  "avg_price_fcfa": 0,
+  "best_time": "Journée",
+  "popularity": 40,
+  "lat": 3.838,
+  "lng": 11.488,
+  "maps_url": "https://maps.google.com/?q=3.838,11.488"
+ },
+ {
+  "id": "y094",
+  "name": "Hôtel La Falaise",
+  "quartier": "Mont Fébé",
+  "category": "hotel",
+  "description": "Hôtel perché offrant une vue dégagée sur la ville, cadre calme et reposant.",
+  "tags": [
+   "hotel",
+   "photo"
+  ],
+  "image": null,
+  "images": [],
+  "avg_price_fcfa": 38000,
+  "best_time": "Toute l'année",
+  "popularity": 40,
+  "lat": 3.902,
+  "lng": 11.528,
+  "maps_url": "https://maps.google.com/?q=3.902,11.528"
+ },
+ {
+  "id": "y095",
+  "name": "Jardin Botanique de Yaoundé",
+  "quartier": "Centre-ville",
+  "category": "nature",
+  "description": "Espace vert historique en plein centre-ville, idéal pour une pause nature.",
+  "tags": [
+   "nature",
+   "walk"
+  ],
+  "image": null,
+  "images": [],
+  "avg_price_fcfa": 0,
+  "best_time": "Matin - Après-midi",
+  "popularity": 40,
+  "lat": 3.8666,
+  "lng": 11.5165,
+  "maps_url": "https://maps.google.com/?q=3.8666,11.5165"
+ },
+ {
+  "id": "y096",
+  "name": "Jardin Public",
+  "quartier": "Centre-ville",
+  "category": "nature",
+  "description": "Petit jardin public fréquenté pour la détente en journée.",
+  "tags": [
+   "nature",
+   "chill"
+  ],
+  "image": null,
+  "images": [],
+  "avg_price_fcfa": 0,
+  "best_time": "Journée",
+  "popularity": 40,
+  "lat": 3.8666,
+  "lng": 11.5165,
+  "maps_url": "https://maps.google.com/?q=3.8666,11.5165"
+ },
+ {
+  "id": "y097",
+  "name": "Kbou Fitness Club",
+  "quartier": "Essos",
+  "category": "sports",
+  "description": "Salle de sport de quartier avec équipements complets et cours collectifs.",
+  "tags": [
+   "sports",
+   "fitness"
+  ],
+  "image": null,
+  "images": [],
+  "avg_price_fcfa": 8000,
+  "best_time": "Toute la journée",
+  "popularity": 40,
+  "lat": 3.87,
+  "lng": 11.525,
+  "maps_url": "https://maps.google.com/?q=3.87,11.525"
+ },
+ {
+  "id": "y098",
+  "name": "L'Hybride Restaurant",
+  "quartier": "Bastos",
+  "category": "restaurant",
+  "description": "Restaurant moderne au concept fusion, cadre design et carte variée.",
+  "tags": [
+   "food"
+  ],
+  "image": null,
+  "images": [],
+  "avg_price_fcfa": 8000,
+  "best_time": "Midi - Soir",
+  "popularity": 40,
+  "lat": 3.888,
+  "lng": 11.518,
+  "maps_url": "https://maps.google.com/?q=3.888,11.518"
+ },
+ {
+  "id": "y099",
+  "name": "La Bacchus Plus",
+  "quartier": "Bastos",
+  "category": "bar",
+  "description": "Cave à vin et bar convivial pour les amateurs de bonnes bouteilles.",
+  "tags": [
+   "nightlife"
+  ],
+  "image": null,
+  "images": [],
+  "avg_price_fcfa": 6000,
+  "best_time": "Soir",
+  "popularity": 40,
+  "lat": 3.888,
+  "lng": 11.518,
+  "maps_url": "https://maps.google.com/?q=3.888,11.518"
+ },
+ {
+  "id": "y100",
+  "name": "La Cantine",
+  "quartier": "Centre-ville",
+  "category": "restaurant",
+  "description": "Cantine populaire pour un déjeuner rapide et savoureux en centre-ville.",
+  "tags": [
+   "food",
+   "local"
+  ],
+  "image": null,
+  "images": [],
+  "avg_price_fcfa": 2000,
+  "best_time": "Midi",
+  "popularity": 40,
+  "lat": 3.8666,
+  "lng": 11.5165,
+  "maps_url": "https://maps.google.com/?q=3.8666,11.5165"
+ },
+ {
+  "id": "y101",
+  "name": "La Maison du Café",
+  "quartier": "Bastos",
+  "category": "cafe",
+  "description": "Torréfacteur et café local, spécialisé dans le café camerounais de qualité.",
+  "tags": [
+   "coffee"
+  ],
+  "image": null,
+  "images": [],
+  "avg_price_fcfa": 2500,
+  "best_time": "Matin - Soir",
+  "popularity": 40,
+  "lat": 3.888,
+  "lng": 11.518,
+  "maps_url": "https://maps.google.com/?q=3.888,11.518"
+ },
+ {
+  "id": "y102",
+  "name": "La Pizzeria Yaoundé",
+  "quartier": "Bastos",
+  "category": "restaurant",
+  "description": "Pizzeria conviviale au cœur de Bastos, pizzas généreuses et ambiance décontractée.",
+  "tags": [
+   "food",
+   "family"
+  ],
+  "image": null,
+  "images": [],
+  "avg_price_fcfa": 6500,
+  "best_time": "Midi - Soir",
+  "popularity": 40,
+  "lat": 3.888,
+  "lng": 11.518,
+  "maps_url": "https://maps.google.com/?q=3.888,11.518"
+ },
+ {
+  "id": "y103",
+  "name": "La Villa des Lys",
+  "quartier": "Bastos",
+  "category": "restaurant",
+  "description": "Restaurant élégant dans un cadre de villa, idéal pour les dîners d'affaires ou en couple.",
+  "tags": [
+   "food",
+   "romantic"
+  ],
+  "image": null,
+  "images": [],
+  "avg_price_fcfa": 15000,
+  "best_time": "Soir",
+  "popularity": 40,
+  "lat": 3.888,
+  "lng": 11.518,
+  "maps_url": "https://maps.google.com/?q=3.888,11.518"
+ },
+ {
+  "id": "y104",
+  "name": "Le Safoutier",
+  "quartier": "Bastos",
+  "category": "restaurant",
+  "description": "Restaurant apprécié pour sa cuisine camerounaise revisitée et son cadre agréable.",
+  "tags": [
+   "food",
+   "local"
+  ],
+  "image": null,
+  "images": [],
+  "avg_price_fcfa": 7000,
+  "best_time": "Midi - Soir",
+  "popularity": 40,
+  "lat": 3.888,
+  "lng": 11.518,
+  "maps_url": "https://maps.google.com/?q=3.888,11.518"
+ },
+ {
+  "id": "y105",
+  "name": "Macadam Bikers",
+  "quartier": "Centre-ville",
+  "category": "sports",
+  "description": "Club et point de rassemblement pour les passionnés de moto et de deux-roues.",
+  "tags": [
+   "sports",
+   "community"
+  ],
+  "image": null,
+  "images": [],
+  "avg_price_fcfa": 0,
+  "best_time": "Week-end",
+  "popularity": 40,
+  "lat": 3.8666,
+  "lng": 11.5165,
+  "maps_url": "https://maps.google.com/?q=3.8666,11.5165"
+ },
+ {
+  "id": "y106",
+  "name": "Maison Blanche",
+  "quartier": "Bastos",
+  "category": "restaurant",
+  "description": "Restaurant réputé dans un cadre élégant, cuisine internationale et camerounaise.",
+  "tags": [
+   "food"
+  ],
+  "image": null,
+  "images": [],
+  "avg_price_fcfa": 10000,
+  "best_time": "Midi - Soir",
+  "popularity": 40,
+  "lat": 3.888,
+  "lng": 11.518,
+  "maps_url": "https://maps.google.com/?q=3.888,11.518"
+ },
+ {
+  "id": "y107",
+  "name": "Majestic Cinéma",
+  "quartier": "Centre-ville",
+  "category": "entertainment",
+  "description": "Salle de cinéma populaire du centre-ville pour les sorties film en famille ou entre amis.",
+  "tags": [
+   "entertainment",
+   "family"
+  ],
+  "image": null,
+  "images": [],
+  "avg_price_fcfa": 3000,
+  "best_time": "Après-midi - Soir",
+  "popularity": 40,
+  "lat": 3.8666,
+  "lng": 11.5165,
+  "maps_url": "https://maps.google.com/?q=3.8666,11.5165"
+ },
+ {
+  "id": "y108",
+  "name": "Marché aux Bestiaux",
+  "quartier": "Nkolbisson",
+  "category": "market",
+  "description": "Marché traditionnel dédié à la vente de bétail, une immersion dans le commerce local.",
+  "tags": [
+   "local",
+   "culture"
+  ],
+  "image": null,
+  "images": [],
+  "avg_price_fcfa": 0,
+  "best_time": "Matin",
+  "popularity": 40,
+  "lat": 3.85,
+  "lng": 11.44,
+  "maps_url": "https://maps.google.com/?q=3.85,11.44"
+ },
+ {
+  "id": "y109",
+  "name": "Marché aux Fruits et Légumes",
+  "quartier": "Mvog-Mbi",
+  "category": "market",
+  "description": "Marché de produits frais réputé pour la qualité et la variété des fruits et légumes.",
+  "tags": [
+   "food",
+   "local"
+  ],
+  "image": null,
+  "images": [],
+  "avg_price_fcfa": 0,
+  "best_time": "Matin",
+  "popularity": 40,
+  "lat": 3.8666,
+  "lng": 11.5165,
+  "maps_url": "https://maps.google.com/?q=3.8666,11.5165"
+ },
+ {
+  "id": "y110",
+  "name": "Marché de Bois",
+  "quartier": "Nkolbisson",
+  "category": "market",
+  "description": "Marché spécialisé dans le bois de construction et l'ameublement artisanal.",
+  "tags": [
+   "local"
+  ],
+  "image": null,
+  "images": [],
+  "avg_price_fcfa": 0,
+  "best_time": "Journée",
+  "popularity": 40,
+  "lat": 3.85,
+  "lng": 11.44,
+  "maps_url": "https://maps.google.com/?q=3.85,11.44"
+ },
+ {
+  "id": "y111",
+  "name": "Marché de Melen",
+  "quartier": "Melen",
+  "category": "market",
+  "description": "Marché de quartier animé, produits du quotidien à prix abordables.",
+  "tags": [
+   "local",
+   "shopping"
+  ],
+  "image": null,
+  "images": [],
+  "avg_price_fcfa": 0,
+  "best_time": "Journée",
+  "popularity": 40,
+  "lat": 3.856,
+  "lng": 11.487,
+  "maps_url": "https://maps.google.com/?q=3.856,11.487"
+ },
+ {
+  "id": "y112",
+  "name": "Marché de Nkolbisson",
+  "quartier": "Nkolbisson",
+  "category": "market",
+  "description": "Grand marché de quartier, référence pour les habitants de la zone ouest de Yaoundé.",
+  "tags": [
+   "local",
+   "shopping"
+  ],
+  "image": null,
+  "images": [],
+  "avg_price_fcfa": 0,
+  "best_time": "Journée",
+  "popularity": 40,
+  "lat": 3.85,
+  "lng": 11.44,
+  "maps_url": "https://maps.google.com/?q=3.85,11.44"
+ },
+ {
+  "id": "y113",
+  "name": "Marché des Vivres du Parcours Vita",
+  "quartier": "Centre-ville",
+  "category": "market",
+  "description": "Marché de vivres frais situé près du Parcours Vita, pratique et bien approvisionné.",
+  "tags": [
+   "food",
+   "local"
+  ],
+  "image": null,
+  "images": [],
+  "avg_price_fcfa": 0,
+  "best_time": "Matin",
+  "popularity": 40,
+  "lat": 3.8666,
+  "lng": 11.5165,
+  "maps_url": "https://maps.google.com/?q=3.8666,11.5165"
+ },
+ {
+  "id": "y114",
+  "name": "Marché Madagascar",
+  "quartier": "Nlongkak",
+  "category": "market",
+  "description": "Marché populaire de Nlongkak connu localement sous le nom de Madagascar.",
+  "tags": [
+   "local",
+   "shopping"
+  ],
+  "image": null,
+  "images": [],
+  "avg_price_fcfa": 0,
+  "best_time": "Journée",
+  "popularity": 40,
+  "lat": 3.876,
+  "lng": 11.51,
+  "maps_url": "https://maps.google.com/?q=3.876,11.51"
+ },
+ {
+  "id": "y115",
+  "name": "Marché Nsam",
+  "quartier": "Nsam",
+  "category": "market",
+  "description": "Marché de quartier vivant, produits frais et articles variés.",
+  "tags": [
+   "local",
+   "shopping"
+  ],
+  "image": null,
+  "images": [],
+  "avg_price_fcfa": 0,
+  "best_time": "Journée",
+  "popularity": 40,
+  "lat": 3.855,
+  "lng": 11.515,
+  "maps_url": "https://maps.google.com/?q=3.855,11.515"
+ },
+ {
+  "id": "y116",
+  "name": "Mont Akok Ndoe",
+  "quartier": "Nkolbisson",
+  "category": "nature",
+  "description": "Colline offrant une randonnée accessible et une vue dégagée sur les environs de Yaoundé.",
+  "tags": [
+   "nature",
+   "hiking"
+  ],
+  "image": null,
+  "images": [],
+  "avg_price_fcfa": 0,
+  "best_time": "Matin",
+  "popularity": 40,
+  "lat": 3.85,
+  "lng": 11.44,
+  "maps_url": "https://maps.google.com/?q=3.85,11.44"
+ },
+ {
+  "id": "y117",
+  "name": "Mont Éloumden",
+  "quartier": "Nkolbisson",
+  "category": "nature",
+  "description": "Sommet apprécié des randonneurs locaux pour sa vue et son calme.",
+  "tags": [
+   "nature",
+   "hiking"
+  ],
+  "image": null,
+  "images": [],
+  "avg_price_fcfa": 0,
+  "best_time": "Matin",
+  "popularity": 40,
+  "lat": 3.85,
+  "lng": 11.44,
+  "maps_url": "https://maps.google.com/?q=3.85,11.44"
+ },
+ {
+  "id": "y118",
+  "name": "Mont Mbankolo",
+  "quartier": "Nkolbisson",
+  "category": "nature",
+  "description": "Colline verdoyante prisée pour la randonnée en périphérie de Yaoundé.",
+  "tags": [
+   "nature",
+   "hiking"
+  ],
+  "image": null,
+  "images": [],
+  "avg_price_fcfa": 0,
+  "best_time": "Matin",
+  "popularity": 40,
+  "lat": 3.85,
+  "lng": 11.44,
+  "maps_url": "https://maps.google.com/?q=3.85,11.44"
+ },
+ {
+  "id": "y119",
+  "name": "Mont Messa",
+  "quartier": "Nkolbisson",
+  "category": "nature",
+  "description": "Point de randonnée local offrant une belle vue panoramique.",
+  "tags": [
+   "nature",
+   "hiking"
+  ],
+  "image": null,
+  "images": [],
+  "avg_price_fcfa": 0,
+  "best_time": "Matin",
+  "popularity": 40,
+  "lat": 3.85,
+  "lng": 11.44,
+  "maps_url": "https://maps.google.com/?q=3.85,11.44"
+ },
+ {
+  "id": "y120",
+  "name": "Mont Minloua",
+  "quartier": "Nkolbisson",
+  "category": "nature",
+  "description": "Colline accessible pour une randonnée matinale loin de l'agitation urbaine.",
+  "tags": [
+   "nature",
+   "hiking"
+  ],
+  "image": null,
+  "images": [],
+  "avg_price_fcfa": 0,
+  "best_time": "Matin",
+  "popularity": 40,
+  "lat": 3.85,
+  "lng": 11.44,
+  "maps_url": "https://maps.google.com/?q=3.85,11.44"
+ },
+ {
+  "id": "y121",
+  "name": "Mont Ngoya",
+  "quartier": "Nkolbisson",
+  "category": "nature",
+  "description": "Sommet local apprécié pour la randonnée et l'air pur.",
+  "tags": [
+   "nature",
+   "hiking"
+  ],
+  "image": null,
+  "images": [],
+  "avg_price_fcfa": 0,
+  "best_time": "Matin",
+  "popularity": 40,
+  "lat": 3.85,
+  "lng": 11.44,
+  "maps_url": "https://maps.google.com/?q=3.85,11.44"
+ },
+ {
+  "id": "y122",
+  "name": "Mont Nkolondom",
+  "quartier": "Nkolondom",
+  "category": "nature",
+  "description": "Colline de Nkolondom, destination de randonnée avec vue sur la périphérie nord de Yaoundé.",
+  "tags": [
+   "nature",
+   "hiking"
+  ],
+  "image": null,
+  "images": [],
+  "avg_price_fcfa": 0,
+  "best_time": "Matin",
+  "popularity": 40,
+  "lat": 3.935,
+  "lng": 11.515,
+  "maps_url": "https://maps.google.com/?q=3.935,11.515"
+ },
+ {
+  "id": "y123",
+  "name": "Mont Zokye",
+  "quartier": "Nkolbisson",
+  "category": "nature",
+  "description": "Colline tranquille pour les amateurs de randonnée en périphérie de Yaoundé.",
+  "tags": [
+   "nature",
+   "hiking"
+  ],
+  "image": null,
+  "images": [],
+  "avg_price_fcfa": 0,
+  "best_time": "Matin",
+  "popularity": 40,
+  "lat": 3.85,
+  "lng": 11.44,
+  "maps_url": "https://maps.google.com/?q=3.85,11.44"
+ },
+ {
+  "id": "y124",
+  "name": "Monument aux Morts",
+  "quartier": "Centre-ville",
+  "category": "attraction",
+  "description": "Monument commémoratif en hommage aux victimes des guerres, lieu de mémoire du centre-ville.",
+  "tags": [
+   "history",
+   "culture"
+  ],
+  "image": null,
+  "images": [],
+  "avg_price_fcfa": 0,
+  "best_time": "Journée",
+  "popularity": 40,
+  "lat": 3.8666,
+  "lng": 11.5165,
+  "maps_url": "https://maps.google.com/?q=3.8666,11.5165"
+ },
+ {
+  "id": "y125",
+  "name": "Monument du Docteur Eugène Jamot",
+  "quartier": "Centre-ville",
+  "category": "attraction",
+  "description": "Monument dédié au médecin qui lutta contre la maladie du sommeil au Cameroun.",
+  "tags": [
+   "history",
+   "culture"
+  ],
+  "image": null,
+  "images": [],
+  "avg_price_fcfa": 0,
+  "best_time": "Journée",
+  "popularity": 40,
+  "lat": 3.8666,
+  "lng": 11.5165,
+  "maps_url": "https://maps.google.com/?q=3.8666,11.5165"
+ },
+ {
+  "id": "y126",
+  "name": "Monument Leclerc-Éboué",
+  "quartier": "Centre-ville",
+  "category": "attraction",
+  "description": "Monument historique du centre-ville rendant hommage à la période coloniale et à la Résistance.",
+  "tags": [
+   "history"
+  ],
+  "image": null,
+  "images": [],
+  "avg_price_fcfa": 0,
+  "best_time": "Journée",
+  "popularity": 40,
+  "lat": 3.8666,
+  "lng": 11.5165,
+  "maps_url": "https://maps.google.com/?q=3.8666,11.5165"
+ },
+ {
+  "id": "y127",
+  "name": "Musée des Animaux Empaillés",
+  "quartier": "Centre-ville",
+  "category": "museum",
+  "description": "Petit musée de taxidermie présentant la faune camerounaise, curiosité éducative.",
+  "tags": [
+   "culture",
+   "family"
+  ],
+  "image": null,
+  "images": [],
+  "avg_price_fcfa": 1000,
+  "best_time": "Journée",
+  "popularity": 40,
+  "lat": 3.8666,
+  "lng": 11.5165,
+  "maps_url": "https://maps.google.com/?q=3.8666,11.5165"
+ },
+ {
+  "id": "y128",
+  "name": "Musée Ethnographique d'Afrique Centrale",
+  "quartier": "Centre-ville",
+  "category": "museum",
+  "description": "Musée dédié à l'histoire et aux traditions des peuples de la forêt d'Afrique centrale.",
+  "tags": [
+   "culture",
+   "history"
+  ],
+  "image": null,
+  "images": [],
+  "avg_price_fcfa": 1500,
+  "best_time": "Journée",
+  "popularity": 40,
+  "lat": 3.8666,
+  "lng": 11.5165,
+  "maps_url": "https://maps.google.com/?q=3.8666,11.5165"
+ },
+ {
+  "id": "y129",
+  "name": "Ô Paletuvier",
+  "quartier": "Bastos",
+  "category": "restaurant",
+  "description": "Restaurant au cadre végétal apaisant, spécialités locales et internationales.",
+  "tags": [
+   "food"
+  ],
+  "image": null,
+  "images": [],
+  "avg_price_fcfa": 8000,
+  "best_time": "Midi - Soir",
+  "popularity": 40,
+  "lat": 3.888,
+  "lng": 11.518,
+  "maps_url": "https://maps.google.com/?q=3.888,11.518"
+ },
+ {
+  "id": "y130",
+  "name": "Ô Vive Restaurant",
+  "quartier": "Bastos",
+  "category": "restaurant",
+  "description": "Restaurant convivial avec une carte variée, apprécié pour ses plats généreux.",
+  "tags": [
+   "food"
+  ],
+  "image": null,
+  "images": [],
+  "avg_price_fcfa": 7500,
+  "best_time": "Midi - Soir",
+  "popularity": 40,
+  "lat": 3.888,
+  "lng": 11.518,
+  "maps_url": "https://maps.google.com/?q=3.888,11.518"
+ },
+ {
+  "id": "y131",
+  "name": "Palais de l'Unité",
+  "quartier": "Etoudi",
+  "category": "attraction",
+  "description": "Palais présidentiel du Cameroun, visible depuis l'extérieur, symbole du pouvoir national.",
+  "tags": [
+   "history",
+   "photo"
+  ],
+  "image": null,
+  "images": [],
+  "avg_price_fcfa": 0,
+  "best_time": "Journée",
+  "popularity": 40,
+  "lat": 3.905,
+  "lng": 11.502,
+  "maps_url": "https://maps.google.com/?q=3.905,11.502"
+ },
+ {
+  "id": "y132",
+  "name": "Palais des Sports de Yaoundé",
+  "quartier": "Centre-ville",
+  "category": "sports",
+  "description": "Salle omnisports accueillant compétitions et évènements sportifs majeurs.",
+  "tags": [
+   "sports"
+  ],
+  "image": null,
+  "images": [],
+  "avg_price_fcfa": 2000,
+  "best_time": "Selon évènement",
+  "popularity": 40,
+  "lat": 3.8666,
+  "lng": 11.5165,
+  "maps_url": "https://maps.google.com/?q=3.8666,11.5165"
+ },
+ {
+  "id": "y133",
+  "name": "Parcours Vita",
+  "quartier": "Centre-ville",
+  "category": "sports",
+  "description": "Piste de jogging aménagée très fréquentée par les sportifs de Yaoundé, surtout le matin.",
+  "tags": [
+   "sports",
+   "outdoor"
+  ],
+  "image": null,
+  "images": [],
+  "avg_price_fcfa": 0,
+  "best_time": "Matin - Soir",
+  "popularity": 40,
+  "lat": 3.8666,
+  "lng": 11.5165,
+  "maps_url": "https://maps.google.com/?q=3.8666,11.5165"
+ },
+ {
+  "id": "y134",
+  "name": "Pizzeria Glacier Grill Dolcezza",
+  "quartier": "Bastos",
+  "category": "restaurant",
+  "description": "Pizzeria-glacier familiale, idéale pour un repas décontracté suivi d'une glace.",
+  "tags": [
+   "food",
+   "family"
+  ],
+  "image": null,
+  "images": [],
+  "avg_price_fcfa": 6000,
+  "best_time": "Midi - Soir",
+  "popularity": 40,
+  "lat": 3.888,
+  "lng": 11.518,
+  "maps_url": "https://maps.google.com/?q=3.888,11.518"
+ },
+ {
+  "id": "y135",
+  "name": "Place du 20 Mai",
+  "quartier": "Centre-ville",
+  "category": "attraction",
+  "description": "Place emblématique du centre-ville, lieu des grandes cérémonies et défilés nationaux.",
+  "tags": [
+   "history",
+   "culture",
+   "photo"
+  ],
+  "image": null,
+  "images": [],
+  "avg_price_fcfa": 0,
+  "best_time": "Journée",
+  "popularity": 40,
+  "lat": 3.8666,
+  "lng": 11.5165,
+  "maps_url": "https://maps.google.com/?q=3.8666,11.5165"
+ },
+ {
+  "id": "y136",
+  "name": "Playce Yaoundé",
+  "quartier": "Centre-ville",
+  "category": "market",
+  "description": "Centre commercial moderne regroupant boutiques, restaurants et loisirs.",
+  "tags": [
+   "shopping",
+   "entertainment"
+  ],
+  "image": null,
+  "images": [],
+  "avg_price_fcfa": 0,
+  "best_time": "Journée",
+  "popularity": 40,
+  "lat": 3.8666,
+  "lng": 11.5165,
+  "maps_url": "https://maps.google.com/?q=3.8666,11.5165"
+ },
+ {
+  "id": "y137",
+  "name": "Prodiges Hôtel",
+  "quartier": "Centre-ville",
+  "category": "hotel",
+  "description": "Hôtel de bon standing au centre-ville, pratique pour les voyages d'affaires.",
+  "tags": [
+   "hotel",
+   "business"
+  ],
+  "image": null,
+  "images": [],
+  "avg_price_fcfa": 30000,
+  "best_time": "Toute l'année",
+  "popularity": 40,
+  "lat": 3.8666,
+  "lng": 11.5165,
+  "maps_url": "https://maps.google.com/?q=3.8666,11.5165"
+ },
+ {
+  "id": "y138",
+  "name": "Résidence Massou",
+  "quartier": "Bastos",
+  "category": "hotel",
+  "description": "Résidence meublée confortable pour séjours de courte ou moyenne durée.",
+  "tags": [
+   "hotel"
+  ],
+  "image": null,
+  "images": [],
+  "avg_price_fcfa": 32000,
+  "best_time": "Toute l'année",
+  "popularity": 40,
+  "lat": 3.888,
+  "lng": 11.518,
+  "maps_url": "https://maps.google.com/?q=3.888,11.518"
+ },
+ {
+  "id": "y139",
+  "name": "Roof Top",
+  "quartier": "Bastos",
+  "category": "bar",
+  "description": "Bar en terrasse avec vue dégagée, ambiance lounge en soirée.",
+  "tags": [
+   "nightlife",
+   "photo"
+  ],
+  "image": null,
+  "images": [],
+  "avg_price_fcfa": 6000,
+  "best_time": "Soir",
+  "popularity": 40,
+  "lat": 3.888,
+  "lng": 11.518,
+  "maps_url": "https://maps.google.com/?q=3.888,11.518"
+ },
+ {
+  "id": "y140",
+  "name": "Safyad Hôtel",
+  "quartier": "Centre-ville",
+  "category": "hotel",
+  "description": "Hôtel central pratique, bon rapport qualité-prix pour un séjour en ville.",
+  "tags": [
+   "hotel"
+  ],
+  "image": null,
+  "images": [],
+  "avg_price_fcfa": 28000,
+  "best_time": "Toute l'année",
+  "popularity": 40,
+  "lat": 3.8666,
+  "lng": 11.5165,
+  "maps_url": "https://maps.google.com/?q=3.8666,11.5165"
+ },
+ {
+  "id": "y141",
+  "name": "Sindz Palace Hôtel",
+  "quartier": "Bastos",
+  "category": "hotel",
+  "description": "Hôtel élégant offrant un service soigné dans le quartier prisé de Bastos.",
+  "tags": [
+   "hotel",
+   "business"
+  ],
+  "image": null,
+  "images": [],
+  "avg_price_fcfa": 42000,
+  "best_time": "Toute l'année",
+  "popularity": 40,
+  "lat": 3.888,
+  "lng": 11.518,
+  "maps_url": "https://maps.google.com/?q=3.888,11.518"
+ },
+ {
+  "id": "y142",
+  "name": "Star Mall",
+  "quartier": "Centre-ville",
+  "category": "market",
+  "description": "Centre commercial fréquenté pour le shopping et la restauration rapide.",
+  "tags": [
+   "shopping"
+  ],
+  "image": null,
+  "images": [],
+  "avg_price_fcfa": 0,
+  "best_time": "Journée",
+  "popularity": 40,
+  "lat": 3.8666,
+  "lng": 11.5165,
+  "maps_url": "https://maps.google.com/?q=3.8666,11.5165"
+ },
+ {
+  "id": "y143",
+  "name": "Starland Hôtel",
+  "quartier": "Centre-ville",
+  "category": "hotel",
+  "description": "Hôtel accessible en plein centre-ville, pratique pour les courts séjours.",
+  "tags": [
+   "hotel"
+  ],
+  "image": null,
+  "images": [],
+  "avg_price_fcfa": 25000,
+  "best_time": "Toute l'année",
+  "popularity": 40,
+  "lat": 3.8666,
+  "lng": 11.5165,
+  "maps_url": "https://maps.google.com/?q=3.8666,11.5165"
+ },
+ {
+  "id": "y144",
+  "name": "Statue de Charles Atangana",
+  "quartier": "Centre-ville",
+  "category": "attraction",
+  "description": "Statue rendant hommage à Charles Atangana, figure historique de l'administration locale coloniale.",
+  "tags": [
+   "history",
+   "culture"
+  ],
+  "image": null,
+  "images": [],
+  "avg_price_fcfa": 0,
+  "best_time": "Journée",
+  "popularity": 40,
+  "lat": 3.8666,
+  "lng": 11.5165,
+  "maps_url": "https://maps.google.com/?q=3.8666,11.5165"
+ },
+ {
+  "id": "y145",
+  "name": "The Fifty Five",
+  "quartier": "Bastos",
+  "category": "bar",
+  "description": "Lounge-bar tendance, cadre soigné pour les soirées entre amis.",
+  "tags": [
+   "nightlife"
+  ],
+  "image": null,
+  "images": [],
+  "avg_price_fcfa": 7000,
+  "best_time": "Soir",
+  "popularity": 40,
+  "lat": 3.888,
+  "lng": 11.518,
+  "maps_url": "https://maps.google.com/?q=3.888,11.518"
+ },
+ {
+  "id": "y146",
+  "name": "V Gaming",
+  "quartier": "Bastos",
+  "category": "entertainment",
+  "description": "Salle de jeux vidéo et e-sport, populaire auprès des jeunes gamers.",
+  "tags": [
+   "entertainment",
+   "gaming"
+  ],
+  "image": null,
+  "images": [],
+  "avg_price_fcfa": 2000,
+  "best_time": "Après-midi - Soir",
+  "popularity": 40,
+  "lat": 3.888,
+  "lng": 11.518,
+  "maps_url": "https://maps.google.com/?q=3.888,11.518"
+ },
+ {
+  "id": "y147",
+  "name": "Village Madiba",
+  "quartier": "Centre-ville",
+  "category": "restaurant",
+  "description": "Restaurant-bar à thème convivial, cuisine locale dans une ambiance chaleureuse.",
+  "tags": [
+   "food",
+   "nightlife"
+  ],
+  "image": null,
+  "images": [],
+  "avg_price_fcfa": 6000,
+  "best_time": "Soir",
+  "popularity": 40,
+  "lat": 3.8666,
+  "lng": 11.5165,
+  "maps_url": "https://maps.google.com/?q=3.8666,11.5165"
+ }
+]

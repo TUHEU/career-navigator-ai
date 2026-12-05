@@ -1,0 +1,6 @@
+fastapi>=0.110
+uvicorn[standard]>=0.29
+numpy>=1.24
+pypdf>=4.0
+Pillow>=10.0
+reportlab>=4.0

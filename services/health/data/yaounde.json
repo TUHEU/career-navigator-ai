@@ -1,0 +1,28 @@
+{
+  "_note": "Approximate demo coordinates for Yaounde neighbourhoods and SAMPLE health facilities. Replace with verified data before any real use.",
+  "nodes": [
+    {"id": "centre_ville", "name": "Centre Ville", "lat": 3.8667, "lon": 11.5167, "type": "landmark", "aliases": ["centre ville", "centre-ville", "downtown", "poste centrale"]},
+    {"id": "mokolo", "name": "Mokolo Market", "lat": 3.8690, "lon": 11.5085, "type": "landmark", "aliases": ["mokolo", "marche mokolo"]},
+    {"id": "bastos", "name": "Bastos", "lat": 3.8935, "lon": 11.5160, "type": "landmark", "aliases": ["bastos"]},
+    {"id": "nlongkak", "name": "Nlongkak", "lat": 3.8830, "lon": 11.5160, "type": "landmark", "aliases": ["nlongkak"]},
+    {"id": "etoudi", "name": "Etoudi", "lat": 3.9030, "lon": 11.5200, "type": "landmark", "aliases": ["etoudi"]},
+    {"id": "omnisports", "name": "Omnisports", "lat": 3.8900, "lon": 11.5250, "type": "landmark", "aliases": ["omnisports", "stadium"]},
+    {"id": "ngoa_ekelle", "name": "Ngoa-Ekelle", "lat": 3.8620, "lon": 11.5010, "type": "landmark", "aliases": ["ngoa ekelle", "ngoa-ekelle", "university", "universite", "ngoa"]},
+    {"id": "melen", "name": "Melen", "lat": 3.8700, "lon": 11.4970, "type": "landmark", "aliases": ["melen"]},
+    {"id": "biyem_assi", "name": "Biyem-Assi", "lat": 3.8330, "lon": 11.4830, "type": "landmark", "aliases": ["biyem assi", "biyem-assi", "biyemassi"]},
+    {"id": "mendong", "name": "Mendong", "lat": 3.8300, "lon": 11.4700, "type": "landmark", "aliases": ["mendong"]},
+    {"id": "mvan", "name": "Mvan", "lat": 3.8300, "lon": 11.5260, "type": "landmark", "aliases": ["mvan", "bus station"]},
+    {"id": "ekounou", "name": "Ekounou", "lat": 3.8200, "lon": 11.5350, "type": "landmark", "aliases": ["ekounou"]},
+    {"id": "nsimalen", "name": "Nsimalen Airport", "lat": 3.7226, "lon": 11.5533, "type": "landmark", "aliases": ["nsimalen", "airport", "aeroport"]},
+    {"id": "mvog_ada", "name": "Mvog-Ada", "lat": 3.8560, "lon": 11.5240, "type": "landmark", "aliases": ["mvog ada", "mvog-ada"]},
+    {"id": "essos", "name": "Essos", "lat": 3.8760, "lon": 11.5330, "type": "landmark", "aliases": ["essos"]},
+    {"id": "obili", "name": "Obili", "lat": 3.8530, "lon": 11.4930, "type": "landmark", "aliases": ["obili"]},
+    {"id": "central_hospital", "name": "Central Hospital (sample)", "lat": 3.8590, "lon": 11.5150, "type": "hospital", "aliases": ["central hospital", "hopital central"]},
+    {"id": "referral_hospital", "name": "Referral Hospital (sample)", "lat": 3.8720, "lon": 11.5230, "type": "hospital", "aliases": ["referral hospital"]},
+    {"id": "bastos_clinic", "name": "Bastos Clinic (sample)", "lat": 3.8900, "lon": 11.5110, "type": "clinic", "aliases": ["bastos clinic"]},
+    {"id": "essos_clinic", "name": "Essos Clinic (sample)", "lat": 3.8790, "lon": 11.5290, "type": "clinic", "aliases": ["essos clinic"]},
+    {"id": "mvan_health_centre", "name": "Mvan Health Centre (sample)", "lat": 3.8330, "lon": 11.5230, "type": "clinic", "aliases": ["mvan health centre", "mvan clinic"]},
+    {"id": "biyem_assi_health_centre", "name": "Biyem-Assi Health Centre (sample)", "lat": 3.8350, "lon": 11.4870, "type": "clinic", "aliases": ["biyem assi health centre", "biyem assi clinic"]},
+    {"id": "ekounou_health_centre", "name": "Ekounou Health Centre (sample)", "lat": 3.8230, "lon": 11.5320, "type": "clinic", "aliases": ["ekounou health centre", "ekounou clinic"]}
+  ]
+}
