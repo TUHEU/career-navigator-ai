@@ -216,7 +216,10 @@ function openEditor(trip, prefill = []) {
 /* Called from a place's dialog: add that place to an existing itinerary, or start a new one with it. */
 async function addToItinerary(place) {
   const stop = { place: place.id, name: place.name, city_name: place.city_name, category: place.category, day: 1, notes: "" };
-  try { if (!IT.loaded) await loadItins(); } catch (e) { /* show the editor anyway */ }
+  try { if (!IT.loaded) await loadItins(); } catch (e) {
+    dialog(h("p", { class: "error" }, "Could not load your itineraries: " + e.message));
+    return;
+  }
   if (!IT.trips.length) { openEditor(null, [stop]); return; }
   dialog(h("h3", null, `Add "${place.name}" to…`),
     h("div", { class: "pick-list" }, IT.trips.map((t) => h("button", { type: "button", class: "ghost", onclick: async () => {
@@ -279,6 +282,7 @@ function showTripTab(name) {
 
 async function showShared(token) {
   SHOW_PANEL("trip");
+  IT.loaded = true;
   showTripTab("itins");
   const box = $("#itin-list");
   box.replaceChildren(h("p", { class: "small" }, "Opening the shared itinerary…"));

@@ -67,9 +67,17 @@ def browser_page():
         page = ctx.new_page()
         page.errors = []
         page.on("pageerror", lambda e: page.errors.append(str(e)))
-        page.on("console", lambda m: page.errors.append("console: " + m.text) if m.type == "error" and "Failed to load resource" not in m.text else None)
+        def capture_console_error(message):
+            if message.type != "error" or "Failed to load resource" in message.text:
+                return
+            # MapLibre aborts superseded style requests during rapid 3D/satellite/map switches.
+            if "AbortError: signal is aborted without reason" not in message.text:
+                page.errors.append("console: " + message.text)
+        page.on("console", capture_console_error)
         page.goto(BASE + "/")
         page.wait_for_selector("#open-settings", timeout=30000)
+        page.wait_for_function("location.hash === '#chat' || location.hash === '#trip'", timeout=120000)
+        page.wait_for_function("document.querySelector('#status-chip span:last-child').textContent !== 'Checking…'", timeout=30000)
         yield page
         browser.close()
 
@@ -247,6 +255,81 @@ def test_explore_places_and_the_place_dialog(browser_page):
     assert same_row([b.bounding_box() for b in buttons.all()])
     page.click("#dlg-foot >> text=Go here")
     assert "Douala" in page.input_value("#trip-to input")
+
+
+def test_itineraries_create_edit_add_place_recommend_share_and_revoke(browser_page):
+    page = browser_page
+    page.evaluate("localStorage.setItem('cn_profile', 'e2e' + Date.now().toString(36) + Math.random().toString(36).slice(2))")
+    panel(page, "trip")
+    page.click("#trips-tabs [data-tt=itins]")
+    page.click("#itin-new")
+    page.fill("#itin-editor input[aria-label=Title]", "E2E Cameroon itinerary")
+    page.fill("#itin-editor textarea[aria-label=Description]", "A browser test itinerary")
+    pick(page, "#itin-editor .combo", "Yaoundé")
+    pick(page, "#itin-editor .combo", "Douala")
+    page.locator("#itin-editor .ed-day input").nth(1).fill("2")
+    page.locator("#itin-editor input[aria-label='Note for Douala']").fill("Book the coach")
+    page.locator("#itin-editor button", has_text="Create itinerary").click()
+    itinerary = page.locator(".itin[data-id]")
+    page.wait_for_function("document.querySelector('.itin[data-id] .tl-day') !== null", timeout=30000)
+    assert "Day 2" in itinerary.inner_text() and "Book the coach" in itinerary.inner_text()
+    assert "Douala" in itinerary.inner_text()
+
+    itinerary.locator("button", has_text="Edit").click()
+    page.fill("#itin-editor input[aria-label=Title]", "Edited Cameroon itinerary")
+    page.locator("#itin-editor input[aria-label='Note for Douala']").fill("Reserve the coach")
+    page.locator("#itin-editor button", has_text="Save changes").click()
+    page.wait_for_function("document.querySelector('.itin[data-id]')?.innerText.includes('Reserve the coach')", timeout=30000)
+    itinerary = page.locator(".itin[data-id]")
+
+    itinerary.locator("button", has_text="Best order of stops").click()
+    page.wait_for_function("document.querySelector('.itin[data-id]')?.innerText.includes('Best order')", timeout=30000)
+    itinerary.locator("button", has_text="Copy as text").click()
+    page.wait_for_selector("#dlg[open]")
+    assert "clipboard" in page.inner_text("#dlg-body").lower()
+    page.keyboard.press("Escape")
+
+    page.click("#trips-tabs [data-tt=foryou]")
+    page.wait_for_function("document.querySelectorAll('#fy-list .fy-card').length > 0", timeout=15000)
+    page.locator("#fy-list .fy-card").first.click()
+    page.wait_for_selector("#dlg[open]")
+    page.locator("#dlg button", has_text="Add to itinerary").click()
+    page.wait_for_selector("#dlg[open] #dlg-body button")
+    page.locator("#dlg-body button", has_text="Edited Cameroon itinerary").click()
+    page.wait_for_function("document.querySelector('.itin[data-id]')?.innerText.includes('3 stops')", timeout=30000)
+
+    page.click("#trips-tabs [data-tt=itins]")
+    itinerary = page.locator(".itin[data-id]")
+    itinerary.locator("button", has_text="Share").click()
+    page.locator("#dlg-foot button", has_text="Create link").click()
+    link = page.locator("#dlg-body input[aria-label='Share link']").input_value()
+    assert link.startswith(BASE + "/#shared=")
+    shared_page = page.context.new_page()
+    shared_page.goto(link)
+    shared_page.wait_for_function("document.querySelector('#itin-list')?.innerText.includes('read-only view')", timeout=30000)
+    shared = shared_page.locator("#itin-list")
+    assert "Edited Cameroon itinerary" in shared.inner_text()
+    assert shared.locator("button", has_text="Edit").count() == 0
+    assert shared.locator("button", has_text="Delete").count() == 0
+    shared_page.close()
+
+    page.reload()
+    page.wait_for_function("document.querySelector('#panel-trip')?.hidden === false", timeout=120000)
+    page.wait_for_function("document.querySelector('#status-chip span:last-child').textContent !== 'Checking…'", timeout=30000)
+    panel(page, "trip")
+    page.click("#trips-tabs [data-tt=itins]")
+    page.wait_for_function("document.querySelector('.itin[data-id]')?.innerText.includes('Edited Cameroon itinerary')", timeout=30000)
+    itinerary = page.locator(".itin[data-id]")
+    itinerary.locator("button", has_text="View").click()
+    itinerary.locator("button", has_text="Sharing").wait_for(state="visible", timeout=30000)
+    itinerary.locator("button", has_text="Sharing").click()
+    page.locator("#dlg-foot button", has_text="Stop sharing").click()
+    page.wait_for_function("document.querySelector('#dlg-body')?.innerText.includes('Create a read-only link')", timeout=30000)
+    assert "Create a read-only link" in page.inner_text("#dlg-body")
+    page.keyboard.press("Escape")
+    itinerary.locator("button", has_text="Delete").click()
+    page.locator("#dlg-foot button", has_text="Delete itinerary").click()
+    page.wait_for_function("document.querySelectorAll('.itin[data-id]').length === 0", timeout=30000)
 
 
 # ------------------------------------------------------------------ health

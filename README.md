@@ -105,11 +105,7 @@ without a key.
   it as your production front end (set `ENABLE_UI=0`).
 
 ## What was not verified here
-The development machine had no running Docker daemon: `docker compose config` validates the files and every
-image's contents were checked by running each service from an identical folder layout, but **no image was built
-and no container started**. The Redis session path was not run (no Redis here; the in-memory path is tested). Real Claude and Ollama calls were not possible either; the request/response shapes
-follow the public API formats and are exercised against mocks. Expect to fix small things on your first
-`docker compose up`, and try one real chat with your key before relying on it.
+`docker compose up -d --build` completed and all services reported healthy. The trip database volume was writable, and itinerary notes survived a trip-container restart. All 15 browser end-to-end tests and the complete test runner passed against the Docker stack. This run used the offline assistant; real Claude and Ollama calls were not exercised. The request/response shapes follow the public API formats and are tested against mocks.
 The recruiter mode was exercised with generated CVs and text, DOCX, ODT and HTML files, a blank PDF and in a real browser (rank, details, correction),
 OCR was run once in the Docker image on a generated PNG (95 % confidence, skills read correctly), but **`.doc` files were never read** and no real CV was used.
 Check the OCR and `.doc` paths with a few real files (`scripts/scan_folder.py`).
@@ -121,7 +117,22 @@ Check the OCR and `.doc` paths with a few real files (`scripts/scan_folder.py`).
 * Intercity time uses the OSRM duration capped between 30 and 55 km/h (OSRM is optimistic for Cameroonian national roads), +15 % in rain. **These speeds are assumptions, not measured travel times.** Inside Yaoundé the traffic network from before applies; in other towns local legs are straight-line estimates ×1.3, because no street graph is loaded there. The UI and API say so (`estimated`, `notes`).
 * Trips longer than a day report arrival on the next day and the hours that fall between 18:30 and 05:30; "best time to leave" prefers departures without night driving.
 * New endpoints: `/api/trip/journey`, `/journey/plan`, `/journey/departure`, `/journey/nearest`, `/places/search`, `/places/get`, `GET /api/trip/network`. The older Yaoundé-only `/route`, `/plan`, `/departure`, `/nearest` still work. `services/health` keeps its own copy of `domains/trip.py` and `data/yaounde.json`, unchanged.
-* Docker: `docker compose up -d --build` was run and all services reported healthy (see `docker compose ps`). Not verified: the map on real GPUs (tested in headless Edge with a software renderer; terrain relief is opt-in because it is slow there), and the accuracy of the OSM place data (some names have typos, some places are missing).
+* Docker: the Compose images built successfully and all services reported healthy. The `trip-data` volume was writable, and an itinerary's notes survived a trip-container restart. Not verified: the map on real GPUs (tested in headless Edge with a software renderer; terrain relief is opt-in because it is slow there), and the accuracy of the OSM place data (some names have typos, some places are missing).
+
+## Itineraries and recommendations
+
+The Trips page also lets people save named itineraries with dates, ordered stops, day numbers and a note for each stop. The app calculates the driving route, can optimize stop order within each day, show the route on the map, copy the itinerary as text, and create a read-only share link. Place suggestions explain how they match selected interests and can learn from categories in a user's saved itineraries.
+
+Itineraries are stored in SQLite in the trip service's `trip-data` Docker volume (`/data/trips.db`). The browser keeps a random anonymous profile ID; it is not an account or authentication. Anyone with that ID can read and change the associated itineraries, so treat it like a password. Share links are separate, revocable, and read-only. When API keys are enabled, a shared-link viewer also needs a valid key to use the app.
+
+The browser suite is separate from the default test runner because it requires a running stack and Chromium/Edge:
+
+```
+docker compose up -d --build
+python -m pytest -p no:cacheprovider tests/test_e2e_browser.py -v
+```
+
+The suite makes many API calls from one browser client. On Windows PowerShell, set `$env:RATE_LIMIT_PER_MIN = "1000"` before starting a **test-only** stack so the normal per-client limit does not interrupt the run. It exercises page navigation and workflows including saved itineraries, notes and days, adding a place, recommendations, sharing and revoking a link. Set `STACK_URL` and `STACK_API_KEY` when using a non-default stack.
 
 ## Testing
 
@@ -141,7 +152,7 @@ python scripts/run_all_tests.py trip     # only some suites: trip career health 
 
 `tests/test_stack_smoke.py` talks to a **running** stack (`docker compose up -d`, default `http://127.0.0.1:8080`, override with `STACK_URL` and `STACK_API_KEY`); it is skipped when nothing answers.
 
-**Not covered by automated tests:** the browser behaviour of the UI (clicks, the map, 3D/satellite). It was checked by hand in headless Edge only. There is no CI workflow yet.
+The browser suite covers key user flows, including itinerary management. Map rendering and 3D/satellite interactions have been checked in headless Edge, but are not covered by automated browser assertions. There is no CI workflow yet.
 
 ## Sharing on your network
 
