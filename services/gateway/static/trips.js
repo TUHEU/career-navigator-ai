@@ -91,6 +91,7 @@ function placeDialog(id, { onFrom, onTo }) {
 
 function initTrip() {
   const N = META.national;
+  const xs = { city: "yaounde", cat: "", q: "" };
   const from = combo($("#trip-from"), { label: "From", placeholder: "From: town, neighbourhood or place" });
   const to = combo($("#trip-to"), { label: "To", placeholder: "To: town, neighbourhood or place" });
   const cityEntry = (id) => { const c = N.cities.find((x) => x.id === id); return { id: "city:" + c.id, name: c.name, type: "city", city: c.id, city_name: c.name, lat: c.lat, lon: c.lon, category: c.kind }; };
@@ -113,6 +114,10 @@ function initTrip() {
 
   // map
   let geo = null, view = "country", scene = null, network = null, tileError = false;
+  let placesOnMap = false, mapPlaces = [], mapPlacesSeq = 0, locationWatch = null;
+  const placeToggle = $("#map-places"), placeCategory = $("#map-place-category");
+  const placeStatus = $("#map-place-status"), locationStatus = $("#map-location-status"), locationButton = $("#map-locate");
+  const placeColors = { hotel: "#2463a2", restaurant: "#ad3545", cafe: "#805812", museum: "#7b4ea3", nature: "#27845a", market: "#d07424" };
   const hubs = N.cities.map((c) => ({ id: "city:" + c.id, lon: c.lon, lat: c.lat, kind: "city", covered: c.kind === "capital", label: c.kind === "capital" ? c.name : "", name: c.name }));
   const sceneFor = () => {
     const edges = network ? network.roads.map((r) => r.geometry) : null;
@@ -120,16 +125,45 @@ function initTrip() {
       const ids = new Set(scene.waypoints.map((w) => w.name));
       const markers = scene.waypoints.map((w) => ({ lon: w.lon, lat: w.lat, kind: w.kind === "stop" ? "stop" : "city", num: w.num, covered: w.kind === "start", label: w.name, active: true }));
       hubs.forEach((c) => { if (!ids.has(c.name) && c.label) markers.push({ ...c }); });
+      if (placesOnMap) mapPlaces.forEach((p) => markers.push({ id: p.id, lon: p.lon, lat: p.lat, kind: "place", label: p.name, category: p.category, color: placeColors[p.category] }));
       return { markers, route: scene.geometry, edges, focus: "route" };
     }
     const a = from.get(), b = to.get();
     const markers = hubs.map((c) => ({ ...c, active: (a && a.city === c.id.slice(5)) || (b && b.city === c.id.slice(5)) }));
     [a, b].forEach((e) => { if (e && e.type !== "city") markers.push({ id: e.id, lon: e.lon, lat: e.lat, kind: "node", label: e.name, active: true }); });
-    return { markers, edges, focus: "country" };
+    if (placesOnMap) mapPlaces.forEach((p) => markers.push({ id: p.id, lon: p.lon, lat: p.lat, kind: "place", label: p.name, category: p.category, color: placeColors[p.category] }));
+    return { markers, edges, focus: placesOnMap ? "places" : "country" };
   };
   const updateNote = () => {
     $("#map-note").textContent = tileError ? "Map tiles could not be loaded. Markers and routes are still shown."
       : scene ? "Route follows OpenStreetMap roads between towns; dashed or straight parts are estimates." : "Cameroon road network · pick two places";
+  };
+  const setPlaceStatus = (text, error = false) => {
+    placeStatus.textContent = text;
+    placeStatus.hidden = !text;
+    placeStatus.classList.toggle("error", error);
+  };
+  const loadMapPlaces = async () => {
+    const request = ++mapPlacesSeq;
+    if (!placesOnMap) return;
+    setPlaceStatus("Loading places…");
+    try {
+      const r = await api("/api/trip/places/search", {
+        city: xs.city, category: xs.cat || undefined, types: ["place"], limit: 40,
+      });
+      if (request !== mapPlacesSeq) return;
+      mapPlaces = r.results;
+      const available = N.place_counts[xs.city] || {};
+      const total = xs.cat ? (available[xs.cat] || 0) : Object.values(available).reduce((sum, n) => sum + n, 0);
+      const cityName = N.cities.find((c) => c.id === xs.city).name;
+      setPlaceStatus(`Showing ${mapPlaces.length} of ${total} places in ${cityName}.`);
+      drawMap();
+    } catch (e) {
+      if (request !== mapPlacesSeq) return;
+      mapPlaces = [];
+      setPlaceStatus("Could not load map places: " + e.message, true);
+      drawMap();
+    }
   };
   const drawMap = () => {
     if (!geo) return;
@@ -137,7 +171,7 @@ function initTrip() {
     updateNote();
     if (!geo.failed) {
       geo.setScene(sceneFor());
-      if (view === "city" && !scene && to.get()) geo.focusOn(to.get().lon, to.get().lat, 12.5);
+      if (view === "city" && !scene && !placesOnMap && to.get()) geo.focusOn(to.get().lon, to.get().lat, 12.5);
       return;
     }
     mapBox.replaceChildren(scene ? lineMap(scene.geometry, scene.waypoints) : countryMap(from.get() && from.get().city === "yaounde" ? "bastos" : "city:" + (from.get() || {}).city, to.get() && to.get().city === "yaounde" ? "bastos" : "city:" + (to.get() || {}).city));
@@ -149,7 +183,14 @@ function initTrip() {
     if (geo) { if (!geo.failed) geo.resize(); return; }
     mapBox.classList.add("geomap");
     geo = new GeoMap(mapBox, {
-      onPick: (id, shift) => { const c = N.cities.find((x) => "city:" + x.id === id); if (c) setPoint(shift ? "from" : "to", cityEntry(c.id)); },
+      onPick: (id, shift) => {
+        const c = N.cities.find((x) => "city:" + x.id === id);
+        if (c) setPoint(shift ? "from" : "to", cityEntry(c.id));
+        else placeDialog(id, {
+          onFrom: (e) => setPoint("from", e),
+          onTo: (e) => setPoint("to", e),
+        });
+      },
       onStatus: (st) => { tileError = st === "error"; updateNote(); },
     });
     if (geo.failed) { document.querySelector(".mapctl").hidden = true; mapBox.classList.remove("geomap"); }
@@ -171,6 +212,70 @@ function initTrip() {
     document.querySelectorAll("[data-style]").forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
   }));
   $("#map-relief").addEventListener("change", (e) => geo && !geo.failed && geo.setRelief(e.target.checked));
+  placeCategory.replaceChildren(h("option", { value: "" }, "All categories"),
+    ...N.categories.map((c) => h("option", { value: c.id }, c.label)));
+  placeCategory.addEventListener("change", () => {
+    xs.cat = placeCategory.value;
+    drawCats();
+    loadList();
+    if (placesOnMap) loadMapPlaces();
+  });
+  placeToggle.addEventListener("change", () => {
+    placesOnMap = placeToggle.checked;
+    mapPlacesSeq++;
+    if (placesOnMap) loadMapPlaces();
+    else { mapPlaces = []; setPlaceStatus(""); drawMap(); }
+  });
+  const stopLocationWatch = (message) => {
+    if (locationWatch !== null && navigator.geolocation) navigator.geolocation.clearWatch(locationWatch);
+    locationWatch = null;
+    if (geo && !geo.failed) geo.setUserLocation(null, null);
+    locationButton.textContent = "Track my location";
+    locationButton.setAttribute("aria-pressed", "false");
+    if (message) {
+      locationStatus.textContent = message;
+      locationStatus.hidden = false;
+      locationStatus.classList.add("error");
+    }
+  };
+  locationButton.addEventListener("click", () => {
+    if (locationWatch !== null) {
+      stopLocationWatch("Location tracking stopped. Your location is not saved or sent to the server.");
+      return;
+    }
+    if (!navigator.geolocation) {
+      stopLocationWatch("Location is unavailable in this browser.");
+      return;
+    }
+    locationButton.textContent = "Stop tracking";
+    locationButton.setAttribute("aria-pressed", "true");
+    locationStatus.textContent = "Waiting for location permission… Your location stays on this device.";
+    locationStatus.hidden = false;
+    locationStatus.classList.remove("error");
+    let firstFix = true;
+    locationWatch = navigator.geolocation.watchPosition((position) => {
+      const { latitude: lat, longitude: lon, accuracy } = position.coords;
+      if (geo && !geo.failed) {
+        geo.setUserLocation(lat, lon, accuracy);
+        if (firstFix) geo.focusOn(lon, lat, 15);
+      }
+      firstFix = false;
+      locationStatus.textContent = `Live location on this device · accuracy about ${Math.round(accuracy)} m.`;
+      locationStatus.hidden = false;
+      locationStatus.classList.remove("error");
+    }, (error) => {
+      const message = error.code === 1 ? "Location permission was denied. Allow it in your browser settings to use this feature."
+        : error.code === 2 ? "Your device could not determine a location."
+          : "Location took too long. Try again when GPS or network positioning is available.";
+      stopLocationWatch(message);
+    }, { enableHighAccuracy: true, maximumAge: 10000, timeout: 20000 });
+  });
+  document.addEventListener("panelshown", (e) => {
+    if (e.detail !== "trip" && locationWatch !== null) {
+      stopLocationWatch("Location tracking stopped when you left Trips.");
+      if (geo && !geo.failed) geo.setUserLocation(null, null);
+    }
+  });
   document.querySelectorAll("[data-mode]").forEach((b) => b.addEventListener("click", () => {
     $("#trip-mode").value = b.dataset.mode;
     document.querySelectorAll("[data-mode]").forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
@@ -211,13 +316,13 @@ function initTrip() {
 
   // explore
   const cats = N.categories, counts = N.place_counts;
-  const xs = { city: "yaounde", cat: "", q: "" };
-  const xcity = combo($("#explore-city"), { label: "Town", placeholder: "Town", filter: { types: ["city"] }, onchange: (e) => { xs.city = e.city; drawCats(); loadList(); } });
+  const xcity = combo($("#explore-city"), { label: "Town", placeholder: "Town", filter: { types: ["city"] }, onchange: (e) => { xs.city = e.city; drawCats(); loadList(); if (placesOnMap) loadMapPlaces(); } });
   xcity.set(cityEntry("yaounde"));
   const drawCats = () => {
     const have = counts[xs.city] || {};
     const items = [["", "All"], ...cats.filter((c) => have[c.id]).map((c) => [c.id, c.label])];
-    $("#explore-cats").replaceChildren(...items.map(([id, name]) => h("button", { type: "button", "aria-pressed": String(xs.cat === id), onclick: () => { xs.cat = id; drawCats(); loadList(); } },
+    placeCategory.value = xs.cat;
+    $("#explore-cats").replaceChildren(...items.map(([id, name]) => h("button", { type: "button", "aria-pressed": String(xs.cat === id), onclick: () => { xs.cat = id; drawCats(); loadList(); if (placesOnMap) loadMapPlaces(); } },
       name, h("span", null, id ? have[id] : Object.values(have).reduce((a, b) => a + b, 0)))));
   };
   let xseq = 0;

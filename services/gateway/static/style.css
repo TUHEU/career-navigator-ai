@@ -314,12 +314,22 @@ button.danger { background: var(--red); color: #fff; border: 0; border-radius: 1
 
 /* real map (MapLibre): OpenStreetMap, 3D relief + buildings, satellite */
 #trip-map.geomap { height: 480px; border-radius: 13px; overflow: hidden; position: relative; background: #dfe6e4; }
-.mapctl { display: flex; align-items: center; gap: 10px; }
+.mapctl { display: flex; align-items: center; justify-content: flex-end; flex-wrap: wrap; gap: 8px; }
 .mapctl .relief { font-size: 11px; font-weight: 600; color: var(--muted2); display: inline-flex; gap: 6px; align-items: center; }
+.mapctl .map-place-toggle { font-size: 11px; font-weight: 600; color: var(--muted2); display: inline-flex; gap: 6px; align-items: center; }
+.mapctl select { width: auto; max-width: 150px; min-height: 34px; padding: 6px 26px 6px 9px; font-size: 11px; }
+.mapctl .map-locate { padding: 8px 11px; font-size: 11px; }
+.map-location-status { margin: -4px 0 0; color: var(--muted2); }
+.map-location-status.error { color: var(--red); }
 .gm-marker { width: 12px; height: 12px; }
 .gm-marker.pick { cursor: pointer; }
+.gm-marker.pick:focus-visible { outline: 3px solid var(--blue); outline-offset: 3px; border-radius: 50%; }
 .gm-dot { width: 12px; height: 12px; border-radius: 50%; background: #7b8281; border: 2px solid #fff; box-shadow: 0 0 0 1px rgba(0,0,0,.3); display: grid; place-items: center;
   font-style: normal; font-size: 9px; font-weight: 700; color: #fff; box-sizing: border-box; }
+.gm-place .gm-dot { width: 14px; height: 14px; background: var(--place-color, #27845a); }
+.gm-user .gm-dot { width: 18px; height: 18px; background: #2463a2; box-shadow: 0 0 0 5px rgba(36,99,162,.2), 0 0 0 2px #fff; }
+.legend .place-key { background: #27845a; border-color: #27845a; }
+.legend .you-key { background: #2463a2; border-color: #2463a2; }
 .gm-city.covered .gm-dot { background: var(--blue); width: 16px; height: 16px; margin: -2px; }
 .gm-marker.active .gm-dot { box-shadow: 0 0 0 4px rgba(36,99,162,.4), 0 0 0 1px rgba(0,0,0,.3); }
 .gm-node .gm-dot { background: var(--blue); width: 10px; height: 10px; margin: 1px; }

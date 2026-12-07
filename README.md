@@ -121,6 +121,8 @@ Check the OCR and `.doc` paths with a few real files (`scripts/scan_folder.py`).
 
 ## Itineraries and recommendations
 
+The Trips map borrows the capstone's useful map interactions: filterable, clickable place markers, numbered itinerary stops, and opt-in current-location tracking. It uses this project's MapLibre/OpenStreetMap map, Cameroon road graph, 3D buildings and satellite layers; it does not copy the capstone's placeholder Mapbox-token widget. Place pins can be filtered by town and category. Current location is requested only after the user presses Track my location, remains in the browser, and is cleared when tracking stops or the user leaves Trips.
+
 The Trips page also lets people save named itineraries with dates, ordered stops, day numbers and a note for each stop. The app calculates the driving route, can optimize stop order within each day, show the route on the map, copy the itinerary as text, and create a read-only share link. Place suggestions explain how they match selected interests and can learn from categories in a user's saved itineraries.
 
 Itineraries are stored in SQLite in the trip service's `trip-data` Docker volume (`/data/trips.db`). The browser keeps a random anonymous profile ID; it is not an account or authentication. Anyone with that ID can read and change the associated itineraries, so treat it like a password. Share links are separate, revocable, and read-only. When API keys are enabled, a shared-link viewer also needs a valid key to use the app.

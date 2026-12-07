@@ -257,6 +257,34 @@ def test_explore_places_and_the_place_dialog(browser_page):
     assert "Douala" in page.input_value("#trip-to input")
 
 
+def test_map_filters_places_and_tracks_location_only_with_permission(browser_page):
+    page = browser_page
+    panel(page, "trip")
+    pick(page, "#explore-city", "Douala")
+    page.check("#map-places")
+    page.wait_for_function("document.querySelectorAll('#trip-map .gm-place').length > 0", timeout=30000)
+    assert "Showing" in page.inner_text("#map-place-status")
+    first_place = page.locator("#trip-map .gm-place").first
+    assert first_place.get_attribute("role") == "button"
+    first_place.click()
+    page.wait_for_selector("#dlg[open] h3", timeout=15000)
+    assert page.locator("#dlg-body h3").inner_text()
+    page.keyboard.press("Escape")
+
+    page.context.grant_permissions(["geolocation"], origin=BASE)
+    page.context.set_geolocation({"latitude": 4.05, "longitude": 9.7, "accuracy": 35})
+    page.click("#map-locate")
+    page.wait_for_selector("#trip-map .gm-user", timeout=20000)
+    page.wait_for_function("document.querySelector('#map-location-status')?.innerText.includes('accuracy about 35 m')", timeout=20000)
+    assert "accuracy about 35 m" in page.inner_text("#map-location-status")
+    center = page.evaluate("window.__gm.getCenter().toArray()")
+    assert abs(center[0] - 9.7) < 0.1 and abs(center[1] - 4.05) < 0.1, center
+    page.click("#map-locate")
+    page.wait_for_function("document.querySelectorAll('#trip-map .gm-user').length === 0")
+    assert "not saved or sent" in page.inner_text("#map-location-status")
+    page.context.clear_permissions()
+
+
 def test_itineraries_create_edit_add_place_recommend_share_and_revoke(browser_page):
     page = browser_page
     page.evaluate("localStorage.setItem('cn_profile', 'e2e' + Date.now().toString(36) + Math.random().toString(36).slice(2))")

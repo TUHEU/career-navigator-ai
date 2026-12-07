@@ -41,6 +41,7 @@
       this.mode = "map";
       this.scene = { markers: [], route: null, leg: null, edges: null, focus: "country" };
       this.markers = [];
+      this.userMarker = null;
       this.ready = false;
       this.failed = false;
       if (typeof maplibregl === "undefined") { this.failed = true; return; }
@@ -95,12 +96,12 @@
       const { focus, route, markers, leg } = this.scene;
       let pts = null;
       if (focus === "route" && route && route.length > 1) pts = route;
-      else if (focus === "city") pts = markers.filter((m) => m.kind !== "city").map((m) => [m.lon, m.lat]);
+      else if (focus === "city" || focus === "places") pts = markers.filter((m) => m.kind !== "city").map((m) => [m.lon, m.lat]);
       else if (leg) pts = leg;
       if (!pts || pts.length < 2) { this.map.fitBounds(COUNTRY, { padding: 24, duration: 600, bearing: this.map.getBearing(), pitch: this.map.getPitch() }); return; }
       const b = new maplibregl.LngLatBounds(pts[0], pts[0]);
       pts.forEach((p) => b.extend(p));
-      this.map.fitBounds(b, { padding: focus === "city" ? 50 : 70, duration: 700, maxZoom: focus === "route" ? 15 : 8,
+      this.map.fitBounds(b, { padding: focus === "places" ? 64 : focus === "city" ? 50 : 70, duration: 700, maxZoom: focus === "route" ? 15 : focus === "places" ? 14 : 8,
         bearing: this.map.getBearing(), pitch: this.map.getPitch() });
     }
 
@@ -111,12 +112,36 @@
         node.append(el("i", "gm-dot", m.num != null ? String(m.num) : null));
         if (m.label) node.append(el("span", "gm-label", m.label));
         node.title = m.label || "";
+        if (m.category) node.style.setProperty("--place-color", m.color || "");
         if (m.id && this.opts.onPick) {
-          node.addEventListener("click", (ev) => { ev.stopPropagation(); this.opts.onPick(m.id, ev.shiftKey); });
+          node.setAttribute("role", "button");
+          node.setAttribute("tabindex", "0");
+          node.setAttribute("aria-label", m.label || "Select map marker");
+          const pick = (ev) => { ev.stopPropagation(); this.opts.onPick(m.id, ev.shiftKey); };
+          node.addEventListener("click", pick);
+          node.addEventListener("keydown", (ev) => { if (ev.key === "Enter" || ev.key === " ") { ev.preventDefault(); pick(ev); } });
           node.classList.add("pick");
         }
         return new maplibregl.Marker({ element: node, anchor: "center" }).setLngLat([m.lon, m.lat]).addTo(this.map);
       });
+    }
+
+    setUserLocation(lat, lon, accuracy) {
+      if (this.failed) return;
+      if (lat == null || lon == null) {
+        if (this.userMarker) this.userMarker.remove();
+        this.userMarker = null;
+        return;
+      }
+      if (!this.userMarker) {
+        const node = el("div", "gm-marker gm-user");
+        node.setAttribute("aria-hidden", "true");
+        node.append(el("i", "gm-dot"));
+        this.userMarker = new maplibregl.Marker({ element: node, anchor: "center" }).setLngLat([lon, lat]).addTo(this.map);
+      } else {
+        this.userMarker.setLngLat([lon, lat]);
+      }
+      this.userMarker.getElement().title = `Your location · accuracy about ${Math.round(accuracy || 0)} m`;
     }
 
     setRelief(on) {

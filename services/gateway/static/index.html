@@ -218,6 +218,9 @@
                     <button type="button" data-view="city" aria-pressed="false">City detail</button>
                   </div>
                   <div class="mapctl">
+                    <label class="check map-place-toggle"><input type="checkbox" id="map-places"> Show places</label>
+                    <select id="map-place-category" aria-label="Filter places shown on map"></select>
+                    <button type="button" class="ghost map-locate" id="map-locate" aria-pressed="false">Track my location</button>
                     <label class="check relief" id="map-relief-wrap" hidden><input id="map-relief" type="checkbox"> Relief</label>
                     <div class="seg" role="group" aria-label="Map style">
                       <button type="button" data-style="map" aria-pressed="true">Map</button>
@@ -227,8 +230,10 @@
                   </div>
                 </div>
                 <p class="small" id="map-note">Cameroon road network · pick two places</p>
+                <p class="small map-location-status" id="map-place-status" role="status" aria-live="polite" hidden></p>
+                <p class="small map-location-status" id="map-location-status" role="status" aria-live="polite" hidden></p>
                 <div id="trip-map"></div>
-                <div class="legend"><span><i class="dot blue"></i> Capital / start</span><span><i class="dot"></i> Town</span><span class="small">Click a town to set the destination · Shift-click for the start</span></div>
+                <div class="legend"><span><i class="dot blue"></i> Capital / start</span><span><i class="dot"></i> Town</span><span><i class="dot place-key"></i> Place</span><span><i class="dot you-key"></i> Your location</span><span class="small">Click a town to set the destination · Shift-click for the start</span></div>
               </div>
               <div id="trip-result"></div>
               <div class="card" id="explore">
